@@ -128,6 +128,11 @@
   {
    "kanda_priser_tom": "2026-11-28",
    "url": "prognoser/2026-11-28.json"
+  },
+  {
+   "kanda_priser_tom": "2026-11-29",
+   "url": "prognoser/2026-11-29.json",
+   "utfardad": "2026-11-29T10:57"
   }
  ]
 }
