@@ -1,18 +1,18 @@
 {
- "skapad": "2026-12-03T12:09",
+ "skapad": "2026-12-03T12:22",
  "prognosmorgon": "2026-12-03",
  "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
   {
    "typ": "karnkraft",
-   "namn": "Kärnkraft",
+   "namn": "Kärnkraft Sverige",
    "ikon": "⚛",
    "kort": "3/6",
    "niva": "mycket",
    "effekt": 0.802,
    "dagar": 78,
-   "rubrik": "Hälften av kärnkraften står still",
+   "rubrik": "Hälften av kärnkraften i Sverige står still",
    "text": "3 av 6 reaktorer i drift; 3 336 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
    "detaljer": [
@@ -20,6 +20,19 @@
     "Ringhals block 3: står still till 20 dec, 1 081 MW",
     "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
    ]
+  },
+  {
+   "typ": "finland",
+   "namn": "Finland",
+   "ikon": "🇫🇮",
+   "kort": "5/5",
+   "niva": "normal",
+   "effekt": -0.027,
+   "dagar": 1214,
+   "rubrik": "All kärnkraft i Finland är i drift",
+   "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
+   "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
+   "detaljer": []
   },
   {
    "typ": "vind",
@@ -73,13 +86,13 @@
  "handelser": [
   {
    "typ": "karnkraft",
-   "namn": "Kärnkraft",
+   "namn": "Kärnkraft Sverige",
    "ikon": "⚛",
    "kort": "3/6",
    "niva": "mycket",
    "effekt": 0.802,
    "dagar": 78,
-   "rubrik": "Hälften av kärnkraften står still",
+   "rubrik": "Hälften av kärnkraften i Sverige står still",
    "text": "3 av 6 reaktorer i drift; 3 336 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
    "detaljer": [
@@ -111,6 +124,19 @@
    "rubrik": "Högt elpris i Tyskland",
    "text": "278 €/MWh i snitt senaste veckan, normalt i december 143. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
+  },
+  {
+   "typ": "finland",
+   "namn": "Finland",
+   "ikon": "🇫🇮",
+   "kort": "5/5",
+   "niva": "normal",
+   "effekt": -0.027,
+   "dagar": 1214,
+   "rubrik": "All kärnkraft i Finland är i drift",
+   "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
+   "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
+   "detaljer": []
   },
   {
    "typ": "vind",
@@ -182,6 +208,29 @@
      "effekt": 0.802,
      "dagar": 78,
      "niva": "mycket"
+    }
+   ],
+   "finland": [
+    {
+     "fran": 0,
+     "till": 0.05,
+     "effekt": -0.027,
+     "dagar": 1214,
+     "niva": "normal"
+    },
+    {
+     "fran": 0.05,
+     "till": 0.15,
+     "effekt": 0.117,
+     "dagar": 216,
+     "niva": "viss"
+    },
+    {
+     "fran": 0.15,
+     "till": 1.01,
+     "effekt": 0.264,
+     "dagar": 28,
+     "niva": "viss"
     }
    ],
    "vind": [
