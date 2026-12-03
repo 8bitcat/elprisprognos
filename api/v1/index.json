@@ -53,10 +53,6 @@
   {
    "namn": "Magasin, förbrukning, Frankrikes kärnkraft",
    "kalla": "ENTSO-E Transparency Platform"
-  },
-  {
-   "namn": "Tidsseriemodell",
-   "kalla": "Amazon Chronos-2 (Apache 2.0)"
   }
  ],
  "licens": "Prognoserna får användas fritt med angivande av källa (CC BY 4.0). Underliggande data enligt källornas villkor."
