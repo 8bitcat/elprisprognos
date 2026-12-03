@@ -1,0 +1,84 @@
+{
+ "skapad": "2026-12-03T12:06",
+ "prognosmorgon": "2026-12-03",
+ "antal_upp": 3,
+ "handelser": [
+  {
+   "riktning": "upp",
+   "niva": "mycket",
+   "typ": "karnkraft",
+   "rubrik": "Hälften av kärnkraften står still (3 av 6 reaktorer)",
+   "text": "3 336 av 6 887 MW saknas just nu. Mindre billig el i elnätet ger dyrare timmar.",
+   "detaljer": [
+    "Forsmark block 2: står still till 4 dec, 1 121 MW (oplanerat)",
+    "Ringhals block 3: står still till 20 dec, 1 081 MW",
+    "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
+   ]
+  },
+  {
+   "riktning": "upp",
+   "niva": "mycket",
+   "typ": "tyskland",
+   "rubrik": "Högt elpris i Tyskland",
+   "text": "278 €/MWh i snitt senaste veckan, 95 % över det normala. Det drar upp priset i södra Sverige."
+  },
+  {
+   "riktning": "upp",
+   "niva": "stor",
+   "typ": "vatten",
+   "rubrik": "Lite vatten i Norges magasin",
+   "text": "Magasinen är fyllda till 63 %, 14 procentenheter under det normala. Vattenkraften blir dyrare."
+  },
+  {
+   "riktning": "ner",
+   "niva": "positiv",
+   "typ": "vind",
+   "rubrik": "Mycket vind de närmaste dygnen",
+   "text": "Vindkraften väntas ge 131 % av det normala för december."
+  }
+ ],
+ "underlag": [
+  {
+   "namn": "Kärnkraft i Sverige",
+   "text": "3 av 6 reaktorer står still just nu (3 336 av 6 887 MW). Källa: Nord Pools driftmeddelanden (UMM)."
+  },
+  {
+   "namn": "Väder",
+   "text": "ECMWF:s väderprognos (2026-12-03T00z): 3 °C och vindkraft 131 % av det normala de närmaste tre dygnen."
+  },
+  {
+   "namn": "Vattenmagasin",
+   "text": "Norge 63 % (−14 mot normalt). Källa: NVE."
+  },
+  {
+   "namn": "Tyskland",
+   "text": "278 €/MWh i snitt senaste veckan (normalt i december 143)."
+  }
+ ],
+ "nyheter": [
+  {
+   "titel": "How Finland Mastered Negative Electricity Prices Through Massive Wind Power And Thermal Grid Storage - Engineerine",
+   "kalla": "Engineerine",
+   "tid": "2026-12-02T09:50:51+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BU0VYV3NlUWltTTJaQTBMTElSTFU3NkN4cnFBWElEdGpFNzg5bWc1SzZGU0FzMW5SNVM4Nk5wNm1sbVQtLVE0RUFxMGRjRDhqSjB6OWxSUHo1MnMwXzgxTjRzS3dacVZGNnhLZTB1aUZMT2M?oc=5"
+  },
+  {
+   "titel": "SVT Nyheter i korthet – Stopp på Ringhals kärnkraft – igen: \"Beklagar verkligen\" - SVT Play",
+   "kalla": "SVT Play",
+   "tid": "2026-12-01T14:16:27+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHgyZldybXUtUkdtS1FPM0RsTHVEaHowd0d5akxzSjNiTGc5S1FVbHFjbEtySE5fQi10eXJJYmc2SVBZaXI1bHQ0SXhKTzJhLWdJa3ZUN0NSejM1Q00tS05QbHJpS3loMmF0eEl5WU1DcWNObktoQ2Q4R2VtSTJWTzNiOVFKYnFvenBkVEVzTkJRZw?oc=5"
+  },
+  {
+   "titel": "Nytt reaktorstopp på Ringhals 4 – över 1 100 MW försvinner från elmarknaden - ENERGInyheter.se",
+   "kalla": "ENERGInyheter.se",
+   "tid": "2026-12-01T10:56:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVdVcVh0eC0wWVl3Mkp3MDBrcjZ2dEtxSHd3OEJwMXpKRzRMWG9mZjBBTUFSS1otNzhWLWZiRXY1Q3RDRmdtbHpVN1NDUFFEX0xDWjZQVGZWNFQzVkhfa0VsVl9HOVl2dG1IbGZpOEpWQlEwamJBc0liX2UzdDRjSUt0c0l6TXJsbnc1U0I3R0doYlRBLWRjU3JJdndoamREMUxJS3RsZktfaW9LTU02NndRUXZ1YXZi?oc=5"
+  },
+  {
+   "titel": "Ringhals reaktor 4 ur drift efter läcka i kylpumpen - Sveriges Radio",
+   "kalla": "Sveriges Radio",
+   "tid": "2026-12-01T10:54:53+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem1nU25VTk1qYURrY0V2aHB4VGtpSmtpMTI0My1NZ292Q0ZlYU5tM0VySXRzTFNVN05aWHg1SEgyT3V6VWZLZ3dqcGZBX2hQUjh1M2NGS3hkbWt0d3hzR3NDeFBPMzZZdzJoUFA2am9sY2dIME1wUFhVZWxwQmt6bklCVWFqbkhYaTVTeFZLeXRZdw?oc=5"
+  }
+ ]
+}

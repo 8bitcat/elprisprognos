@@ -16,7 +16,8 @@
   "alla_prognoser": "SE3/prognoser/index.json",
   "traffsakerhet": "SE3/traffsakerhet.json",
   "inlarning": "SE3/inlarning.json",
-  "forra_veckan": "SE3/forra_veckan.json"
+  "forra_veckan": "SE3/forra_veckan.json",
+  "paverkan": "paverkan.json  (det som just nu påverkar priset: kärnkraft, vind, temperatur, magasin, Tyskland; nivå mycket/stor/viss/positiv)"
  },
  "falt": {
   "start/slut": "ISO 8601 med svensk tidszon",
