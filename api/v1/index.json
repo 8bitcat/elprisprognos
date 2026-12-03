@@ -2,8 +2,12 @@
  "namn": "Elprisprognos",
  "version": "1",
  "omraden": [
-  "SE3"
+  "SE3",
+  "SE1",
+  "SE2",
+  "SE4"
  ],
+ "ovriga_omraden": "SE1, SE2 och SE4: <Z>/senaste.json och <Z>/traffsakerhet.json = SE3:s huvudprognos plus en modell för prisskillnaden mot SE3 (bara timmar, inga kvartar)",
  "beskrivning": "Prognos för spotpriset (Nord Pool day-ahead) 1–10 dygn framåt, per timme och per kvart, med osäkerhetsband (p10–p90). Varje prognos sparas och ändras aldrig, och träffsäkerheten redovisas öppet.",
  "uppdateras": "dagligen ca 10:30 svensk tid, före Nord Pools auktion kl 12 (träffsäkerhet efter 13:00, inlärning och förra veckan var 30:e minut)",
  "andpunkter": {
