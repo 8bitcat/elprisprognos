@@ -1,7 +1,7 @@
 {
  "omrade": "SE1",
  "enhet": "SEK/kWh",
- "skapad": "2026-12-03T10:53",
+ "skapad": "2026-12-03T13:08",
  "forklaring": "medelfel = medelvärdet av |prognos − verkligt pris| för dygnets snittpris (SEK/kWh). Prognosen för SE1 är SE3:s huvudprognos plus en modell för prisskillnaden mot SE3.",
  "skarpt": {
   "kalla": "backtest",
@@ -13,57 +13,57 @@
    "zon_spread": [
     {
      "h": 1,
-     "medelfel": 0.1752,
+     "medelfel": 0.1542,
      "antal": 508
     },
     {
      "h": 2,
-     "medelfel": 0.1933,
+     "medelfel": 0.1792,
      "antal": 508
     },
     {
      "h": 3,
-     "medelfel": 0.2001,
+     "medelfel": 0.1914,
      "antal": 508
     },
     {
      "h": 4,
-     "medelfel": 0.2107,
+     "medelfel": 0.2019,
      "antal": 508
     },
     {
      "h": 5,
-     "medelfel": 0.2317,
+     "medelfel": 0.2155,
      "antal": 508
     },
     {
      "h": 6,
-     "medelfel": 0.2372,
+     "medelfel": 0.2227,
      "antal": 507
     },
     {
      "h": 7,
-     "medelfel": 0.2485,
+     "medelfel": 0.2285,
      "antal": 506
     },
     {
      "h": 8,
-     "medelfel": 0.2716,
+     "medelfel": 0.2442,
      "antal": 505
     },
     {
      "h": 9,
-     "medelfel": 0.2834,
+     "medelfel": 0.2583,
      "antal": 504
     },
     {
      "h": 10,
-     "medelfel": 0.2925,
+     "medelfel": 0.2638,
      "antal": 503
     }
    ]
   },
-  "skarpa_prognoser_hittills": 1
+  "skarpa_prognoser_hittills": 2
  },
  "backtest": {
   "period": {
@@ -108,6 +108,18 @@
     "9": 0.2962,
     "10": 0.3097
    },
+   "kvot": {
+    "1": 0.1542,
+    "2": 0.1792,
+    "3": 0.1914,
+    "4": 0.2019,
+    "5": 0.2155,
+    "6": 0.2227,
+    "7": 0.2285,
+    "8": 0.2442,
+    "9": 0.2583,
+    "10": 0.2638
+   },
    "se3": {
     "1": 0.3634,
     "2": 0.3748,
@@ -121,18 +133,18 @@
     "10": 0.4236
    },
    "vald": {
-    "1": 0.1752,
-    "2": 0.1933,
-    "3": 0.2001,
-    "4": 0.2107,
-    "5": 0.2317,
-    "6": 0.2372,
-    "7": 0.2485,
-    "8": 0.2716,
-    "9": 0.2834,
-    "10": 0.2925
+    "1": 0.1542,
+    "2": 0.1792,
+    "3": 0.1914,
+    "4": 0.2019,
+    "5": 0.2155,
+    "6": 0.2227,
+    "7": 0.2285,
+    "8": 0.2442,
+    "9": 0.2583,
+    "10": 0.2638
    }
   },
-  "inom_bandet": 82.7
+  "inom_bandet": 78.2
  }
 }
