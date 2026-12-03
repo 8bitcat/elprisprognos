@@ -1,6 +1,6 @@
 {
   "betalning": false,
   "provdagar": 14,
-  "gratisDygn": 3,
+  "gratisDygn": 2,
   "om": "Brytare för köpen i Elprisprognos-appen (Carl 2026-12-03). betalning: true slår på låsningen; provdagar räknas från första starten; gratisDygn = prognosdygn framåt som alltid är gratis."
 }
