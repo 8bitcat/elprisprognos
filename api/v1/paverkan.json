@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-03T13:22",
- "prognosmorgon": "2026-12-03",
+ "skapad": "2026-12-04T10:55",
+ "prognosmorgon": "2026-12-04",
  "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
@@ -13,10 +13,10 @@
    "effekt": 0.802,
    "dagar": 78,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 3 336 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "text": "3 av 6 reaktorer i drift; 3 278 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
    "detaljer": [
-    "Forsmark block 2: står still till 4 dec, 1 121 MW (oplanerat)",
+    "Ringhals 3: står still till 20 dec, 1 063 MW",
     "Ringhals block 3: står still till 20 dec, 1 081 MW",
     "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
    ]
@@ -38,12 +38,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "131%",
+   "kort": "156%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 131 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-03T00z).",
+   "text": "Vindkraften i Sverige väntas ge 156 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -74,16 +74,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,13kr",
+   "kort": "3,43kr",
    "niva": "mycket",
    "effekt": 1.412,
    "dagar": 41,
-   "eur_kwh": 0.2785,
-   "sek_kwh": 3.1258,
+   "eur_kwh": 0.3055,
+   "sek_kwh": 3.4288,
    "normalt_sek_kwh": 1.6021,
    "kurs": 11.223561,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,28 €/kWh (3,13 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 4 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,31 €/kWh (3,43 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 4 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
   }
  ],
@@ -97,10 +97,10 @@
    "effekt": 0.802,
    "dagar": 78,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 3 336 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "text": "3 av 6 reaktorer i drift; 3 278 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
    "detaljer": [
-    "Forsmark block 2: står still till 4 dec, 1 121 MW (oplanerat)",
+    "Ringhals 3: står still till 20 dec, 1 063 MW",
     "Ringhals block 3: står still till 20 dec, 1 081 MW",
     "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
    ]
@@ -121,16 +121,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,13kr",
+   "kort": "3,43kr",
    "niva": "mycket",
    "effekt": 1.412,
    "dagar": 41,
-   "eur_kwh": 0.2785,
-   "sek_kwh": 3.1258,
+   "eur_kwh": 0.3055,
+   "sek_kwh": 3.4288,
    "normalt_sek_kwh": 1.6021,
    "kurs": 11.223561,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,28 €/kWh (3,13 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 4 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,31 €/kWh (3,43 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 4 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
   },
   {
@@ -150,12 +150,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "131%",
+   "kort": "156%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 131 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-03T00z).",
+   "text": "Vindkraften i Sverige väntas ge 156 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -173,9 +173,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.7317,
+  "snitt": 1.877,
   "normalt": 1.1196,
-  "mot_normalt": 0.547
+  "mot_normalt": 0.677
  },
  "validering": {
   "fran": "2022-12-02",
@@ -422,6 +422,18 @@
  },
  "nyheter": [
   {
+   "titel": "Finding the ‘eternal solution’ for Finland’s spent nuclear fuel - Ground Engineering",
+   "kalla": "Ground Engineering",
+   "tid": "2026-12-04T06:37:06+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDlYZWpKMkpudlEyVk1zWllVenJOOEo1SVZ3NllNWFY0YWlQejVPdGlmcEc4emdPdmY5VXRGeUpPeTBfdHdkQWJrQ0dCc2hvLXhGaEpNd091bHE5b3J5dE1iMHNLbmRla3dISHMyY2h5UkJueFdUb0gtZEhSX2gtdWtMZlRHR014NHU1LU5ETlFJWk1ZdWlkbTVYMGRoaFR5OWlad1N0MmFYQQ?oc=5"
+  },
+  {
+   "titel": "Nytt stopp i Ringhals – ”begränsad” påverkan på elpriserna - Svenska Epoch Times",
+   "kalla": "Svenska Epoch Times",
+   "tid": "2026-12-02T20:13:11+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqSE4xXzRoUmJWeUU5YnBUOUZ2SmN4VTVSaUhtR1FxZ3gtMTZTRDB5UVlrMUV5MU1sNUhIMl9INlltRFlVQ0pybGJLcWs2NlhFVXk0UHRhMmtFWVZ3aC1KaXlJQ0VBQk0?oc=5"
+  },
+  {
    "titel": "How Finland Mastered Negative Electricity Prices Through Massive Wind Power And Thermal Grid Storage - Engineerine",
    "kalla": "Engineerine",
    "tid": "2026-12-02T09:50:51+00:00",
@@ -432,18 +444,6 @@
    "kalla": "SVT Play",
    "tid": "2026-12-01T14:16:27+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVHgyZldybXUtUkdtS1FPM0RsTHVEaHowd0d5akxzSjNiTGc5S1FVbHFjbEtySE5fQi10eXJJYmc2SVBZaXI1bHQ0SXhKTzJhLWdJa3ZUN0NSejM1Q00tS05QbHJpS3loMmF0eEl5WU1DcWNObktoQ2Q4R2VtSTJWTzNiOVFKYnFvenBkVEVzTkJRZw?oc=5"
-  },
-  {
-   "titel": "Nytt reaktorstopp på Ringhals 4 – över 1 100 MW försvinner från elmarknaden - ENERGInyheter.se",
-   "kalla": "ENERGInyheter.se",
-   "tid": "2026-12-01T10:56:35+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVdVcVh0eC0wWVl3Mkp3MDBrcjZ2dEtxSHd3OEJwMXpKRzRMWG9mZjBBTUFSS1otNzhWLWZiRXY1Q3RDRmdtbHpVN1NDUFFEX0xDWjZQVGZWNFQzVkhfa0VsVl9HOVl2dG1IbGZpOEpWQlEwamJBc0liX2UzdDRjSUt0c0l6TXJsbnc1U0I3R0doYlRBLWRjU3JJdndoamREMUxJS3RsZktfaW9LTU02NndRUXZ1YXZi?oc=5"
-  },
-  {
-   "titel": "Ringhals reaktor 4 ur drift efter läcka i kylpumpen - Sveriges Radio",
-   "kalla": "Sveriges Radio",
-   "tid": "2026-12-01T10:54:53+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPem1nU25VTk1qYURrY0V2aHB4VGtpSmtpMTI0My1NZ292Q0ZlYU5tM0VySXRzTFNVN05aWHg1SEgyT3V6VWZLZ3dqcGZBX2hQUjh1M2NGS3hkbWt0d3hzR3NDeFBPMzZZdzJoUFA2am9sY2dIME1wUFhVZWxwQmt6bklCVWFqbkhYaTVTeFZLeXRZdw?oc=5"
   }
  ]
 }
