@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-05T06:01",
+ "skapad": "2026-12-05T09:00",
  "prognosmorgon": "2026-12-04",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -38,12 +38,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "179%",
+   "kort": "185%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 179 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T18z).",
+   "text": "Vindkraften i Sverige väntas ge 185 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -55,7 +55,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   },
   {
@@ -150,12 +150,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "179%",
+   "kort": "185%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 179 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T18z).",
+   "text": "Vindkraften i Sverige väntas ge 185 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -167,7 +167,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   }
  ],
@@ -440,10 +440,10 @@
    "lank": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aWxDRVhQZi1nOE5BZ0lZMW4tY09VMlE5c0l1a2JEeDJ4X1R1NDFrSzFpNWQtdHU2ajdOXzVMeFRwRUJHX1NNVg?oc=5"
   },
   {
-   "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
-   "kalla": "TV4 Nyheterna",
-   "tid": "2026-12-03T08:16:41+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUxmVXVmS0c5T0d0VmpHdlBxay0zOG9rdGRYcFdTQ0oxNlkzeEdBNzlKLW9LMTNKeU9pQzExdTN6V2ZqVW5hazVnbms0SHdHS3VIMEtxSlNqZEVRZmlfWkpVa01ydWF1dW1NS0RCaXBNSFhLYkRON2pDYkM2SW0xdWljZVkycVBBNXplOUlRckJ5MzRqaGlzUGQ4bzdVd2prSVIw?oc=5"
+   "titel": "Nytt bakslag för kärnkraften – Forsmark stoppat direkt - Nu.se",
+   "kalla": "Nu.se",
+   "tid": "2026-12-02T20:07:26+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5menJzZjNNMHh0MDhtZm9nYkdYZ3RfNmYxMnJIRXVOMkhFM0FlR0N3RmhnVTFDR183QkNtdzEyQm5TNFg4YUU4dXBKNnY2UUJ3SlNZbjNzNWFBQTJEaFJ4REVyWkpSd01UMVpDdmdhZ0NMRTBFd1E?oc=5"
   }
  ]
 }
