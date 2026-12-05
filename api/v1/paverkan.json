@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-05T18:01",
+ "skapad": "2026-12-05T21:01",
  "prognosmorgon": "2026-12-05",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -38,12 +38,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "176%",
+   "kort": "185%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 176 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T06z).",
+   "text": "Vindkraften i Sverige väntas ge 185 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T12z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -150,12 +150,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "176%",
+   "kort": "185%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 176 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T06z).",
+   "text": "Vindkraften i Sverige väntas ge 185 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T12z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -440,10 +440,10 @@
    "lank": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aWxDRVhQZi1nOE5BZ0lZMW4tY09VMlE5c0l1a2JEeDJ4X1R1NDFrSzFpNWQtdHU2ajdOXzVMeFRwRUJHX1NNVg?oc=5"
   },
   {
-   "titel": "Nytt bakslag för kärnkraften – Forsmark stoppat direkt - Nu.se",
-   "kalla": "Nu.se",
-   "tid": "2026-12-02T20:07:26+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5menJzZjNNMHh0MDhtZm9nYkdYZ3RfNmYxMnJIRXVOMkhFM0FlR0N3RmhnVTFDR183QkNtdzEyQm5TNFg4YUU4dXBKNnY2UUJ3SlNZbjNzNWFBQTJEaFJ4REVyWkpSd01UMVpDdmdhZ0NMRTBFd1E?oc=5"
+   "titel": "How Finland Mastered Negative Electricity Prices Through Massive Wind Power And Thermal Grid Storage - Engineerine",
+   "kalla": "Engineerine",
+   "tid": "2026-12-02T09:50:51+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BU0VYV3NlUWltTTJaQTBMTElSTFU3NkN4cnFBWElEdGpFNzg5bWc1SzZGU0FzMW5SNVM4Nk5wNm1sbVQtLVE0RUFxMGRjRDhqSjB6OWxSUHo1MnMwXzgxTjRzS3dacVZGNnhLZTB1aUZMT2M?oc=5"
   }
  ]
 }
