@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-04T23:04",
+ "skapad": "2026-12-05T06:01",
  "prognosmorgon": "2026-12-04",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -18,7 +18,7 @@
    "detaljer": [
     "Ringhals 3: står still till 20 dec, 1 063 MW",
     "Ringhals block 3: står still till 20 dec, 1 081 MW",
-    "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
+    "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
    ]
   },
   {
@@ -38,12 +38,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "158%",
+   "kort": "179%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 158 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T12z).",
+   "text": "Vindkraften i Sverige väntas ge 179 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T18z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -55,7 +55,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   },
   {
@@ -102,7 +102,7 @@
    "detaljer": [
     "Ringhals 3: står still till 20 dec, 1 063 MW",
     "Ringhals block 3: står still till 20 dec, 1 081 MW",
-    "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
+    "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
    ]
   },
   {
@@ -150,12 +150,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "158%",
+   "kort": "179%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 158 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T12z).",
+   "text": "Vindkraften i Sverige väntas ge 179 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-04T18z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -167,7 +167,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   }
  ],
@@ -428,22 +428,22 @@
    "lank": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUWZWaXhkaThvLVQ5UHlzQlg4bDVWdS1acjlWc0ZxcWNMeUVEWEltMVlGT1lpT1hjaVhjOW1jbXY5eFdvYnhQcFQzZ280ZTJuRzVWcVpsRHNKQ3RmRHBIc0Fvel9xYUNCLWhvdDNGZFhBZlI2X21oWWJtbnhPTk9JOUlrbVRWOFNfcm9icjZqamlSb24yQ3FqRGJ3MGcxNWM3NHRNQmt5RHpvYTJ1WXRKWGhLanZhX0EwN04ycjhUak53SEtSN3BkUEpXYm9Oak5sZ1pJeFdPN2VQQUN3?oc=5"
   },
   {
+   "titel": "Elpriset rusar över 10 kronor i södra Sverige – kärnkraftsstopp och svag vind pressar marknaden - ENERGInyheter.se",
+   "kalla": "ENERGInyheter.se",
+   "tid": "2026-12-04T08:47:20+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0l1Z2VYcGotaHpIVElTUUs5Wk9iN1F6SEw3Wlk2eVc4V0c1bl9Ka05nN204NmROcHJvME5zUm1rb2ZFOE5oaWx2SlgtTG5kMlNpVXItdDhLamdST2FVUkV6aTRwV196NllWWWc2eUhSYmJ0ckh3cTl2LUhwMmRHeTk3LVZhbDFVQnRMQlpRYmxwQmpoX2VKS3RZbWN2ckRzOV9FdlBVZFdjRC1tdWhIN2NkbllnZTJNaWVJNDhtYlU3X3ZfM0E?oc=5"
+  },
+  {
    "titel": "Finding the ‘eternal solution’ for Finland’s spent nuclear fuel - Ground Engineering",
    "kalla": "Ground Engineering",
    "tid": "2026-12-04T06:37:06+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aWxDRVhQZi1nOE5BZ0lZMW4tY09VMlE5c0l1a2JEeDJ4X1R1NDFrSzFpNWQtdHU2ajdOXzVMeFRwRUJHX1NNVg?oc=5"
   },
   {
-   "titel": "Nytt stopp i Ringhals – ”begränsad” påverkan på elpriserna - Svenska Epoch Times",
-   "kalla": "Svenska Epoch Times",
-   "tid": "2026-12-02T20:13:11+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqSE4xXzRoUmJWeUU5YnBUOUZ2SmN4VTVSaUhtR1FxZ3gtMTZTRDB5UVlrMUV5MU1sNUhIMl9INlltRFlVQ0pybGJLcWs2NlhFVXk0UHRhMmtFWVZ3aC1KaXlJQ0VBQk0?oc=5"
-  },
-  {
-   "titel": "Nytt bakslag för kärnkraften – Forsmark stoppat direkt - Nu.se",
-   "kalla": "Nu.se",
-   "tid": "2026-12-02T20:07:26+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5menJzZjNNMHh0MDhtZm9nYkdYZ3RfNmYxMnJIRXVOMkhFM0FlR0N3RmhnVTFDR183QkNtdzEyQm5TNFg4YUU4dXBKNnY2UUJ3SlNZbjNzNWFBQTJEaFJ4REVyWkpSd01UMVpDdmdhZ0NMRTBFd1E?oc=5"
+   "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
+   "kalla": "TV4 Nyheterna",
+   "tid": "2026-12-03T08:16:41+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUxmVXVmS0c5T0d0VmpHdlBxay0zOG9rdGRYcFdTQ0oxNlkzeEdBNzlKLW9LMTNKeU9pQzExdTN6V2ZqVW5hazVnbms0SHdHS3VIMEtxSlNqZEVRZmlfWkpVa01ydWF1dW1NS0RCaXBNSFhLYkRON2pDYkM2SW0xdWljZVkycVBBNXplOUlRckJ5MzRqaGlzUGQ4bzdVd2prSVIw?oc=5"
   }
  ]
 }
