@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-06T18:00",
+ "skapad": "2026-12-06T21:01",
  "prognosmorgon": "2026-12-06",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -41,12 +41,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "144%",
+   "kort": "148%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T06z).",
+   "text": "Vindkraften i Sverige väntas ge 148 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T12z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -156,12 +156,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "144%",
+   "kort": "148%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T06z).",
+   "text": "Vindkraften i Sverige väntas ge 148 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T12z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -428,6 +428,12 @@
  },
  "nyheter": [
   {
+   "titel": "Återstarten av Ringhals 3 flyttas fram till den 28 december - Vattenfall",
+   "kalla": "Vattenfall",
+   "tid": "2026-12-06T15:57:33+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTV2S0VocHB2N1BMMGl5VzF1S1RHSFRXWVhwWjFXWTdoT0l4ZmNvM09kSTNYTnhpVmxzOVo3ZEVNWjFBN0x2cDR1MF9nNWVheFVwQnRMdDNlRG1hTlpIVDRfWE92LUgzMDJ4MlhaRWx0cDdTUmw5a1ZrNTFRd0RieWNNODJJSHd6UHJOcEpocS1fZnI4QUw1STcyTHVaS0kw?oc=5"
+  },
+  {
    "titel": "Finland’s Posiva Providing Repository Consultancy To 19 Countries As Race For Spent Fuel Solution Heats Up - NucNet",
    "kalla": "NucNet",
    "tid": "2026-12-04T14:13:46+00:00",
@@ -444,12 +450,6 @@
    "kalla": "ENERGInyheter.se",
    "tid": "2026-12-04T08:47:20+00:00",
    "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0l1Z2VYcGotaHpIVElTUUs5Wk9iN1F6SEw3Wlk2eVc4V0c1bl9Ka05nN204NmROcHJvME5zUm1rb2ZFOE5oaWx2SlgtTG5kMlNpVXItdDhLamdST2FVUkV6aTRwV196NllWWWc2eUhSYmJ0ckh3cTl2LUhwMmRHeTk3LVZhbDFVQnRMQlpRYmxwQmpoX2VKS3RZbWN2ckRzOV9FdlBVZFdjRC1tdWhIN2NkbllnZTJNaWVJNDhtYlU3X3ZfM0E?oc=5"
-  },
-  {
-   "titel": "Finding the ‘eternal solution’ for Finland’s spent nuclear fuel - Ground Engineering",
-   "kalla": "Ground Engineering",
-   "tid": "2026-12-04T06:37:06+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aWxDRVhQZi1nOE5BZ0lZMW4tY09VMlE5c0l1a2JEeDJ4X1R1NDFrSzFpNWQtdHU2ajdOXzVMeFRwRUJHX1NNVg?oc=5"
   }
  ]
 }
