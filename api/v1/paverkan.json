@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-06T06:02",
+ "skapad": "2026-12-06T09:00",
  "prognosmorgon": "2026-12-05",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -30,21 +30,23 @@
    "niva": "normal",
    "effekt": -0.027,
    "dagar": 1214,
-   "rubrik": "All kärnkraft i Finland är i drift",
+   "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
    "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
    "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
-   "detaljer": []
+   "detaljer": [
+    "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
+   ]
   },
   {
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "131%",
+   "kort": "144%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 131 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T18z).",
+   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -143,21 +145,23 @@
    "niva": "normal",
    "effekt": -0.027,
    "dagar": 1214,
-   "rubrik": "All kärnkraft i Finland är i drift",
+   "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
    "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
    "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
-   "detaljer": []
+   "detaljer": [
+    "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
+   ]
   },
   {
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "131%",
+   "kort": "144%",
    "niva": "positiv",
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 131 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-05T18z).",
+   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T00z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
