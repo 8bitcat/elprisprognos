@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-06T12:22",
+ "skapad": "2026-12-06T15:07",
  "prognosmorgon": "2026-12-06",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -46,7 +46,7 @@
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T00z).",
+   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T06z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
@@ -86,7 +86,7 @@
    "normalt_sek_kwh": 1.6036,
    "kurs": 11.234143,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 6 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
   }
  ],
@@ -134,7 +134,7 @@
    "normalt_sek_kwh": 1.6036,
    "kurs": 11.234143,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 6 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
   },
   {
@@ -161,7 +161,7 @@
    "effekt": -0.5,
    "dagar": 393,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T00z).",
+   "text": "Vindkraften i Sverige väntas ge 144 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T06z).",
    "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
   },
   {
