@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-07T15:56",
+ "skapad": "2026-12-07T18:03",
  "prognosmorgon": "2026-12-07",
  "antal_upp": 4,
  "samlat": "mycket",
@@ -426,6 +426,12 @@
  },
  "nyheter": [
   {
+   "titel": "Återstart av Ringhals 3 skjuts upp – för nionde gången - Affärsvärlden",
+   "kalla": "Affärsvärlden",
+   "tid": "2026-12-07T14:43:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3RHcUtacGF3aGlRNVFNUXIyTG92LVY3dzdPOEZYUEZEUmNMeUxoVm9zX3NVb1pOSWpRT3VtZlltSnp6bFlfbGpyN3ltNmQybU56WUNKZXl5TmJSMEptaXpGaTZ1UG1kYU5qRnIxbnVwYmFSLVV4aFFqX1pnS05reHlXa2Z6QmhkUlpDOXhWNDI1RG8?oc=5"
+  },
+  {
    "titel": "Återstarten av Ringhals 3 flyttas fram till den 28 december - Vattenfall",
    "kalla": "Vattenfall",
    "tid": "2026-12-07T07:14:23+00:00",
@@ -442,12 +448,6 @@
    "kalla": "ENERGInyheter.se",
    "tid": "2026-12-04T08:47:20+00:00",
    "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0l1Z2VYcGotaHpIVElTUUs5Wk9iN1F6SEw3Wlk2eVc4V0c1bl9Ka05nN204NmROcHJvME5zUm1rb2ZFOE5oaWx2SlgtTG5kMlNpVXItdDhLamdST2FVUkV6aTRwV196NllWWWc2eUhSYmJ0ckh3cTl2LUhwMmRHeTk3LVZhbDFVQnRMQlpRYmxwQmpoX2VKS3RZbWN2ckRzOV9FdlBVZFdjRC1tdWhIN2NkbllnZTJNaWVJNDhtYlU3X3ZfM0E?oc=5"
-  },
-  {
-   "titel": "Finding the ‘eternal solution’ for Finland’s spent nuclear fuel - Ground Engineering",
-   "kalla": "Ground Engineering",
-   "tid": "2026-12-04T06:37:06+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aWxDRVhQZi1nOE5BZ0lZMW4tY09VMlE5c0l1a2JEeDJ4X1R1NDFrSzFpNWQtdHU2ajdOXzVMeFRwRUJHX1NNVg?oc=5"
   }
  ]
 }
