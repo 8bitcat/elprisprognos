@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Elprisprognos SE3</title>
 <meta name="description" content="Öppen prognos för elpriset i SE3, kvart för kvart tio dygn framåt, med uppmätt träffsäkerhet och öppet API.">
+<meta name="apple-itunes-app" content="app-id=6842198520">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
@@ -109,6 +110,10 @@ pre { background: var(--grid); padding: 12px 14px; border-radius: 8px; overflow-
 .api a { word-break: break-all; }
 .empty { color: var(--ink-2); font-style: italic; }
 ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.appknapp { justify-self: start; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; background: var(--ink); color: var(--surface);
+  border-radius: 10px; padding: 10px 16px; font: 600 .95rem/1.2 var(--body); }
+.appknapp small { display: block; font-weight: 500; font-size: .78rem; opacity: .75; }
+.appknapp:hover { opacity: .9; }
 footer { color: var(--ink-3); font-size: .84rem; display: grid; gap: 4px; }
 @media (max-width: 620px) { .api div { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 520px) { h1 { font-size: 1.75rem; } .tile .v { font-size: 1.7rem; } .panel { padding: 14px; }
@@ -122,6 +127,7 @@ footer { color: var(--ink-3); font-size: .84rem; display: grid; gap: 4px; }
     <h1>Elpriset kvart för kvart, tio dygn framåt</h1>
     <p class="muted">En prognos för spotpriset på Nord Pool (utan moms, skatt och nätavgift). Varje prognos sparas och ändras aldrig. Den jämförs med det riktiga priset, och felet redovisas öppet nedan.</p>
     <div class="meta" id="meta"></div>
+    <a class="appknapp" href="https://apps.apple.com/app/id6842198520?pt=129555837&amp;ct=elprisprognos-webb&amp;mt=8" target="_blank" rel="noopener"><span>Hämta i App Store<small>Elprisprognos för iPhone: SE1–SE4, notis när elen är billig</small></span></a>
   </header>
 
   <section aria-labelledby="err-h">
