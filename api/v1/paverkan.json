@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-06T21:01",
+ "skapad": "2026-12-07T06:02",
  "prognosmorgon": "2026-12-06",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -41,13 +41,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "148%",
+   "kort": "114%",
    "niva": "positiv",
-   "effekt": -0.5,
-   "dagar": 393,
-   "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 148 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T12z).",
-   "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
+   "effekt": -0.159,
+   "dagar": 180,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 114 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T18z).",
+   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
    "typ": "temp",
@@ -58,7 +58,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   },
   {
@@ -156,13 +156,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "148%",
+   "kort": "114%",
    "niva": "positiv",
-   "effekt": -0.5,
-   "dagar": 393,
-   "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 148 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T12z).",
-   "historik": "Så brukar det gå: de 393 dagar sedan december 2022 när det sett ut så här låg priset i snitt 50 % under det normala för månaden."
+   "effekt": -0.159,
+   "dagar": 180,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 114 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-06T18z).",
+   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
    "typ": "temp",
@@ -173,7 +173,7 @@
    "effekt": -0.148,
    "dagar": 517,
    "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 517 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   }
  ],
@@ -428,6 +428,12 @@
  },
  "nyheter": [
   {
+   "titel": "Bristande underhåll stoppade O1 - ENERGInyheter.se",
+   "kalla": "ENERGInyheter.se",
+   "tid": "2026-12-07T00:06:46+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHh2NERsZG1zVEt1SEtEcXdxbXREbGFOV1BRaDdMdEFtMmZWUUY4Z25XYVZpblFJMkRHaWVYTERmckNzdWR6ZE5jZ1Q3ak0yVVVvb3RLYkEtVzJYQmdtLXRQTm5hNUZYWXRhOUNEd2ZydTlvZDVQWVJIbGViTEJHcWRLUVNFY3VDVlJJVjhZQTl2Z013MFlDczEzQkJuc2ZBNVNBZldEbEt0UHFUUV9pSHM0NkdmMWpUeVJpcFF0RVl3azQ?oc=5"
+  },
+  {
    "titel": "Återstarten av Ringhals 3 flyttas fram till den 28 december - Vattenfall",
    "kalla": "Vattenfall",
    "tid": "2026-12-06T15:57:33+00:00",
@@ -444,12 +450,6 @@
    "kalla": "SVT Nyheter",
    "tid": "2026-12-04T12:41:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUDRUcDVSRGNlbU9Ea3pxSjVsOWFYTUdsc3RFVjRhVXZaRWhaN2hnb0dQU0tYZmNONm12WVc4YnBJSGppbTFuZUVvVmpwa0xmNkF0dWxKaE8tLXY4bXNJVmpqdU96dENMUl9hSGVCYi1NUWQ2TVI3alJGOE5mM1dJMEo5ZTc5MlpSVjhkcjBlOUpEVVN2dzEwT1psRG10dEdmQ3A1U09BT2RxYnRIanpqeDVVTEVoYkR5aDBkWlo5OVo3bHROQzlCSEw2b2h3elFDMWZZRGttRFc?oc=5"
-  },
-  {
-   "titel": "Elpriset rusar över 10 kronor i södra Sverige – kärnkraftsstopp och svag vind pressar marknaden - ENERGInyheter.se",
-   "kalla": "ENERGInyheter.se",
-   "tid": "2026-12-04T08:47:20+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0l1Z2VYcGotaHpIVElTUUs5Wk9iN1F6SEw3Wlk2eVc4V0c1bl9Ka05nN204NmROcHJvME5zUm1rb2ZFOE5oaWx2SlgtTG5kMlNpVXItdDhLamdST2FVUkV6aTRwV196NllWWWc2eUhSYmJ0ckh3cTl2LUhwMmRHeTk3LVZhbDFVQnRMQlpRYmxwQmpoX2VKS3RZbWN2ckRzOV9FdlBVZFdjRC1tdWhIN2NkbllnZTJNaWVJNDhtYlU3X3ZfM0E?oc=5"
   }
  ]
 }
