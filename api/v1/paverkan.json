@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-07T09:03",
- "prognosmorgon": "2026-12-06",
+ "skapad": "2026-12-07T10:54",
+ "prognosmorgon": "2026-12-07",
  "antal_upp": 4,
  "samlat": "mycket",
  "faktorer": [
@@ -10,11 +10,11 @@
    "ikon": "⚛",
    "kort": "2/6",
    "niva": "mycket",
-   "effekt": 0.802,
-   "dagar": 78,
+   "effekt": 0.785,
+   "dagar": 81,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
    "text": "2 av 6 reaktorer i drift; 3 649 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
-   "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
+   "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
    "detaljer": [
     "Forsmark block 2: står still till 8 dec, 371 MW (oplanerat)",
     "Ringhals 3: står still till 20 dec, 1 063 MW",
@@ -29,10 +29,10 @@
    "kort": "5/5",
    "niva": "normal",
    "effekt": -0.027,
-   "dagar": 1214,
+   "dagar": 1222,
    "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
    "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
-   "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
+   "historik": "Så brukar det gå: de 1222 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
@@ -41,13 +41,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "101%",
-   "niva": "positiv",
-   "effekt": -0.159,
-   "dagar": 180,
+   "kort": "99%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 101 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T00z).",
-   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 99 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T00z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -55,11 +55,11 @@
    "ikon": "🌡",
    "kort": "1°",
    "niva": "viss",
-   "effekt": 0.124,
-   "dagar": 466,
+   "effekt": 0.121,
+   "dagar": 469,
    "rubrik": "Normal temperatur",
    "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 466 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+   "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "vatten",
@@ -67,27 +67,27 @@
    "ikon": "💧",
    "kort": "63%",
    "niva": "mycket",
-   "effekt": 0.65,
-   "dagar": 94,
+   "effekt": 0.647,
+   "dagar": 102,
    "rubrik": "Lite vatten i Norges magasin",
    "text": "Norges vattenmagasin är fyllda till 63 %, 14 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
-   "historik": "Så brukar det gå: de 94 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
+   "historik": "Så brukar det gå: de 102 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,67kr",
+   "kort": "3,83kr",
    "niva": "mycket",
-   "effekt": 1.412,
-   "dagar": 41,
-   "eur_kwh": 0.3269,
-   "sek_kwh": 3.6724,
-   "normalt_sek_kwh": 1.6036,
+   "effekt": 1.307,
+   "dagar": 45,
+   "eur_kwh": 0.3412,
+   "sek_kwh": 3.8331,
+   "normalt_sek_kwh": 1.6863,
    "kurs": 11.234143,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
+   "text": "0,34 €/kWh (3,83 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   }
  ],
  "handelser": [
@@ -97,11 +97,11 @@
    "ikon": "⚛",
    "kort": "2/6",
    "niva": "mycket",
-   "effekt": 0.802,
-   "dagar": 78,
+   "effekt": 0.785,
+   "dagar": 81,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
    "text": "2 av 6 reaktorer i drift; 3 649 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
-   "historik": "Så brukar det gå: de 78 dagar sedan december 2022 när det sett ut så här låg priset i snitt 80 % över det normala för månaden.",
+   "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
    "detaljer": [
     "Forsmark block 2: står still till 8 dec, 371 MW (oplanerat)",
     "Ringhals 3: står still till 20 dec, 1 063 MW",
@@ -115,27 +115,27 @@
    "ikon": "💧",
    "kort": "63%",
    "niva": "mycket",
-   "effekt": 0.65,
-   "dagar": 94,
+   "effekt": 0.647,
+   "dagar": 102,
    "rubrik": "Lite vatten i Norges magasin",
    "text": "Norges vattenmagasin är fyllda till 63 %, 14 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
-   "historik": "Så brukar det gå: de 94 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
+   "historik": "Så brukar det gå: de 102 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,67kr",
+   "kort": "3,83kr",
    "niva": "mycket",
-   "effekt": 1.412,
-   "dagar": 41,
-   "eur_kwh": 0.3269,
-   "sek_kwh": 3.6724,
-   "normalt_sek_kwh": 1.6036,
+   "effekt": 1.307,
+   "dagar": 45,
+   "eur_kwh": 0.3412,
+   "sek_kwh": 3.8331,
+   "normalt_sek_kwh": 1.6863,
    "kurs": 11.234143,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,33 €/kWh (3,67 kr/kWh) i snitt senaste veckan, normalt i december 0,14 €/kWh (1,60 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 41 dagar sedan december 2022 när det sett ut så här låg priset i snitt 141 % över det normala för månaden."
+   "text": "0,34 €/kWh (3,83 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 7 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -143,11 +143,11 @@
    "ikon": "🌡",
    "kort": "1°",
    "niva": "viss",
-   "effekt": 0.124,
-   "dagar": 466,
+   "effekt": 0.121,
+   "dagar": 469,
    "rubrik": "Normal temperatur",
    "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 466 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+   "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "finland",
@@ -156,10 +156,10 @@
    "kort": "5/5",
    "niva": "normal",
    "effekt": -0.027,
-   "dagar": 1214,
+   "dagar": 1222,
    "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
    "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
-   "historik": "Så brukar det gå: de 1214 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
+   "historik": "Så brukar det gå: de 1222 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
@@ -168,59 +168,59 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "101%",
-   "niva": "positiv",
-   "effekt": -0.159,
-   "dagar": 180,
+   "kort": "99%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 101 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T00z).",
-   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 99 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T00z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.9892,
-  "normalt": 1.1196,
-  "mot_normalt": 0.777
+  "snitt": 1.9856,
+  "normalt": 1.1612,
+  "mot_normalt": 0.71
  },
  "validering": {
   "fran": "2022-12-02",
-  "dagar": 1458,
+  "dagar": 1466,
   "intervall": {
    "karnkraft": [
     {
      "fran": 0,
      "till": 0.1,
-     "effekt": -0.116,
+     "effekt": -0.119,
      "dagar": 451,
      "niva": "positiv"
     },
     {
      "fran": 0.1,
      "till": 0.2,
-     "effekt": -0.042,
+     "effekt": -0.048,
      "dagar": 703,
      "niva": "normal"
     },
     {
      "fran": 0.2,
      "till": 0.3,
-     "effekt": -0.034,
+     "effekt": -0.035,
      "dagar": 76,
      "niva": "normal"
     },
     {
      "fran": 0.3,
      "till": 0.4,
-     "effekt": 0.146,
-     "dagar": 150,
+     "effekt": 0.167,
+     "dagar": 155,
      "niva": "viss"
     },
     {
      "fran": 0.4,
      "till": 1.01,
-     "effekt": 0.802,
-     "dagar": 78,
+     "effekt": 0.785,
+     "dagar": 81,
      "niva": "mycket"
     }
    ],
@@ -229,7 +229,7 @@
      "fran": 0,
      "till": 0.05,
      "effekt": -0.027,
-     "dagar": 1214,
+     "dagar": 1222,
      "niva": "normal"
     },
     {
@@ -251,43 +251,43 @@
     {
      "fran": 0,
      "till": 0.4,
-     "effekt": 0.45,
-     "dagar": 382,
+     "effekt": 0.448,
+     "dagar": 384,
      "niva": "stor"
     },
     {
      "fran": 0.4,
      "till": 0.55,
-     "effekt": 0.143,
-     "dagar": 151,
+     "effekt": 0.121,
+     "dagar": 150,
      "niva": "viss"
     },
     {
      "fran": 0.55,
      "till": 0.7,
-     "effekt": 0.147,
-     "dagar": 136,
+     "effekt": 0.146,
+     "dagar": 135,
      "niva": "viss"
     },
     {
      "fran": 0.7,
      "till": 1,
-     "effekt": 0.055,
-     "dagar": 216,
+     "effekt": 0.051,
+     "dagar": 220,
      "niva": "normal"
     },
     {
      "fran": 1,
      "till": 1.3,
-     "effekt": -0.159,
-     "dagar": 180,
+     "effekt": -0.147,
+     "dagar": 182,
      "niva": "positiv"
     },
     {
      "fran": 1.3,
      "till": 99,
-     "effekt": -0.5,
-     "dagar": 393,
+     "effekt": -0.492,
+     "dagar": 395,
      "niva": "positiv"
     }
    ],
@@ -295,43 +295,43 @@
     {
      "fran": -99,
      "till": -8,
-     "effekt": 1.062,
-     "dagar": 9,
+     "effekt": 1.239,
+     "dagar": 10,
      "niva": "mycket"
     },
     {
      "fran": -8,
      "till": -5,
-     "effekt": 0.606,
+     "effekt": 0.567,
      "dagar": 81,
-     "niva": "mycket"
+     "niva": "stor"
     },
     {
      "fran": -5,
      "till": -3,
-     "effekt": 0.388,
+     "effekt": 0.368,
      "dagar": 144,
      "niva": "stor"
     },
     {
      "fran": -3,
      "till": 0,
-     "effekt": 0.124,
-     "dagar": 466,
+     "effekt": 0.121,
+     "dagar": 469,
      "niva": "viss"
     },
     {
      "fran": 0,
      "till": 3,
-     "effekt": -0.148,
-     "dagar": 517,
+     "effekt": -0.139,
+     "dagar": 520,
      "niva": "positiv"
     },
     {
      "fran": 3,
      "till": 99,
-     "effekt": -0.397,
-     "dagar": 241,
+     "effekt": -0.394,
+     "dagar": 242,
      "niva": "positiv"
     }
    ],
@@ -346,35 +346,35 @@
     {
      "fran": -15,
      "till": -10,
-     "effekt": 0.65,
-     "dagar": 94,
+     "effekt": 0.647,
+     "dagar": 102,
      "niva": "mycket"
     },
     {
      "fran": -10,
      "till": -5,
-     "effekt": -0.032,
+     "effekt": -0.034,
      "dagar": 231,
      "niva": "normal"
     },
     {
      "fran": -5,
      "till": 0,
-     "effekt": 0.069,
+     "effekt": 0.064,
      "dagar": 630,
      "niva": "normal"
     },
     {
      "fran": 0,
      "till": 5,
-     "effekt": -0.303,
+     "effekt": -0.304,
      "dagar": 252,
      "niva": "positiv"
     },
     {
      "fran": 5,
      "till": 99,
-     "effekt": -0.236,
+     "effekt": -0.239,
      "dagar": 217,
      "niva": "positiv"
     }
@@ -383,43 +383,43 @@
     {
      "fran": 0,
      "till": 0.7,
-     "effekt": -0.376,
-     "dagar": 234,
+     "effekt": -0.383,
+     "dagar": 242,
      "niva": "positiv"
     },
     {
      "fran": 0.7,
      "till": 1,
-     "effekt": -0.187,
-     "dagar": 596,
+     "effekt": -0.186,
+     "dagar": 589,
      "niva": "positiv"
     },
     {
      "fran": 1,
      "till": 1.3,
      "effekt": 0.137,
-     "dagar": 407,
+     "dagar": 406,
      "niva": "viss"
     },
     {
      "fran": 1.3,
      "till": 1.5,
-     "effekt": 0.376,
+     "effekt": 0.375,
      "dagar": 119,
      "niva": "stor"
     },
     {
      "fran": 1.5,
      "till": 1.8,
-     "effekt": 0.676,
-     "dagar": 61,
+     "effekt": 0.66,
+     "dagar": 65,
      "niva": "mycket"
     },
     {
      "fran": 1.8,
      "till": 99,
-     "effekt": 1.412,
-     "dagar": 41,
+     "effekt": 1.307,
+     "dagar": 45,
      "niva": "mycket"
     }
    ]
@@ -430,7 +430,7 @@
   {
    "titel": "Återstarten av Ringhals 3 flyttas fram till den 28 december - Vattenfall",
    "kalla": "Vattenfall",
-   "tid": "2026-12-06T15:57:33+00:00",
+   "tid": "2026-12-07T07:14:23+00:00",
    "lank": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTV2S0VocHB2N1BMMGl5VzF1S1RHSFRXWVhwWjFXWTdoT0l4ZmNvM09kSTNYTnhpVmxzOVo3ZEVNWjFBN0x2cDR1MF9nNWVheFVwQnRMdDNlRG1hTlpIVDRfWE92LUgzMDJ4MlhaRWx0cDdTUmw5a1ZrNTFRd0RieWNNODJJSHd6UHJOcEpocS1fZnI4QUw1STcyTHVaS0kw?oc=5"
   },
   {
