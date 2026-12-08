@@ -2,5 +2,8 @@
   "betalning": false,
   "provdagar": 14,
   "gratisDygn": 2,
-  "om": "Brytare för köpen i Elprisprognos-appen (Carl 2026-12-03). betalning: true slår på låsningen; provdagar räknas från första starten; gratisDygn = prognosdygn framåt som alltid är gratis."
+  "annons": true,
+  "annonsTimmar": 12,
+  "annonsTest": true,
+  "om": "Brytare för Elprisprognos-appen (Carl 2026-12-03/07). betalning: true slår på låsningen; provdagar räknas från första starten; gratisDygn = prognosdygn framåt som alltid är gratis. annons: belöningsannonsen som låser upp hela prognosen i annonsTimmar timmar (appen 1.2+); annonsTest: true = Googles testannonser (medan vi provar i TestFlight), false = riktiga annonser."
 }
