@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-08T13:47",
+ "skapad": "2026-12-08T15:27",
  "prognosmorgon": "2026-12-08",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -40,13 +40,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "60%",
+   "kort": "53%",
    "niva": "viss",
-   "effekt": 0.146,
-   "dagar": 135,
+   "effekt": 0.121,
+   "dagar": 150,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 60 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T00z).",
-   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T06z).",
+   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -139,13 +139,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "60%",
+   "kort": "53%",
    "niva": "viss",
-   "effekt": 0.146,
-   "dagar": 135,
+   "effekt": 0.121,
+   "dagar": 150,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 60 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T00z).",
-   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T06z).",
+   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -426,10 +426,10 @@
  },
  "nyheter": [
   {
-   "titel": "Nya förseningar för Ringhals reaktor – återstarten flyttas fram - SVT Nyheter",
-   "kalla": "SVT Nyheter",
-   "tid": "2026-12-08T10:47:37+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdS0zaHNRbm5QakJQTFgwSU9tOGFQVGFsOWxrMEsyeUJrMmtMOWRfQklTcmlXd1h4eVF4S1FoLUpyUUdjTTN5V3FISURIV2xyRmxrT1RjcjN0cjl0WXMwbERFcXdIbEdMcHdtZDBXUTBNdngtX1Q4UE5Hc3dTTlhqTnMzTktRa3d4UW9lVVVLaEdwMm12Z0JIZl8wYUtLNnhSZl8xM2V3?oc=5"
+   "titel": "Kärnkraften haltar mitt i elkrisen – ”väldigt olyckligt” - DI",
+   "kalla": "DI",
+   "tid": "2026-12-08T13:14:21+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VBNXA2VmlKN2JXRWJZcU5oS2RNbHJRV3VqeW1rZEdPX2VFQmZ5TGdtU1JKeFgwY1JieWdtbkFKaXdvRHJ5VXN0YV9McHYzdVNfRkF3T3JYdGo2QnZYdjNteFk3UmU2cTRGand5Rk9tZlhEbUVlWWJYeTN2cXo5NzVxRVVFUQ?oc=5"
   },
   {
    "titel": "Nytt bakslag för kärnkraft i Sverige – reaktorn står still över jul - Nu.se",
@@ -444,10 +444,10 @@
    "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdUp5RTFrUGM0blRWWG1ldGtGNUVGZWh2VkFiYlpyd1RyUHN2UlVidGZ1WTYyY1ZZSUc5dmZmNDZfUjVVZlpuVnRCZ19ocEtLWUJjSVFGWDBqeFlnYW9oVlMtT0hLZlE3d0ZDWXUyQjBCNzYwN1E?oc=5"
   },
   {
-   "titel": "Återstart av Ringhals 3 skjuts upp – för nionde gången - Affärsvärlden",
-   "kalla": "Affärsvärlden",
-   "tid": "2026-12-08T02:46:53+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3RHcUtacGF3aGlRNVFNUXIyTG92LVY3dzdPOEZYUEZEUmNMeUxoVm9zX3NVb1pOSWpRT3VtZlltSnp6bFlfbGpyN3ltNmQybU56WUNKZXl5TmJSMEptaXpGaTZ1UG1kYU5qRnIxbnVwYmFSLVV4aFFqX1pnS05reHlXa2Z6QmhkUlpDOXhWNDI1RG8?oc=5"
+   "titel": "Nya förseningar för Ringhals reaktor – återstarten flyttas fram - SVT Nyheter",
+   "kalla": "SVT Nyheter",
+   "tid": "2026-12-08T06:02:22+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdS0zaHNRbm5QakJQTFgwSU9tOGFQVGFsOWxrMEsyeUJrMmtMOWRfQklTcmlXd1h4eVF4S1FoLUpyUUdjTTN5V3FISURIV2xyRmxrT1RjcjN0cjl0WXMwbERFcXdIbEdMcHdtZDBXUTBNdngtX1Q4UE5Hc3dTTlhqTnMzTktRa3d4UW9lVVVLaEdwMm12Z0JIZl8wYUtLNnhSZl8xM2V3?oc=5"
   }
  ]
 }
