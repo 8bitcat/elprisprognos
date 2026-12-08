@@ -1,7 +1,7 @@
 {
  "omrade": "SE2",
  "enhet": "SEK/kWh",
- "skapad": "2026-12-07T11:04",
+ "skapad": "2026-12-08T12:01",
  "forklaring": "medelfel = medelvärdet av |prognos − verkligt pris| för dygnets snittpris (SEK/kWh). Prognosen för SE2 är SE3:s huvudprognos plus en modell för prisskillnaden mot SE3.",
  "skarpt": {
   "kalla": "backtest",
@@ -63,7 +63,7 @@
     }
    ]
   },
-  "skarpa_prognoser_hittills": 5
+  "skarpa_prognoser_hittills": 6
  },
  "backtest": {
   "period": {

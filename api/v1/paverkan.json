@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-08T09:33",
- "prognosmorgon": "2026-12-07",
+ "skapad": "2026-12-08T11:47",
+ "prognosmorgon": "2026-12-08",
  "antal_upp": 5,
  "samlat": "mycket",
  "faktorer": [
@@ -76,16 +76,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,83kr",
+   "kort": "3,90kr",
    "niva": "mycket",
    "effekt": 1.307,
    "dagar": 45,
-   "eur_kwh": 0.3412,
-   "sek_kwh": 3.8257,
+   "eur_kwh": 0.3477,
+   "sek_kwh": 3.8986,
    "normalt_sek_kwh": 1.6831,
    "kurs": 11.212593,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,34 €/kWh (3,83 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,68 kr/kWh). Spotpris utan moms; kursen 11,21 kr/€ är från 8 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,35 €/kWh (3,90 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,68 kr/kWh). Spotpris utan moms; kursen 11,21 kr/€ är från 8 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   }
  ],
@@ -123,16 +123,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,83kr",
+   "kort": "3,90kr",
    "niva": "mycket",
    "effekt": 1.307,
    "dagar": 45,
-   "eur_kwh": 0.3412,
-   "sek_kwh": 3.8257,
+   "eur_kwh": 0.3477,
+   "sek_kwh": 3.8986,
    "normalt_sek_kwh": 1.6831,
    "kurs": 11.212593,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,34 €/kWh (3,83 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,68 kr/kWh). Spotpris utan moms; kursen 11,21 kr/€ är från 8 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,35 €/kWh (3,90 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,68 kr/kWh). Spotpris utan moms; kursen 11,21 kr/€ är från 8 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   },
   {
@@ -177,9 +177,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.9856,
+  "snitt": 1.9748,
   "normalt": 1.1612,
-  "mot_normalt": 0.71
+  "mot_normalt": 0.701
  },
  "validering": {
   "fran": "2022-12-02",
@@ -440,7 +440,7 @@
   {
    "titel": "Återstart av Ringhals 3 skjuts upp – för nionde gången - Affärsvärlden",
    "kalla": "Affärsvärlden",
-   "tid": "2026-12-07T14:28:18+00:00",
+   "tid": "2026-12-08T02:46:53+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3RHcUtacGF3aGlRNVFNUXIyTG92LVY3dzdPOEZYUEZEUmNMeUxoVm9zX3NVb1pOSWpRT3VtZlltSnp6bFlfbGpyN3ltNmQybU56WUNKZXl5TmJSMEptaXpGaTZ1UG1kYU5qRnIxbnVwYmFSLVV4aFFqX1pnS05reHlXa2Z6QmhkUlpDOXhWNDI1RG8?oc=5"
   },
   {
