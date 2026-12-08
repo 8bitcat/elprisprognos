@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-08T15:27",
+ "skapad": "2026-12-08T18:01",
  "prognosmorgon": "2026-12-08",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -13,10 +13,10 @@
    "effekt": 0.785,
    "dagar": 81,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 2 836 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "text": "3 av 6 reaktorer i drift; 2 906 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
    "detaljer": [
-    "Forsmark block 2: står still till 9 dec, 621 MW (oplanerat)",
+    "Forsmark block 2: står still till 8 dec, 691 MW (oplanerat)",
     "Ringhals block 3: står still till 28 dec, 1 081 MW",
     "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
    ]
@@ -99,10 +99,10 @@
    "effekt": 0.785,
    "dagar": 81,
    "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 2 836 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "text": "3 av 6 reaktorer i drift; 2 906 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
    "detaljer": [
-    "Forsmark block 2: står still till 9 dec, 621 MW (oplanerat)",
+    "Forsmark block 2: står still till 8 dec, 691 MW (oplanerat)",
     "Ringhals block 3: står still till 28 dec, 1 081 MW",
     "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
    ]
@@ -426,6 +426,12 @@
  },
  "nyheter": [
   {
+   "titel": "A 1,134-megawatt reactor on Sweden's west coast was taken off the grid days after returning from its yearly refueling, this time for a leaking reactor coolant pump, while its twin next door has been dark since May and had to unload its whole core to fix one valve - Autonocion.com",
+   "kalla": "Autonocion.com",
+   "tid": "2026-12-08T14:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVZUYyVzlQTVVJRmE5V2k1dVRYYnJXRklMdXlSY1dhZnRnMU5oNkJpWXhoeGRzaUV2bWRBRmhuei0tNURwOWNacExqb1lCbDV5dFZPUUZqemFneExNT3pnSWZVOEtFRDR4aXpPeU9yWWcwOU1ncFU0?oc=5"
+  },
+  {
    "titel": "Kärnkraften haltar mitt i elkrisen – ”väldigt olyckligt” - DI",
    "kalla": "DI",
    "tid": "2026-12-08T13:14:21+00:00",
@@ -442,12 +448,6 @@
    "kalla": "DI",
    "tid": "2026-12-08T07:14:50+00:00",
    "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdUp5RTFrUGM0blRWWG1ldGtGNUVGZWh2VkFiYlpyd1RyUHN2UlVidGZ1WTYyY1ZZSUc5dmZmNDZfUjVVZlpuVnRCZ19ocEtLWUJjSVFGWDBqeFlnYW9oVlMtT0hLZlE3d0ZDWXUyQjBCNzYwN1E?oc=5"
-  },
-  {
-   "titel": "Nya förseningar för Ringhals reaktor – återstarten flyttas fram - SVT Nyheter",
-   "kalla": "SVT Nyheter",
-   "tid": "2026-12-08T06:02:22+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdS0zaHNRbm5QakJQTFgwSU9tOGFQVGFsOWxrMEsyeUJrMmtMOWRfQklTcmlXd1h4eVF4S1FoLUpyUUdjTTN5V3FISURIV2xyRmxrT1RjcjN0cjl0WXMwbERFcXdIbEdMcHdtZDBXUTBNdngtX1Q4UE5Hc3dTTlhqTnMzTktRa3d4UW9lVVVLaEdwMm12Z0JIZl8wYUtLNnhSZl8xM2V3?oc=5"
   }
  ]
 }
