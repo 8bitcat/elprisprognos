@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-07T21:01",
+ "skapad": "2026-12-08T06:01",
  "prognosmorgon": "2026-12-07",
- "antal_upp": 4,
+ "antal_upp": 5,
  "samlat": "mycket",
  "faktorer": [
   {
@@ -40,24 +40,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "101%",
-   "niva": "positiv",
-   "effekt": -0.147,
-   "dagar": 182,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 101 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T12z).",
-   "historik": "Så brukar det gå: de 182 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
+   "kort": "58%",
+   "niva": "viss",
+   "effekt": 0.146,
+   "dagar": 135,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 58 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T18z).",
+   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "1°",
+   "kort": "-0°",
    "niva": "viss",
    "effekt": 0.121,
    "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "rubrik": "Kallare än normalt",
+   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -136,15 +136,27 @@
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   },
   {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "58%",
+   "niva": "viss",
+   "effekt": 0.146,
+   "dagar": 135,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 58 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T18z).",
+   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+  },
+  {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "1°",
+   "kort": "-0°",
    "niva": "viss",
    "effekt": 0.121,
    "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "rubrik": "Kallare än normalt",
+   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -161,18 +173,6 @@
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
-  },
-  {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "101%",
-   "niva": "positiv",
-   "effekt": -0.147,
-   "dagar": 182,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 101 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-07T12z).",
-   "historik": "Så brukar det gå: de 182 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % under det normala för månaden."
   }
  ],
  "prognos": {
@@ -428,7 +428,7 @@
   {
    "titel": "Återstart av Ringhals 3 skjuts upp – för nionde gången - Affärsvärlden",
    "kalla": "Affärsvärlden",
-   "tid": "2026-12-07T14:43:35+00:00",
+   "tid": "2026-12-07T14:28:18+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3RHcUtacGF3aGlRNVFNUXIyTG92LVY3dzdPOEZYUEZEUmNMeUxoVm9zX3NVb1pOSWpRT3VtZlltSnp6bFlfbGpyN3ltNmQybU56WUNKZXl5TmJSMEptaXpGaTZ1UG1kYU5qRnIxbnVwYmFSLVV4aFFqX1pnS05reHlXa2Z6QmhkUlpDOXhWNDI1RG8?oc=5"
   },
   {
