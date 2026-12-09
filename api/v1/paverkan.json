@@ -1,22 +1,21 @@
 {
- "skapad": "2026-12-08T21:02",
+ "skapad": "2026-12-09T06:05",
  "prognosmorgon": "2026-12-08",
- "antal_upp": 5,
+ "antal_upp": 4,
  "samlat": "mycket",
  "faktorer": [
   {
    "typ": "karnkraft",
    "namn": "Kärnkraft Sverige",
    "ikon": "⚛",
-   "kort": "3/6",
-   "niva": "mycket",
-   "effekt": 0.785,
-   "dagar": 81,
-   "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 2 906 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
-   "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
+   "kort": "4/6",
+   "niva": "viss",
+   "effekt": 0.167,
+   "dagar": 155,
+   "rubrik": "2 av 6 reaktorer i Sverige står still",
+   "text": "4 av 6 reaktorer i drift; 2 215 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "historik": "Så brukar det gå: de 155 dagar sedan december 2022 när det sett ut så här låg priset i snitt 17 % över det normala för månaden.",
    "detaljer": [
-    "Forsmark block 2: står still till 8 dec, 691 MW (oplanerat)",
     "Ringhals block 3: står still till 28 dec, 1 081 MW",
     "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
    ]
@@ -40,24 +39,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "62%",
-   "niva": "viss",
-   "effekt": 0.146,
-   "dagar": 135,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 62 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T12z).",
-   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+   "kort": "87%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T18z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "0°",
+   "kort": "-1°",
    "niva": "viss",
    "effekt": 0.121,
    "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "rubrik": "Kallare än normalt",
+   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 2 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -91,23 +90,6 @@
  ],
  "handelser": [
   {
-   "typ": "karnkraft",
-   "namn": "Kärnkraft Sverige",
-   "ikon": "⚛",
-   "kort": "3/6",
-   "niva": "mycket",
-   "effekt": 0.785,
-   "dagar": 81,
-   "rubrik": "Hälften av kärnkraften i Sverige står still",
-   "text": "3 av 6 reaktorer i drift; 2 906 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
-   "historik": "Så brukar det gå: de 81 dagar sedan december 2022 när det sett ut så här låg priset i snitt 78 % över det normala för månaden.",
-   "detaljer": [
-    "Forsmark block 2: står still till 8 dec, 691 MW (oplanerat)",
-    "Ringhals block 3: står still till 28 dec, 1 081 MW",
-    "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
-   ]
-  },
-  {
    "typ": "vatten",
    "namn": "Vatten",
    "ikon": "💧",
@@ -136,27 +118,31 @@
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   },
   {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "62%",
+   "typ": "karnkraft",
+   "namn": "Kärnkraft Sverige",
+   "ikon": "⚛",
+   "kort": "4/6",
    "niva": "viss",
-   "effekt": 0.146,
-   "dagar": 135,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 62 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T12z).",
-   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+   "effekt": 0.167,
+   "dagar": 155,
+   "rubrik": "2 av 6 reaktorer i Sverige står still",
+   "text": "4 av 6 reaktorer i drift; 2 215 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
+   "historik": "Så brukar det gå: de 155 dagar sedan december 2022 när det sett ut så här låg priset i snitt 17 % över det normala för månaden.",
+   "detaljer": [
+    "Ringhals block 3: står still till 28 dec, 1 081 MW",
+    "Ringhals block 4: står still till 15 dec, 1 134 MW (oplanerat)"
+   ]
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "0°",
+   "kort": "-1°",
    "niva": "viss",
    "effekt": 0.121,
    "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "rubrik": "Kallare än normalt",
+   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 2 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -173,6 +159,18 @@
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
+  },
+  {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "87%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T18z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   }
  ],
  "prognos": {
@@ -426,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "China overtakes France in nuclear power - Aju Press",
+   "kalla": "Aju Press",
+   "tid": "2026-12-08T22:25:24+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ud1B3ci04clhNenFGb0VRckFkTTRVcjRHeUFfbk9OSGJXcFJCNFduaFlJVmc3NV9Da05LcmU2ME9IWVJFUGFPTFVHQnBrZ1R3Sl9mTlZUay02aDQ?oc=5"
+  },
+  {
    "titel": "A 1,134-megawatt reactor on Sweden's west coast was taken off the grid days after returning from its yearly refueling, this time for a leaking reactor coolant pump, while its twin next door has been dark since May and had to unload its whole core to fix one valve - Autonocion.com",
    "kalla": "Autonocion.com",
    "tid": "2026-12-08T14:00:00+00:00",
@@ -442,12 +446,6 @@
    "kalla": "Nu.se",
    "tid": "2026-12-08T07:47:15+00:00",
    "lank": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjduZFNPcW12bFVocm1iaGc3dHliNDVUdTJucHdJQllrazhjRzNlSk9tdGZaX3JSQmFWajZQaWJ5MFFRQ2hRdjNxWEIyakFUTmp3empjU3J0YjJVeUs3QjljZExXeU9mOWlsb21Qc3pJM2w1WkhILVBEcmhUc3V2bFBjWE9kNm8?oc=5"
-  },
-  {
-   "titel": "Återstart av reaktor på Ringhals skjuts upp - DI",
-   "kalla": "DI",
-   "tid": "2026-12-08T07:14:50+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OdUp5RTFrUGM0blRWWG1ldGtGNUVGZWh2VkFiYlpyd1RyUHN2UlVidGZ1WTYyY1ZZSUc5dmZmNDZfUjVVZlpuVnRCZ19ocEtLWUJjSVFGWDBqeFlnYW9oVlMtT0hLZlE3d0ZDWXUyQjBCNzYwN1E?oc=5"
   }
  ]
 }
