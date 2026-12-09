@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-09T06:05",
+ "skapad": "2026-12-09T09:03",
  "prognosmorgon": "2026-12-08",
  "antal_upp": 4,
  "samlat": "mycket",
@@ -39,12 +39,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "87%",
+   "kort": "85%",
    "niva": "normal",
    "effekt": 0.051,
    "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T18z).",
+   "text": "Vindkraften i Sverige väntas ge 85 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-09T00z).",
    "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
@@ -164,12 +164,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "87%",
+   "kort": "85%",
    "niva": "normal",
    "effekt": 0.051,
    "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-08T18z).",
+   "text": "Vindkraften i Sverige väntas ge 85 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-09T00z).",
    "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   }
  ],
@@ -424,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "Belgian electricity imports hit record levels amid nuclear power plant maintenance - Belga Share",
+   "kalla": "Belga Share",
+   "tid": "2026-12-09T05:39:15+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWtGQ1dSeXBiYk8yaGFEX2I3MTg4a0l4M1NSMGd0aWFHYmx2ZThIbWlFSnI4REduMXFCQmZCeEo5eW9QUTliZXhBZjJ2dEJiZXkwUmthdnRmN2s1cWdzUzhZV05GdjZvR3liUlh6OEdlbG81TTEyMWVCQjc4cTc3X21fMFFnTlRmNUtkSm0tM21mdjNHZjdLR0RGallFY3NGZE9NSDVGQUhkUS1vZWZVaGdLa01HZWFiSVpmeFViX2FUVmVDNkFGRHVnS1JHaThV?oc=5"
+  },
+  {
    "titel": "China overtakes France in nuclear power - Aju Press",
    "kalla": "Aju Press",
    "tid": "2026-12-08T22:25:24+00:00",
@@ -440,12 +446,6 @@
    "kalla": "DI",
    "tid": "2026-12-08T13:14:21+00:00",
    "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VBNXA2VmlKN2JXRWJZcU5oS2RNbHJRV3VqeW1rZEdPX2VFQmZ5TGdtU1JKeFgwY1JieWdtbkFKaXdvRHJ5VXN0YV9McHYzdVNfRkF3T3JYdGo2QnZYdjNteFk3UmU2cTRGand5Rk9tZlhEbUVlWWJYeTN2cXo5NzVxRVVFUQ?oc=5"
-  },
-  {
-   "titel": "Nytt bakslag för kärnkraft i Sverige – reaktorn står still över jul - Nu.se",
-   "kalla": "Nu.se",
-   "tid": "2026-12-08T07:47:15+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjduZFNPcW12bFVocm1iaGc3dHliNDVUdTJucHdJQllrazhjRzNlSk9tdGZaX3JSQmFWajZQaWJ5MFFRQ2hRdjNxWEIyakFUTmp3empjU3J0YjJVeUs3QjljZExXeU9mOWlsb21Qc3pJM2w1WkhILVBEcmhUc3V2bFBjWE9kNm8?oc=5"
   }
  ]
 }
