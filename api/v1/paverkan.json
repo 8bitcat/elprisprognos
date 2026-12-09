@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-09T15:06",
+ "skapad": "2026-12-09T18:01",
  "prognosmorgon": "2026-12-09",
  "antal_upp": 4,
  "samlat": "mycket",
@@ -424,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "Din pompösa stil är bara fånig, Carl-Oskar Bohlin - Aftonbladet",
+   "kalla": "Aftonbladet",
+   "tid": "2026-12-09T15:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjk2ZVF2OVE4NG41MHdOaGJNbVJSNnVtYWlkdVBWcWJQazhDZFZRTlNlTWRzTi1CdFY3ZllyUm9obVlIbW9ka3A2Nlk1MDZhaXhBNFc1dnNMeWVJd3N4WWlkUXZ4UV9LX3Z6dkppQ05ZYnVXSmU3TTJiR3VUWXZ0VlhpOEx2Uzh5d01pN1VuNnJHb3hQeGJYWVZqTU5nb3M?oc=5"
+  },
+  {
    "titel": "Belgium's electricity imports rise to record high — Anadolu Agency - UA.NEWS",
    "kalla": "UA.NEWS",
    "tid": "2026-12-09T09:01:04+00:00",
@@ -440,12 +446,6 @@
    "kalla": "Autonocion.com",
    "tid": "2026-12-08T14:00:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVZUYyVzlQTVVJRmE5V2k1dVRYYnJXRklMdXlSY1dhZnRnMU5oNkJpWXhoeGRzaUV2bWRBRmhuei0tNURwOWNacExqb1lCbDV5dFZPUUZqemFneExNT3pnSWZVOEtFRDR4aXpPeU9yWWcwOU1ncFU0?oc=5"
-  },
-  {
-   "titel": "Kärnkraften haltar mitt i elkrisen – ”väldigt olyckligt” - DI",
-   "kalla": "DI",
-   "tid": "2026-12-08T13:14:21+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VBNXA2VmlKN2JXRWJZcU5oS2RNbHJRV3VqeW1rZEdPX2VFQmZ5TGdtU1JKeFgwY1JieWdtbkFKaXdvRHJ5VXN0YV9McHYzdVNfRkF3T3JYdGo2QnZYdjNteFk3UmU2cTRGand5Rk9tZlhEbUVlWWJYeTN2cXo5NzVxRVVFUQ?oc=5"
   }
  ]
 }
