@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-10T13:17",
+ "skapad": "2026-12-10T15:14",
  "prognosmorgon": "2026-12-10",
  "antal_upp": 4,
  "samlat": "mycket",
@@ -39,12 +39,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "75%",
+   "kort": "87%",
    "niva": "normal",
    "effekt": 0.051,
    "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 75 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T00z).",
+   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T06z).",
    "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
@@ -164,12 +164,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "75%",
+   "kort": "87%",
    "niva": "normal",
    "effekt": 0.051,
    "dagar": 220,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 75 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T00z).",
+   "text": "Vindkraften i Sverige väntas ge 87 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T06z).",
    "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   }
  ],
@@ -424,28 +424,28 @@
  },
  "nyheter": [
   {
+   "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
+   "kalla": "TV4 Nyheterna",
+   "tid": "2026-12-10T13:22:32+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUxmVXVmS0c5T0d0VmpHdlBxay0zOG9rdGRYcFdTQ0oxNlkzeEdBNzlKLW9LMTNKeU9pQzExdTN6V2ZqVW5hazVnbms0SHdHS3VIMEtxSlNqZEVRZmlfWkpVa01ydWF1dW1NS0RCaXBNSFhLYkRON2pDYkM2SW0xdWljZVkycVBBNXplOUlRckJ5MzRqaGlzUGQ4bzdVd2prSVIw?oc=5"
+  },
+  {
+   "titel": "Stängda kärnkraftsreaktorer kan kosta 30 miljarder i vinter - Affärsvärlden",
+   "kalla": "Affärsvärlden",
+   "tid": "2026-12-09T18:49:03+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGlrWWhOYW9SOElybFY3OTJtWDZEeWVvV1ZDZS1XU0tlWEszb2R0UmMwRnFfc1hVV0N2czRYTTRKTjBlRG5lS1Z4Wm1peGt5VDNROHo5UFRMdXA2QXR6ampYczRSQjdEOUZpR1d1SkZWcmZzNnNrWldvZThlTkhJU1o3SldOYms0Ymdic1JDd04yZURiT0NJbWtrZmVRcFdlZEVFbQ?oc=5"
+  },
+  {
    "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
    "kalla": "The Brussels Times",
-   "tid": "2026-12-09T18:22:09+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODZuQmNCMVhTSFBOYnFPM2tzTXJnRWRrT3hBc2UyUzViQ1VITk54Ny15Y0VUdVFmQXhYX3lCQ0YtY1hNbWg5dGFmZFk5ZXV4amhxVkU2bC16RURLZVhCdjFWVFdKc3oxeVB3VENUOHRUaEpSekVOOENpdk1BSTVrX0pMTDFtZmdlX1hOVW9fV2s5amdNTTlFT3NZSldsTEVQNFpCUFF2M3RMbE5OdGU0WkhqQ0kzMXZSbEFR?oc=5"
+   "tid": "2026-12-09T15:34:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHBUV0RTbHh6Nk9kYlkzcmV6TjBBWDFib29vRGd0TUtIUGttZ1NsQjVlcFI0MmVOcTlqay1sbVN2N211NjJNNGo3YVl3cVlFcXU5bjJDOFZEQ3RiVTJ6ZUtMWnBWcUlFbXNnVm9LUVpsUUY5enRhalpKTXR1TFYxLUNIUWhYTkpEZDZDS21rM09UMlo3c3B1cmJXSmdxR0RlUU9LLWJxYmlCT0JydlFKSjhxRVlMak1XcHkybkItR3F4bGc4WVE?oc=5"
   },
   {
    "titel": "Din pompösa stil är bara fånig, Carl-Oskar Bohlin - Aftonbladet",
    "kalla": "Aftonbladet",
    "tid": "2026-12-09T15:00:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjk2ZVF2OVE4NG41MHdOaGJNbVJSNnVtYWlkdVBWcWJQazhDZFZRTlNlTWRzTi1CdFY3ZllyUm9obVlIbW9ka3A2Nlk1MDZhaXhBNFc1dnNMeWVJd3N4WWlkUXZ4UV9LX3Z6dkppQ05ZYnVXSmU3TTJiR3VUWXZ0VlhpOEx2Uzh5d01pN1VuNnJHb3hQeGJYWVZqTU5nb3M?oc=5"
-  },
-  {
-   "titel": "Belgium's electricity imports rise to record high — Anadolu Agency - UA.NEWS",
-   "kalla": "UA.NEWS",
-   "tid": "2026-12-09T09:01:04+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUl4WC1LbVpjVFY4WmEtZmhjQzJrNVdhMDRBaUVIWkRzTWVicDJMWE5LUG5OUjlOVVQ1WG1PcXVZTjQ4MkRHY2U3ekJpbDZNWkV2NWxKNlZTUGV4LWhzek9ibEx2RW9Hdk5QbG5GUktDMDJJLVB4UXJDd28tdUEwRGhEUF9GSjQ0T2JhNlNwUlBPU1liQnVqY2lfSDdHUQ?oc=5"
-  },
-  {
-   "titel": "France confirms plans to build eight new nuclear reactors at four sites - AOL.co.uk",
-   "kalla": "AOL.co.uk",
-   "tid": "2026-12-09T06:59:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT01Mb0JnSDJkUk9lS0tqWjFGaU5LVlFFSGt0eS0yZXgyNk5kcWw4Wld6UmM1eFBNaWRadVY5UFFQa0xsd1FXcExxcVpwMjA3NmRTUmxFMDZpNHA5eE5LZjd2ZUl3QnBaQmVkemNMZ3FfcUYwLTMzV0xWXzhQaUpwdHJhTE5Cdw?oc=5"
   }
  ]
 }
