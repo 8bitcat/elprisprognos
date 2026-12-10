@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-10T09:02",
- "prognosmorgon": "2026-12-09",
+ "skapad": "2026-12-10T11:10",
+ "prognosmorgon": "2026-12-10",
  "antal_upp": 4,
  "samlat": "mycket",
  "faktorer": [
@@ -63,28 +63,28 @@
    "typ": "vatten",
    "namn": "Vatten",
    "ikon": "💧",
-   "kort": "63%",
+   "kort": "62%",
    "niva": "mycket",
    "effekt": 0.647,
    "dagar": 102,
    "rubrik": "Lite vatten i Norges magasin",
-   "text": "Norges vattenmagasin är fyllda till 63 %, 14 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
+   "text": "Norges vattenmagasin är fyllda till 62 %, 13 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
    "historik": "Så brukar det gå: de 102 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,84kr",
+   "kort": "3,24kr",
    "niva": "mycket",
    "effekt": 1.307,
    "dagar": 45,
-   "eur_kwh": 0.3417,
-   "sek_kwh": 3.8423,
+   "eur_kwh": 0.2879,
+   "sek_kwh": 3.2373,
    "normalt_sek_kwh": 1.6879,
    "kurs": 11.244661,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,34 €/kWh (3,84 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 10 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,29 €/kWh (3,24 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 10 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   }
  ],
@@ -93,28 +93,28 @@
    "typ": "vatten",
    "namn": "Vatten",
    "ikon": "💧",
-   "kort": "63%",
+   "kort": "62%",
    "niva": "mycket",
    "effekt": 0.647,
    "dagar": 102,
    "rubrik": "Lite vatten i Norges magasin",
-   "text": "Norges vattenmagasin är fyllda till 63 %, 14 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
+   "text": "Norges vattenmagasin är fyllda till 62 %, 13 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
    "historik": "Så brukar det gå: de 102 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,84kr",
+   "kort": "3,24kr",
    "niva": "mycket",
    "effekt": 1.307,
    "dagar": 45,
-   "eur_kwh": 0.3417,
-   "sek_kwh": 3.8423,
+   "eur_kwh": 0.2879,
+   "sek_kwh": 3.2373,
    "normalt_sek_kwh": 1.6879,
    "kurs": 11.244661,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,34 €/kWh (3,84 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 10 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,29 €/kWh (3,24 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 10 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
   },
   {
@@ -175,9 +175,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.766,
+  "snitt": 1.6449,
   "normalt": 1.1612,
-  "mot_normalt": 0.521
+  "mot_normalt": 0.417
  },
  "validering": {
   "fran": "2022-12-02",
@@ -424,12 +424,6 @@
  },
  "nyheter": [
   {
-   "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
-   "kalla": "TV4 Nyheterna",
-   "tid": "2026-12-10T06:29:01+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUxmVXVmS0c5T0d0VmpHdlBxay0zOG9rdGRYcFdTQ0oxNlkzeEdBNzlKLW9LMTNKeU9pQzExdTN6V2ZqVW5hazVnbms0SHdHS3VIMEtxSlNqZEVRZmlfWkpVa01ydWF1dW1NS0RCaXBNSFhLYkRON2pDYkM2SW0xdWljZVkycVBBNXplOUlRckJ5MzRqaGlzUGQ4bzdVd2prSVIw?oc=5"
-  },
-  {
    "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
    "kalla": "The Brussels Times",
    "tid": "2026-12-09T18:22:09+00:00",
@@ -446,6 +440,12 @@
    "kalla": "UA.NEWS",
    "tid": "2026-12-09T09:01:04+00:00",
    "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUl4WC1LbVpjVFY4WmEtZmhjQzJrNVdhMDRBaUVIWkRzTWVicDJMWE5LUG5OUjlOVVQ1WG1PcXVZTjQ4MkRHY2U3ekJpbDZNWkV2NWxKNlZTUGV4LWhzek9ibEx2RW9Hdk5QbG5GUktDMDJJLVB4UXJDd28tdUEwRGhEUF9GSjQ0T2JhNlNwUlBPU1liQnVqY2lfSDdHUQ?oc=5"
+  },
+  {
+   "titel": "France confirms plans to build eight new nuclear reactors at four sites - AOL.co.uk",
+   "kalla": "AOL.co.uk",
+   "tid": "2026-12-09T06:59:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT01Mb0JnSDJkUk9lS0tqWjFGaU5LVlFFSGt0eS0yZXgyNk5kcWw4Wld6UmM1eFBNaWRadVY5UFFQa0xsd1FXcExxcVpwMjA3NmRTUmxFMDZpNHA5eE5LZjd2ZUl3QnBaQmVkemNMZ3FfcUYwLTMzV0xWXzhQaUpwdHJhTE5Cdw?oc=5"
   }
  ]
 }
