@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-11T18:01",
+ "skapad": "2026-12-11T21:02",
  "prognosmorgon": "2026-12-11",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -44,7 +44,7 @@
    "effekt": 0.121,
    "dagar": 150,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-11T06z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-11T12z).",
    "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -154,7 +154,7 @@
    "effekt": 0.121,
    "dagar": 150,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-11T06z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-11T12z).",
    "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -436,16 +436,16 @@
    "lank": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Kc2xwZ3NBQWM0M0JEbHBSdnpUZlA5ZUVzYjFaOUZ3ZGhSYnFleWxiV2RuQThCN0Y2d1M5S08yRzlCbTZPdUdPaHZvdUw3eFVQRVhoeGkwQWFCMHo1OC03T1RreXRJNlYtV1RvQm5DQ1lHQmc?oc=5"
   },
   {
-   "titel": "Börsen faller djupare – datacenter oroar: ”Likheter med 2018” - EFN",
-   "kalla": "EFN",
-   "tid": "2026-12-11T05:28:50+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OTzh2V2pUNTBOaFRWZ1N0Z2NlNUkwTG5GclhEZ3B3NElQUVRmLW4wM2ctclppbFlwTTZoYThZdXV3OVAzS0Y1LTJwZUtpV2lRQ2R2ZThmbVc4dWdiQTV1VEpERlJ2VXB4VlFGc1lLWnh3MXU3eWFMRk5vYw?oc=5"
+   "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
+   "kalla": "The Brussels Times",
+   "tid": "2026-12-09T15:34:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHBUV0RTbHh6Nk9kYlkzcmV6TjBBWDFib29vRGd0TUtIUGttZ1NsQjVlcFI0MmVOcTlqay1sbVN2N211NjJNNGo3YVl3cVlFcXU5bjJDOFZEQ3RiVTJ6ZUtMWnBWcUlFbXNnVm9LUVpsUUY5enRhalpKTXR1TFYxLUNIUWhYTkpEZDZDS21rM09UMlo3c3B1cmJXSmdxR0RlUU9LLWJxYmlCT0JydlFKSjhxRVlMak1XcHkybkItR3F4bGc4WVE?oc=5"
   },
   {
-   "titel": "France’s €100bn nuclear revival moves ahead as EDF commits to six plants - Periskopi",
-   "kalla": "Periskopi",
-   "tid": "2026-12-10T19:18:35+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzB3NHQzaXM2c29mQXQ1OG5rTTZ2TzYyMUtjcEo4ZXJSekc4eFFZWDQzNHo1aXhDd0dnZ0xMS25fN3FXelNrUnJzMHc4NWE1bmRqdXVqWHJfYTJUVlVHQ2lxdjNOZ0RHT29rX2ZNVGI4eDRsNnZYV0wwSy1VQ2J4dlJ3OHAxdEh2aFo3WFVodk9hRTBCM1Y5STUyQlo?oc=5"
+   "titel": "Stockholm bracing for heavy snowfall as storm set to move down coast - The Local Sweden",
+   "kalla": "The Local Sweden",
+   "tid": "2026-12-09T09:58:45+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOMFE5M2pDSFBVVmptdVp2M2dITkhlUy1uMlFkWVg2TU5sd1Ewc0N5Mmw1cXN4Y0dOdk1zak5hRDVWYWxNa2VaTlBxN2pFMG1qQWlISVlLVkVVTURDakZnNy1qTGRuTThCM3ZaZ3JKVHNqbl8wX2dzdzlpcjJFMlRKVEZqM0Z3QVgwcGNlQVg5b3FWblpiRnkwQjBlcjZjb0EzYko4OW1kdnJPODhMNGZzcDhyTTdQVnRHUmY4TW1uRG1fQ0o2UGJESmU1OXdkYzJRZEh5ZWRPenlWZS1fdWJWT3lGdHF3M1RUOFZsRnQyd1hfbzBQRWhxeDlITnpXc3Raa2Roc0Q3cUxHZzFnTW9lc1h4UDAwNFV4VmNRQ2NIalF5Vkhpb1JYNklpbjdUZUxsS1hhWVJqVmJYZllEV1hzQkhOQmJsOXh1NVNMY0JTXzRsUURtYkIwc0hoOTlOSU1jRFFLZDA3OUMzdGctWDlBN1BvV2tTUGFwZmcyS29seHdsUENkWEJyMDNpeUhJNGdmZEVuSnZSTlNIbFAzeVk1c0g1cFlpWW1k?oc=5"
   }
  ]
 }
