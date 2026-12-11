@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-11T09:02",
- "prognosmorgon": "2026-12-10",
+ "skapad": "2026-12-11T10:48",
+ "prognosmorgon": "2026-12-11",
  "antal_upp": 5,
  "samlat": "mycket",
  "faktorer": [
@@ -75,17 +75,17 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,25kr",
+   "kort": "2,74kr",
    "niva": "mycket",
-   "effekt": 1.307,
-   "dagar": 45,
-   "eur_kwh": 0.2879,
-   "sek_kwh": 3.2467,
+   "effekt": 0.66,
+   "dagar": 65,
+   "eur_kwh": 0.2429,
+   "sek_kwh": 2.7393,
    "normalt_sek_kwh": 1.6928,
    "kurs": 11.277299,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,29 €/kWh (3,25 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 11 dec. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
+   "text": "0,24 €/kWh (2,74 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 11 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 65 dagar sedan december 2022 när det sett ut så här låg priset i snitt 66 % över det normala för månaden."
   }
  ],
  "handelser": [
@@ -105,17 +105,17 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "3,25kr",
+   "kort": "2,74kr",
    "niva": "mycket",
-   "effekt": 1.307,
-   "dagar": 45,
-   "eur_kwh": 0.2879,
-   "sek_kwh": 3.2467,
+   "effekt": 0.66,
+   "dagar": 65,
+   "eur_kwh": 0.2429,
+   "sek_kwh": 2.7393,
    "normalt_sek_kwh": 1.6928,
    "kurs": 11.277299,
    "rubrik": "Högt elpris i Tyskland",
-   "text": "0,29 €/kWh (3,25 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 11 dec. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 45 dagar sedan december 2022 när det sett ut så här låg priset i snitt 131 % över det normala för månaden."
+   "text": "0,24 €/kWh (2,74 kr/kWh) i snitt senaste veckan, normalt i december 0,15 €/kWh (1,69 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 11 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 65 dagar sedan december 2022 när det sett ut så här låg priset i snitt 66 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -175,9 +175,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.6449,
+  "snitt": 2.0381,
   "normalt": 1.1612,
-  "mot_normalt": 0.417
+  "mot_normalt": 0.755
  },
  "validering": {
   "fran": "2022-12-02",
@@ -424,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
+   "kalla": "EFN",
+   "tid": "2026-12-11T09:19:11+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
+  },
+  {
    "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
    "kalla": "The Brussels Times",
    "tid": "2026-12-09T15:34:35+00:00",
@@ -433,19 +439,13 @@
    "titel": "Stockholm bracing for heavy snowfall as storm set to move down coast - The Local Sweden",
    "kalla": "The Local Sweden",
    "tid": "2026-12-09T09:58:45+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNcFVmaDAzQVN1cjExUUZfU2tyVTVWNjMtcTY4Vmpvdmk2aW12dnAwUE1yM29NRVFOS3NYMXo4ZzZpS3ZFTkE0OTNrR0dfVy04Yk1wMlB2ejhjX2NOTjQtSUNrMmJCVzlyRnh0NEY4Qy1EOEFrTlFIOEVzcmNCdlFOOGFBY0dFclB3UHdBTVlpcW1kZFhZalNjSTE4M2J5elh4YkdLdlFLTkl1WXc5Mkg3MlFqeW9DYjVIcDB4RUtqUmNRWVIwMHJCX0V3enRHaGVQTUJubDR1WlJ6ZW5zd0UxUnQyUWxteDNIYl94bkJCLTZVa20ybEw5Q2pvajh0S3cyVXZaUmxIdldRRFhFeWhuOGNwUkFlM3d0UFh3enZDcWFybEloc250RkJydnVod05OZHl5RDZORGZ5X3dIeTdmaDJ4aDNXM0p4RlZhMEZKSmlmSHZVN0d0bG80NENHS3R6UWpSTE1yd3ltZWZFajZFUXRxSTR1QnpDSy1xYWhpQXBRRG5hUml1aEl0Tnl6dmhva0ZwNHAtYzFUZk9yNmFQb2pQeTUxa09k?oc=5"
+   "lank": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNb21kU3JxRXRYWDl2dHBweVZKMDVmRkNxTUpxa0RKWmZQeHNlb1FlWmFXNGpFUEwyMFY5UFdveFpOc0tmczRiVHJMam5KSllJMWZvVTIzd3pzdWFLeUJFUk5tUDFuUlhWZXItVF9FcVBfNm10ZlNMVVVlSjBFa2lKMk5DdEhFdkhzZTd3Rkg3eDhhOGRoU0FTMWdVUUxHYTdIYkVONzNIWTVGY00tSDZ1bG1SQ3NjRTRKWjR0TnNnYXU2QTlCZERFMFNpeEJ4OHpRbDZ2MXl6XzhzRlo0T2psaEpKT3hDZ0ZCLWRJTEVCSk5teW44cFlDelNiRFdBR2FYRlp1YlFuR002bzI5b09WNkgzX3dOckk4czFiMkZBY1l1R0s1cUVJSjNTMm5WNDBEdkpqeWM4d3pIa1pqcUFYU3RoU0kzYXdsdTR0aHNjS3BLVGlqYVhpZjRFbFBNbmJUdnZnXzM3WVJyUEhEZWtkRHFXZk5kVkpwLTVuRlJiQ3dfMFV0Skl2N05pNFRBZ3E1cksxbllrOTdPWmxTWXpfQXI3UzNMTy1y?oc=5"
   },
   {
    "titel": "Belgium's electricity imports rise to record high — Anadolu Agency - UA.NEWS",
    "kalla": "UA.NEWS",
    "tid": "2026-12-09T09:01:04+00:00",
    "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUl4WC1LbVpjVFY4WmEtZmhjQzJrNVdhMDRBaUVIWkRzTWVicDJMWE5LUG5OUjlOVVQ1WG1PcXVZTjQ4MkRHY2U3ekJpbDZNWkV2NWxKNlZTUGV4LWhzek9ibEx2RW9Hdk5QbG5GUktDMDJJLVB4UXJDd28tdUEwRGhEUF9GSjQ0T2JhNlNwUlBPU1liQnVqY2lfSDdHUQ?oc=5"
-  },
-  {
-   "titel": "France confirms plans to build eight new nuclear reactors at four sites - AOL.co.uk",
-   "kalla": "AOL.co.uk",
-   "tid": "2026-12-09T06:59:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT01Mb0JnSDJkUk9lS0tqWjFGaU5LVlFFSGt0eS0yZXgyNk5kcWw4Wld6UmM1eFBNaWRadVY5UFFQa0xsd1FXcExxcVpwMjA3NmRTUmxFMDZpNHA5eE5LZjd2ZUl3QnBaQmVkemNMZ3FfcUYwLTMzV0xWXzhQaUpwdHJhTE5Cdw?oc=5"
   }
  ]
 }
