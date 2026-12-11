@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-10T21:01",
+ "skapad": "2026-12-11T06:02",
  "prognosmorgon": "2026-12-10",
- "antal_upp": 4,
+ "antal_upp": 5,
  "samlat": "mycket",
  "faktorer": [
   {
@@ -39,24 +39,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "81%",
-   "niva": "normal",
-   "effekt": 0.051,
-   "dagar": 220,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 81 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T12z).",
-   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
+   "kort": "53%",
+   "niva": "viss",
+   "effekt": 0.121,
+   "dagar": 150,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T18z).",
+   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-2°",
+   "kort": "-3°",
    "niva": "stor",
    "effekt": 0.368,
    "dagar": 144,
    "rubrik": "Kallare än normalt",
-   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 3 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "-3 °C i snitt de närmaste tre dygnen där folk bor, 4 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 144 dagar sedan december 2022 när det sett ut så här låg priset i snitt 37 % över det normala för månaden."
   },
   {
@@ -121,12 +121,12 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-2°",
+   "kort": "-3°",
    "niva": "stor",
    "effekt": 0.368,
    "dagar": 144,
    "rubrik": "Kallare än normalt",
-   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 3 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "-3 °C i snitt de närmaste tre dygnen där folk bor, 4 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 144 dagar sedan december 2022 när det sett ut så här låg priset i snitt 37 % över det normala för månaden."
   },
   {
@@ -146,6 +146,18 @@
    ]
   },
   {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "53%",
+   "niva": "viss",
+   "effekt": 0.121,
+   "dagar": 150,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T18z).",
+   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+  },
+  {
    "typ": "finland",
    "namn": "Finland",
    "ikon": "🇫🇮",
@@ -159,18 +171,6 @@
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
-  },
-  {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "81%",
-   "niva": "normal",
-   "effekt": 0.051,
-   "dagar": 220,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 81 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-10T12z).",
-   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   }
  ],
  "prognos": {
@@ -430,22 +430,22 @@
    "lank": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGlrWWhOYW9SOElybFY3OTJtWDZEeWVvV1ZDZS1XU0tlWEszb2R0UmMwRnFfc1hVV0N2czRYTTRKTjBlRG5lS1Z4Wm1peGt5VDNROHo5UFRMdXA2QXR6ampYczRSQjdEOUZpR1d1SkZWcmZzNnNrWldvZThlTkhJU1o3SldOYms0Ymdic1JDd04yZURiT0NJbWtrZmVRcFdlZEVFbQ?oc=5"
   },
   {
-   "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
-   "kalla": "The Brussels Times",
-   "tid": "2026-12-09T15:34:35+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHBUV0RTbHh6Nk9kYlkzcmV6TjBBWDFib29vRGd0TUtIUGttZ1NsQjVlcFI0MmVOcTlqay1sbVN2N211NjJNNGo3YVl3cVlFcXU5bjJDOFZEQ3RiVTJ6ZUtMWnBWcUlFbXNnVm9LUVpsUUY5enRhalpKTXR1TFYxLUNIUWhYTkpEZDZDS21rM09UMlo3c3B1cmJXSmdxR0RlUU9LLWJxYmlCT0JydlFKSjhxRVlMak1XcHkybkItR3F4bGc4WVE?oc=5"
+   "titel": "France confirms plans to build eight new nuclear reactors at four sites - AOL.co.uk",
+   "kalla": "AOL.co.uk",
+   "tid": "2026-12-09T06:59:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT01Mb0JnSDJkUk9lS0tqWjFGaU5LVlFFSGt0eS0yZXgyNk5kcWw4Wld6UmM1eFBNaWRadVY5UFFQa0xsd1FXcExxcVpwMjA3NmRTUmxFMDZpNHA5eE5LZjd2ZUl3QnBaQmVkemNMZ3FfcUYwLTMzV0xWXzhQaUpwdHJhTE5Cdw?oc=5"
   },
   {
-   "titel": "Stockholm bracing for heavy snowfall as storm set to move down coast - The Local Sweden",
-   "kalla": "The Local Sweden",
-   "tid": "2026-12-09T09:58:45+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNaGlNYWRON01fc2EteWZkTzdTRUhkc0F4dnVGQl9SbFpQY1Q4ZDNveEd1YWVMUlc3amF0dGJXUzFOd3JsSUw1QVZhaXF1dURqZEJ6eXpwdkwxX0dHWkxOUFEzMkhoNkh0dENEQzZoRnVmeV9pb0dqa3VQRWdmVXdMdWtzOHI4aklFeUpLUDZETnI1T2F3a1k4bG9ZMGgyUjBhbC15eEc5NU5USDJ0dmVab254N1RFZzZaQVgzQWdMMkhvN1FaMVd0a1Y1Ymduak9Nb1JUQThwN2dRWXpsd1BOQUpqNUx3RVBobU9rWjBqVW14VW9PRW5BOTBlaUh2MndkLUZ2dkVyR0IwOW4yWHRHai1IdHVreDd4RktqanVkYS1uYUp0NDFncHhJdzRZMk83YWlpdUNnVVJOUTdZZHV2T1pIdHJYNDZtQnR4V2dfNENjTFZ6TWNHejlKYlAzM1VDSkU3Y2pnamdFdGp6M3VkWWFmdTJYRTBvWkhkbnlzN0xER21sRkt6d0ctUVFaUnI4ek0xZWNaeWtQSmg5Zk1iSlR4WW0xRXp6?oc=5"
+   "titel": "Macron announces eight more French nuclear reactors despite cost, climate concerns - Reuters",
+   "kalla": "Reuters",
+   "tid": "2026-12-08T17:57:26+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEVaaTU2QmJWR2xnYm1BNzNtc0xTWGladWhuRzZJV3ZEV0JyZ1FManFabzg0N1oxUzJzZEQzUUJkSHJOTU1zUlM1enh5WDVfWXJLZ2kzVTdxM2V3VWNCVEExeDJJNjFPeFpxblVBVlBRQU1KSnJqY3d1VWh0Z3JJckpEenJKSWtBOEFKUmRHTzJ0dWNZbFZFSVhMVVlRM0t5QmFQV196dDdhakVNbDRGNE9IaWxSdw?oc=5"
   },
   {
-   "titel": "Belgium's electricity imports rise to record high — Anadolu Agency - UA.NEWS",
-   "kalla": "UA.NEWS",
-   "tid": "2026-12-09T09:01:04+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUl4WC1LbVpjVFY4WmEtZmhjQzJrNVdhMDRBaUVIWkRzTWVicDJMWE5LUG5OUjlOVVQ1WG1PcXVZTjQ4MkRHY2U3ekJpbDZNWkV2NWxKNlZTUGV4LWhzek9ibEx2RW9Hdk5QbG5GUktDMDJJLVB4UXJDd28tdUEwRGhEUF9GSjQ0T2JhNlNwUlBPU1liQnVqY2lfSDdHUQ?oc=5"
+   "titel": "Kärnkraften haltar mitt i elkrisen – ”väldigt olyckligt” - DI",
+   "kalla": "DI",
+   "tid": "2026-12-08T13:14:21+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3VBNXA2VmlKN2JXRWJZcU5oS2RNbHJRV3VqeW1rZEdPX2VFQmZ5TGdtU1JKeFgwY1JieWdtbkFKaXdvRHJ5VXN0YV9McHYzdVNfRkF3T3JYdGo2QnZYdjNteFk3UmU2cTRGand5Rk9tZlhEbUVlWWJYeTN2cXo5NzVxRVVFUQ?oc=5"
   }
  ]
 }
