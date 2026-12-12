@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-12T18:01",
+ "skapad": "2026-12-12T21:09",
  "prognosmorgon": "2026-12-12",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -17,7 +17,7 @@
    "historik": "Så brukar det gå: de 155 dagar sedan december 2022 när det sett ut så här låg priset i snitt 17 % över det normala för månaden.",
    "detaljer": [
     "Ringhals block 3: står still till 28 dec, 1 081 MW",
-    "Ringhals block 4: står still till 13 dec, 1 134 MW (oplanerat)"
+    "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
    ]
   },
   {
@@ -39,12 +39,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "34%",
+   "kort": "30%",
    "niva": "stor",
    "effekt": 0.448,
    "dagar": 384,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 34 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T06z).",
+   "text": "Vindkraften i Sverige väntas ge 30 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T12z).",
    "historik": "Så brukar det gå: de 384 dagar sedan december 2022 när det sett ut så här låg priset i snitt 45 % över det normala för månaden."
   },
   {
@@ -121,12 +121,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "34%",
+   "kort": "30%",
    "niva": "stor",
    "effekt": 0.448,
    "dagar": 384,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 34 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T06z).",
+   "text": "Vindkraften i Sverige väntas ge 30 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T12z).",
    "historik": "Så brukar det gå: de 384 dagar sedan december 2022 när det sett ut så här låg priset i snitt 45 % över det normala för månaden."
   },
   {
@@ -142,7 +142,7 @@
    "historik": "Så brukar det gå: de 155 dagar sedan december 2022 när det sett ut så här låg priset i snitt 17 % över det normala för månaden.",
    "detaljer": [
     "Ringhals block 3: står still till 28 dec, 1 081 MW",
-    "Ringhals block 4: står still till 13 dec, 1 134 MW (oplanerat)"
+    "Ringhals block 4: står still till 14 dec, 1 134 MW (oplanerat)"
    ]
   },
   {
@@ -424,28 +424,28 @@
  },
  "nyheter": [
   {
-   "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
-   "kalla": "TV4 Nyheterna",
-   "tid": "2026-12-12T16:05:48+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUxmVXVmS0c5T0d0VmpHdlBxay0zOG9rdGRYcFdTQ0oxNlkzeEdBNzlKLW9LMTNKeU9pQzExdTN6V2ZqVW5hazVnbms0SHdHS3VIMEtxSlNqZEVRZmlfWkpVa01ydWF1dW1NS0RCaXBNSFhLYkRON2pDYkM2SW0xdWljZVkycVBBNXplOUlRckJ5MzRqaGlzUGQ4bzdVd2prSVIw?oc=5"
-  },
-  {
    "titel": "Ringhals står fortsatt still – så ser planerna för ny kärnkraft ut - Börskollen",
    "kalla": "Börskollen",
    "tid": "2026-12-12T07:00:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVgwaGhMODR5SnhJQVE5Zk9SZm1raXhkWF8wM19FYllsdE1VUDdPb0RMSm92UUlMQW1fcEJFeW4wRkxmdjktVmx4UEM4RGtXRmlrM1V3eUdQSVl3b2pEUTJXV1VyZmJKSGdJUngxZUZMbm9uR25WNnlISU9VWWJFSDdSQlRyOGpaODh1LXRQRDFGeXM4aEFZeVlpM09uWFpsWUVn?oc=5"
   },
   {
-   "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
-   "kalla": "EFN",
-   "tid": "2026-12-12T06:43:39+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
-  },
-  {
    "titel": "Knallrött i USA – Dow tappade 3,1 procent: ”Varnar Fed” - EFN",
    "kalla": "EFN",
    "tid": "2026-12-11T09:22:30+00:00",
    "lank": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Kc2xwZ3NBQWM0M0JEbHBSdnpUZlA5ZUVzYjFaOUZ3ZGhSYnFleWxiV2RuQThCN0Y2d1M5S08yRzlCbTZPdUdPaHZvdUw3eFVQRVhoeGkwQWFCMHo1OC03T1RreXRJNlYtV1RvQm5DQ1lHQmc?oc=5"
+  },
+  {
+   "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
+   "kalla": "EFN",
+   "tid": "2026-12-11T09:19:11+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
+  },
+  {
+   "titel": "France’s €100bn nuclear revival moves ahead as EDF commits to six plants - Periskopi",
+   "kalla": "Periskopi",
+   "tid": "2026-12-10T19:18:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzB3NHQzaXM2c29mQXQ1OG5rTTZ2TzYyMUtjcEo4ZXJSekc4eFFZWDQzNHo1aXhDd0dnZ0xMS25fN3FXelNrUnJzMHc4NWE1bmRqdXVqWHJfYTJUVlVHQ2lxdjNOZ0RHT29rX2ZNVGI4eDRsNnZYV0wwSy1VQ2J4dlJ3OHAxdEh2aFo3WFVodk9hRTBCM1Y5STUyQlo?oc=5"
   }
  ]
 }
