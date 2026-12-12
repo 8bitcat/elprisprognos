@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-12T13:23",
+ "skapad": "2026-12-12T15:02",
  "prognosmorgon": "2026-12-12",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -39,12 +39,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "36%",
+   "kort": "34%",
    "niva": "stor",
    "effekt": 0.448,
    "dagar": 384,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 36 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T00z).",
+   "text": "Vindkraften i Sverige väntas ge 34 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T06z).",
    "historik": "Så brukar det gå: de 384 dagar sedan december 2022 när det sett ut så här låg priset i snitt 45 % över det normala för månaden."
   },
   {
@@ -56,7 +56,7 @@
    "effekt": 0.121,
    "dagar": 469,
    "rubrik": "Kallare än normalt",
-   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 3 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -121,12 +121,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "36%",
+   "kort": "34%",
    "niva": "stor",
    "effekt": 0.448,
    "dagar": 384,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 36 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T00z).",
+   "text": "Vindkraften i Sverige väntas ge 34 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-12T06z).",
    "historik": "Så brukar det gå: de 384 dagar sedan december 2022 när det sett ut så här låg priset i snitt 45 % över det normala för månaden."
   },
   {
@@ -154,7 +154,7 @@
    "effekt": 0.121,
    "dagar": 469,
    "rubrik": "Kallare än normalt",
-   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 2 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 3 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -424,28 +424,28 @@
  },
  "nyheter": [
   {
-   "titel": "Ringhals står fortsatt still – så ser planerna för ny kärnkraft ut - Börskollen",
-   "kalla": "Börskollen",
-   "tid": "2026-12-12T07:00:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVgwaGhMODR5SnhJQVE5Zk9SZm1raXhkWF8wM19FYllsdE1VUDdPb0RMSm92UUlMQW1fcEJFeW4wRkxmdjktVmx4UEM4RGtXRmlrM1V3eUdQSVl3b2pEUTJXV1VyZmJKSGdJUngxZUZMbm9uR25WNnlISU9VWWJFSDdSQlRyOGpaODh1LXRQRDFGeXM4aEFZeVlpM09uWFpsWUVn?oc=5"
-  },
-  {
-   "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
-   "kalla": "EFN",
-   "tid": "2026-12-12T06:43:39+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
-  },
-  {
-   "titel": "Knallrött i USA – Dow tappade 3,1 procent: ”Varnar Fed” - EFN",
-   "kalla": "EFN",
-   "tid": "2026-12-11T09:22:30+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Kc2xwZ3NBQWM0M0JEbHBSdnpUZlA5ZUVzYjFaOUZ3ZGhSYnFleWxiV2RuQThCN0Y2d1M5S08yRzlCbTZPdUdPaHZvdUw3eFVQRVhoeGkwQWFCMHo1OC03T1RreXRJNlYtV1RvQm5DQ1lHQmc?oc=5"
-  },
-  {
    "titel": "France’s €100bn nuclear revival moves ahead as EDF commits to six plants - Periskopi",
    "kalla": "Periskopi",
    "tid": "2026-12-10T19:18:35+00:00",
    "lank": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzB3NHQzaXM2c29mQXQ1OG5rTTZ2TzYyMUtjcEo4ZXJSekc4eFFZWDQzNHo1aXhDd0dnZ0xMS25fN3FXelNrUnJzMHc4NWE1bmRqdXVqWHJfYTJUVlVHQ2lxdjNOZ0RHT29rX2ZNVGI4eDRsNnZYV0wwSy1VQ2J4dlJ3OHAxdEh2aFo3WFVodk9hRTBCM1Y5STUyQlo?oc=5"
+  },
+  {
+   "titel": "Belgian electricity imports at record high due to nuclear power plant maintenance - The Brussels Times",
+   "kalla": "The Brussels Times",
+   "tid": "2026-12-09T15:34:35+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHBUV0RTbHh6Nk9kYlkzcmV6TjBBWDFib29vRGd0TUtIUGttZ1NsQjVlcFI0MmVOcTlqay1sbVN2N211NjJNNGo3YVl3cVlFcXU5bjJDOFZEQ3RiVTJ6ZUtMWnBWcUlFbXNnVm9LUVpsUUY5enRhalpKTXR1TFYxLUNIUWhYTkpEZDZDS21rM09UMlo3c3B1cmJXSmdxR0RlUU9LLWJxYmlCT0JydlFKSjhxRVlMak1XcHkybkItR3F4bGc4WVE?oc=5"
+  },
+  {
+   "titel": "Stockholm bracing for heavy snowfall as storm set to move down coast - The Local Sweden",
+   "kalla": "The Local Sweden",
+   "tid": "2026-12-09T09:58:45+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQRUs3T2FnMW9pMmhGcTNYYzRFUUctWXA3dFJ2Rm9xRWVYNDFCRXdBX3M2M3c4aFY1bmhWNERRdDd2d2hPa3pkUlVSanFhNmJsZWd3OTJjYnpQM2stRXF4ZkM3T2dXLWRYRmphZDdVNEdxaGpaanVBNXNFYy1uQUxiMzRwU1ZOVkltX2hyZjdXa1hINk00WnpGdDJQbDdaaFhaM2owQ0dhUldWWlB1WDNXLTBQTjZSd00tcHdhZTh4RkNhUG1ITXN1dmlyc1FYNGYxS2JuNjZDX1FVR0FpQ1VTMEE1TlhlMFZnZFRyTlhiT2xYdXVVVnhYQy0xbURwUDdEYU9JVnF1cHdsSkNzM2kzakEwcDRQcnFLeWJEcXdvb3pPT3dMd3loeHBUOHlYcVpNTU9ZZVVUcy1hT3RpX2s3Zk52RHM2ZFVkTXV1WERRWlVxc1JpaTBsV3J1VHFKMWM5RHUzT0FsRWdzekdfRFNBUmR1OWstTEUzY2lvNnNFbWZIOEM1S1FLb3FQOE5MU1FSTnd2b3B6anlBd0hNcVVadWRzazNNZFk4?oc=5"
+  },
+  {
+   "titel": "Belgium's electricity imports rise to record high — Anadolu Agency - UA.NEWS",
+   "kalla": "UA.NEWS",
+   "tid": "2026-12-09T09:01:04+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUl4WC1LbVpjVFY4WmEtZmhjQzJrNVdhMDRBaUVIWkRzTWVicDJMWE5LUG5OUjlOVVQ1WG1PcXVZTjQ4MkRHY2U3ekJpbDZNWkV2NWxKNlZTUGV4LWhzek9ibEx2RW9Hdk5QbG5GUktDMDJJLVB4UXJDd28tdUEwRGhEUF9GSjQ0T2JhNlNwUlBPU1liQnVqY2lfSDdHUQ?oc=5"
   }
  ]
 }
