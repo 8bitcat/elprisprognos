@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-13T11:40",
+ "skapad": "2026-12-13T12:01",
  "prognosmorgon": "2026-12-13",
  "antal_upp": 5,
  "samlat": "mycket",
@@ -424,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "Skogkär: Sol och vårade av Miljöpartiet - Bulletin",
+   "kalla": "Bulletin",
+   "tid": "2026-12-13T05:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xUjd2WUg3VUVGdFF2cnJJX2ZuRko3VHZpekNrZTRiM1BPdFU4LVJnOUVvWWtTQmRpbm5PTkY4YVExMG9IeGl2eUlqTWxsNGhZb2FKSmp2OWczenQxcU9XRUgwbkhKVEVNSmc?oc=5"
+  },
+  {
    "titel": "Nytt stopp i kärnkraften – ”påverkar elpriserna” - TV4 Nyheterna",
    "kalla": "TV4 Nyheterna",
    "tid": "2026-12-12T22:57:02+00:00",
@@ -440,12 +446,6 @@
    "kalla": "Liberal.hr",
    "tid": "2026-12-12T09:21:07+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVpRSGxkRWJsZXpMRlBDcE9fc1g2SEVHSHRoUkJHaE85MWlMRktIbnVlOUlnREdGOF9SXzhsVXVFV1VYWVBZY1dhcU1VSlo2ZUNNQms0QTJkcDJ0RzltV3lvZzlzWVF5VlN2dVFFR2VJRG1ZZWJsUm94a1pxX3d1MW1WZXRrd29FRTgyMEhGRWJWRGdjcm9kbng5YUpFaWxaMHo5VE1JUmMxVXc?oc=5"
-  },
-  {
-   "titel": "Ringhals står fortsatt still – så ser planerna för ny kärnkraft ut - Börskollen",
-   "kalla": "Börskollen",
-   "tid": "2026-12-12T07:00:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVgwaGhMODR5SnhJQVE5Zk9SZm1raXhkWF8wM19FYllsdE1VUDdPb0RMSm92UUlMQW1fcEJFeW4wRkxmdjktVmx4UEM4RGtXRmlrM1V3eUdQSVl3b2pEUTJXV1VyZmJKSGdJUngxZUZMbm9uR25WNnlISU9VWWJFSDdSQlRyOGpaODh1LXRQRDFGeXM4aEFZeVlpM09uWFpsWUVn?oc=5"
   }
  ]
 }
