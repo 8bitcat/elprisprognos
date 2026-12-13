@@ -1,9 +1,9 @@
 {
   "betalning": true,
-  "provdagar": 14,
+  "provdagar": 0,
   "gratisDygn": 2,
   "annons": false,
   "annonsTimmar": 12,
   "annonsTest": true,
-  "om": "Brytare för Elprisprognos-appen (Carl 2026-12-03/07). betalning: true slår på låsningen (på sedan 2026-12-13, Carl: «öppna köpen»); provdagar räknas från första starten; gratisDygn = prognosdygn framåt som alltid är gratis. annons: belöningsannonsen (av sedan 2026-12-13, Google har inte granskat AdMob-appen) som låser upp hela prognosen i annonsTimmar timmar (appen 1.2+); annonsTest: true = Googles testannonser (medan vi provar i TestFlight), false = riktiga annonser."
+  "om": "Brytare för Elprisprognos-appen (Carl 2026-12-03/07). betalning: true slår på låsningen (på sedan 2026-12-13, Carl: «öppna köpen»; provdagar 0 sedan 2026-12-13: «sätt låset från början dag 3»); provdagar räknas från första starten; gratisDygn = prognosdygn framåt som alltid är gratis. annons: belöningsannonsen (av sedan 2026-12-13, Google har inte granskat AdMob-appen) som låser upp hela prognosen i annonsTimmar timmar (appen 1.2+); annonsTest: true = Googles testannonser (medan vi provar i TestFlight), false = riktiga annonser."
 }
