@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-13T21:51",
+ "skapad": "2026-12-14T06:13",
  "prognosmorgon": "2026-12-13",
- "antal_upp": 5,
+ "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
   {
@@ -39,25 +39,25 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "54%",
-   "niva": "viss",
-   "effekt": 0.121,
-   "dagar": 150,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 54 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-13T12z).",
-   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+   "kort": "86%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 86 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-13T18z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "0°",
-   "niva": "viss",
-   "effekt": 0.121,
-   "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "0 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+   "kort": "3°",
+   "niva": "positiv",
+   "effekt": -0.139,
+   "dagar": 520,
+   "rubrik": "Mildare än normalt",
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 520 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
    "typ": "vatten",
@@ -134,30 +134,6 @@
    ]
   },
   {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "54%",
-   "niva": "viss",
-   "effekt": 0.121,
-   "dagar": 150,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 54 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-13T12z).",
-   "historik": "Så brukar det gå: de 150 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
-  },
-  {
-   "typ": "temp",
-   "namn": "Temperatur",
-   "ikon": "🌡",
-   "kort": "0°",
-   "niva": "viss",
-   "effekt": 0.121,
-   "dagar": 469,
-   "rubrik": "Normal temperatur",
-   "text": "0 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 469 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
-  },
-  {
    "typ": "finland",
    "namn": "Finland",
    "ikon": "🇫🇮",
@@ -171,6 +147,30 @@
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
+  },
+  {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "86%",
+   "niva": "normal",
+   "effekt": 0.051,
+   "dagar": 220,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 86 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-13T18z).",
+   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
+  },
+  {
+   "typ": "temp",
+   "namn": "Temperatur",
+   "ikon": "🌡",
+   "kort": "3°",
+   "niva": "positiv",
+   "effekt": -0.139,
+   "dagar": 520,
+   "rubrik": "Mildare än normalt",
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 520 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   }
  ],
  "prognos": {
@@ -424,6 +424,12 @@
  },
  "nyheter": [
   {
+   "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
+   "kalla": "EFN",
+   "tid": "2026-12-13T09:18:26+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
+  },
+  {
    "titel": "Skogkär: Sol och vårade av Miljöpartiet - Bulletin",
    "kalla": "Bulletin",
    "tid": "2026-12-13T05:00:00+00:00",
@@ -440,12 +446,6 @@
    "kalla": "MLQ.ai",
    "tid": "2026-12-12T20:22:38+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZER3cjRkVlNiVEIzVThjOC1weTMzWi1UTzBVZmpQUTFiR3hqY0xYdGVNUmppOEJQOXBKWjZHYWl6akpxYXI2Ujd1M0YzN3ZuRzlfYjcyMjRsVFgtNUFPWkd3NHM5MTVPeUZvOWdzR1BBcTRJRFFPeWtBdU1ha2Y0aGtQZzYxbUNFd1k4MA?oc=5"
-  },
-  {
-   "titel": "The Price of Ideology: Swedes Are Now Paying for a 40-Year War Against Nuclear Energy - Liberal.hr",
-   "kalla": "Liberal.hr",
-   "tid": "2026-12-12T09:21:07+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVpRSGxkRWJsZXpMRlBDcE9fc1g2SEVHSHRoUkJHaE85MWlMRktIbnVlOUlnREdGOF9SXzhsVXVFV1VYWVBZY1dhcU1VSlo2ZUNNQms0QTJkcDJ0RzltV3lvZzlzWVF5VlN2dVFFR2VJRG1ZZWJsUm94a1pxX3d1MW1WZXRrd29FRTgyMEhGRWJWRGdjcm9kbng5YUpFaWxaMHo5VE1JUmMxVXc?oc=5"
   }
  ]
 }
