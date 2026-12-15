@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-15T00:05",
+ "skapad": "2026-12-15T06:02",
  "prognosmorgon": "2026-12-14",
- "antal_upp": 2,
+ "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
   {
@@ -38,13 +38,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "78%",
-   "niva": "normal",
-   "effekt": 0.051,
-   "dagar": 220,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 78 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-14T12z).",
-   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
+   "kort": "62%",
+   "niva": "viss",
+   "effekt": 0.146,
+   "dagar": 135,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 62 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-14T18z).",
+   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -101,6 +101,18 @@
    "historik": "Så brukar det gå: de 102 dagar sedan december 2022 när det sett ut så här låg priset i snitt 65 % över det normala för månaden."
   },
   {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "62%",
+   "niva": "viss",
+   "effekt": 0.146,
+   "dagar": 135,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 62 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-14T18z).",
+   "historik": "Så brukar det gå: de 135 dagar sedan december 2022 när det sett ut så här låg priset i snitt 15 % över det normala för månaden."
+  },
+  {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
@@ -145,18 +157,6 @@
    "detaljer": [
     "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
-  },
-  {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "78%",
-   "niva": "normal",
-   "effekt": 0.051,
-   "dagar": 220,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 78 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-14T12z).",
-   "historik": "Så brukar det gå: de 220 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -424,7 +424,7 @@
   {
    "titel": "Stoppad kärnkraft driver upp elpriserna: “Vi har varit fega” - EFN",
    "kalla": "EFN",
-   "tid": "2026-12-14T19:53:59+00:00",
+   "tid": "2026-12-15T02:29:45+00:00",
    "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GdThJcjFzTXVWcVh3dDJpY014RjRxU25Sc0FubEl1QjRtSWJ4QnZTUVA3MTY5a25mXzJKdDI2MHp3XzNxVjQza2hkQnZxU0hXbk5vbVpEbnB3bEdHVnQ0aDFEVm9jUjhsRlU3azFES09DOElMc0liaHRSZG0?oc=5"
   },
   {
