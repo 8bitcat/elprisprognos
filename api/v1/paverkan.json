@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-16T01:29",
+ "skapad": "2026-12-16T06:08",
  "prognosmorgon": "2026-12-14",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -38,12 +38,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "49%",
+   "kort": "41%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 49 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T12z).",
+   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T18z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -104,12 +104,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "49%",
+   "kort": "41%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 49 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T12z).",
+   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T18z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -422,6 +422,12 @@
  },
  "nyheter": [
   {
+   "titel": "EDF Approves €1 Billion Investment to Boost French Nuclear Manufacturing - Yahoo Finance",
+   "kalla": "Yahoo Finance",
+   "tid": "2026-12-16T03:30:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tXV0Y2NXE5QkRVUElvOUp0VXpabzY0aEk1d25xNGtlb3lSVHZUajJ2WHpqbTZrelBUbTNDdWlXZ3E2alU4ZThzRl9kSHVDM2dLMDN1QkVFVFU3TW1LVENKejJwRkRibzNtU3ZvMHpsVEFiS1dIMkpTWXNPcGlhaFF4NUFFeTB2VExaLWROLWMzMDA5?oc=5"
+  },
+  {
    "titel": "EDF: The EDF Board of Directors Authorises Framatome to Invest in the Construction of a New Forge at Le Creusot - Yahoo Finance",
    "kalla": "Yahoo Finance",
    "tid": "2026-12-15T17:00:00+00:00",
@@ -438,12 +444,6 @@
    "kalla": "Affärsvärlden",
    "tid": "2026-12-15T04:28:47+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW5GUkZyTnp5TUlKSlBsNUV3T2l1a1NHNmF0TGF5dFdjLURZSG9leEVsUnNuVllnZTVqcjFILUppWlNCck51VUJOcXM4UUx2MHcwTEFnZWQ3LW1VYTZrV0Myc01PcEZ1ZDRUT1A5VUIwT0N5TU0wTVlJWTV3Ry1MLVV3?oc=5"
-  },
-  {
-   "titel": "Sweden's Ringhals 4 nuclear reactor halves output on steam leak - MLQ.ai",
-   "kalla": "MLQ.ai",
-   "tid": "2026-12-14T13:17:38+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdWZ0N1Bkc2VFdVZtYUE0MzRUaFJaLTV1RE5reTZIdGxqNmFqQXRHOTdqaW5BREtfcUR1MjkwcE16TkQ5WmRDYUVEU3BlZEpZU1lnekNMXzhXNXpDcklyN2tHMi1hVUF2aVpxWGthOGM5SkktS3h1N0pNOUx4aTV4eXFuN2hTT3ZvS204?oc=5"
   }
  ]
 }
