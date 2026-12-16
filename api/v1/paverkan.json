@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-16T10:59",
+ "skapad": "2026-12-16T15:07",
  "prognosmorgon": "2026-12-16",
  "antal_upp": 4,
  "samlat": "mycket",
@@ -38,24 +38,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "40%",
+   "kort": "51%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T00z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T06z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "2°",
+   "kort": "3°",
    "niva": "positiv",
    "effekt": -0.143,
    "dagar": 523,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 523 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
@@ -79,11 +79,11 @@
    "effekt": 0.137,
    "dagar": 408,
    "eur_kwh": 0.1724,
-   "sek_kwh": 1.955,
-   "normalt_sek_kwh": 1.7843,
-   "kurs": 11.339927,
+   "sek_kwh": 1.9601,
+   "normalt_sek_kwh": 1.789,
+   "kurs": 11.369434,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,79 kr/kWh). Spotpris utan moms; kursen 11,37 kr/€ är från 17 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   }
  ],
@@ -119,12 +119,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "40%",
+   "kort": "51%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T00z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T06z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -136,11 +136,11 @@
    "effekt": 0.137,
    "dagar": 408,
    "eur_kwh": 0.1724,
-   "sek_kwh": 1.955,
-   "normalt_sek_kwh": 1.7843,
-   "kurs": 11.339927,
+   "sek_kwh": 1.9601,
+   "normalt_sek_kwh": 1.789,
+   "kurs": 11.369434,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,79 kr/kWh). Spotpris utan moms; kursen 11,37 kr/€ är från 17 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -162,12 +162,12 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "2°",
+   "kort": "3°",
    "niva": "positiv",
    "effekt": -0.143,
    "dagar": 523,
    "rubrik": "Mildare än normalt",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 2 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 523 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   }
  ],
@@ -422,28 +422,28 @@
  },
  "nyheter": [
   {
-   "titel": "EDF Approves €1 Billion Investment to Boost French Nuclear Manufacturing - Yahoo Finance",
-   "kalla": "Yahoo Finance",
-   "tid": "2026-12-16T03:30:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2tXV0Y2NXE5QkRVUElvOUp0VXpabzY0aEk1d25xNGtlb3lSVHZUajJ2WHpqbTZrelBUbTNDdWlXZ3E2alU4ZThzRl9kSHVDM2dLMDN1QkVFVFU3TW1LVENKejJwRkRibzNtU3ZvMHpsVEFiS1dIMkpTWXNPcGlhaFF4NUFFeTB2VExaLWROLWMzMDA5?oc=5"
+   "titel": "Westinghouse signs fuel contract for Finland's Olkiluoto 3 reactor through 2037 - Mugglehead Investment Magazine",
+   "kalla": "Mugglehead Investment Magazine",
+   "tid": "2026-12-16T13:30:26+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84a2NuLWlpRjBpYzU2Sml0WGJFZXNPendUU1p4aVZuR0luenVRVUtIc21tWlZxcUdBckluZ00yUnpzOEstQkptSnFjVlBhUVZ5OW1HdzNaVzlwQjU0REdEak0wMEVpbUpuRDYzclVuQ254WjhBWHV2UzlIU3k?oc=5"
   },
   {
-   "titel": "EDF: The EDF Board of Directors Authorises Framatome to Invest in the Construction of a New Forge at Le Creusot - Yahoo Finance",
-   "kalla": "Yahoo Finance",
-   "tid": "2026-12-15T17:00:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGxIbXJ4VWJRT2JvdlAtX3BkVU9ISEd1TFVLVjJHN1l3SG02c3RLV3NXMFhzdnFOR3VJY3Z6Z3pLaUIwenNBNlhWc2lCbXRleDQ3V3ZfU01FbTlSemM2Q2xwcmREQjBYbG9ydWMtakY2TW1IMHUyRnZmd0pUbFRwdzM5Y0ZNMzN2NWtGbEZGb1doWFNuMEE?oc=5"
+   "titel": "Ringhals 4 fasar andra turbinen 16 december lite tidigare - Vattenfall",
+   "kalla": "Vattenfall",
+   "tid": "2026-12-16T13:27:48+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG51d0NlYzhaN1p2NUFEcl9iQVA3TWVZUzg3RVJvbEVaVGpVd2RtelU1VkVfY1lWNFVqRklkSS10QTBkcDg4cDdLakFTTnc3XzdwUXVkWTR0dlFDV0QwYklEZzNrSjRqSWdkY2E1eWFuclVTUUtuZXRsSmg1eVFLVklPQTh0aVl5UGE3eGd5N2F0bU95Q0V1WlEwZ2dwbGxlQkdDNFlJbUpLSGd6TlJNVGxn?oc=5"
   },
   {
-   "titel": "Heysham 1 nuclear plant: boiler leak led to outage and CO2 leak resulted in regulatory action - New Civil Engineer",
-   "kalla": "New Civil Engineer",
-   "tid": "2026-12-15T13:55:21+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNallMWTAwMWVXZnNWOXQxQ0ZOLTVmSmZhSy1oc1lxRjFTR2I2Zm5kSUV5dThKZFZtU20xeEtOUFVwVmc1YU0tTUp0LUVZUnNHQm9wNHJ4cVVpNGNwa3NhZHFnQVNORkhPMEw1QTBfY2tIZ0VzYTBPODNEXzFRS01zVFRNT1NHSVpyNnd0ZzdFRVRadlJmZ0gxUVBOeWZkd1EwNk1hZlhJaGQ0NVlwMGd4SGJZSHRsTkNLY0FZcWR3bTZleFVUbGdXd2NVaVZHVTQ3c0JGakI2MXI3UDQ?oc=5"
+   "titel": "TVO And Westinghouse Sign Long-Term Agreement For Olkiluoto-3 Fuel Supply - NucNet",
+   "kalla": "NucNet",
+   "tid": "2026-12-16T12:24:50+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzU4cVAtd2tTd3JXSUc2MGRqYU9PY2F2bU9odlBLSU15MTFhTzdKZ0xZMEFjdnpYT0htU3JtNzNQX3ZIb24zakpIVGdFdDRCcmhhbk9UZE9jczl4dGQwdkcwR05rU0ZKbUJEVXhFU2RFUVVhSFlBZFhDckp3LWVhb3RpdTNZOTBzc2IwMTVDRjFYazNWXzhRY0VtOFRDa1FlRFRjZEJqWUwtcDB6WTlRUw?oc=5"
   },
   {
-   "titel": "Återstarten av Ringhals 4 försenas igen - Affärsvärlden",
-   "kalla": "Affärsvärlden",
-   "tid": "2026-12-15T04:28:47+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRW5GUkZyTnp5TUlKSlBsNUV3T2l1a1NHNmF0TGF5dFdjLURZSG9leEVsUnNuVllnZTVqcjFILUppWlNCck51VUJOcXM4UUx2MHcwTEFnZWQ3LW1VYTZrV0Myc01PcEZ1ZDRUT1A5VUIwT0N5TU0wTVlJWTV3Ry1MLVV3?oc=5"
+   "titel": "Belgian nuclear power plants are most likely to shut down in 2025, according to new government agreement - oEnergetice.cz",
+   "kalla": "oEnergetice.cz",
+   "tid": "2026-12-16T12:14:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNEZHclo4cWZPOE1JTjB6RTJKTnM4NU5jT2ZRTkUyT1pBQ2ozckR1Um1sVGFRM25tYjB1RVhsOFhRa3BPQWctR2wxcjZFTzZMVUJ4UXVZZU9VclliS0pCUTBRTlMzTnZXaHhIVkJTams3Y3liWThxdTZVQlE5N0t3LXpXdGhaSGN2R0lIYnRsSXB4TG9QaUlrUWJGQzdhcXB0OVFUdkg1c094V0NHM0FCNjhTMXAwOGJaZDNJTTQ0RkVJOVBFVEtWMktmbFZmSzg0NVRXUjJn?oc=5"
   }
  ]
 }
