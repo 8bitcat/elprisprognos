@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-16T09:10",
- "prognosmorgon": "2026-12-14",
+ "skapad": "2026-12-16T10:59",
+ "prognosmorgon": "2026-12-16",
  "antal_upp": 4,
  "samlat": "mycket",
  "faktorer": [
@@ -74,16 +74,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "2,19kr",
+   "kort": "1,96kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.193,
-   "sek_kwh": 2.1886,
+   "eur_kwh": 0.1724,
+   "sek_kwh": 1.955,
    "normalt_sek_kwh": 1.7843,
    "kurs": 11.339927,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,19 €/kWh (2,19 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   }
  ],
@@ -131,16 +131,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "2,19kr",
+   "kort": "1,96kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.193,
-   "sek_kwh": 2.1886,
+   "eur_kwh": 0.1724,
+   "sek_kwh": 1.955,
    "normalt_sek_kwh": 1.7843,
    "kurs": 11.339927,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,19 €/kWh (2,19 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,34 kr/€ är från 16 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -173,9 +173,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.708,
+  "snitt": 1.5799,
   "normalt": 1.1953,
-  "mot_normalt": 0.429
+  "mot_normalt": 0.322
  },
  "validering": {
   "fran": "2022-12-02",
