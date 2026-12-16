@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-16T06:08",
+ "skapad": "2026-12-16T09:10",
  "prognosmorgon": "2026-12-14",
- "antal_upp": 3,
+ "antal_upp": 4,
  "samlat": "mycket",
  "faktorer": [
   {
@@ -23,27 +23,27 @@
    "typ": "finland",
    "namn": "Finland",
    "ikon": "🇫🇮",
-   "kort": "5/5",
-   "niva": "normal",
-   "effekt": -0.027,
-   "dagar": 1230,
-   "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
-   "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
-   "historik": "Så brukar det gå: de 1230 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
+   "kort": "4/5",
+   "niva": "viss",
+   "effekt": 0.117,
+   "dagar": 216,
+   "rubrik": "1 av 5 reaktorer i Finland står still",
+   "text": "4 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 264 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
+   "historik": "Så brukar det gå: de 216 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden.",
    "detaljer": [
-    "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
+    "Loviisa block 2: står still till 16 dec, 264 MW (oplanerat)"
    ]
   },
   {
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "41%",
+   "kort": "40%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T18z).",
+   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T00z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -101,15 +101,30 @@
    "historik": "Så brukar det gå: de 110 dagar sedan december 2022 när det sett ut så här låg priset i snitt 63 % över det normala för månaden."
   },
   {
+   "typ": "finland",
+   "namn": "Finland",
+   "ikon": "🇫🇮",
+   "kort": "4/5",
+   "niva": "viss",
+   "effekt": 0.117,
+   "dagar": 216,
+   "rubrik": "1 av 5 reaktorer i Finland står still",
+   "text": "4 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 264 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
+   "historik": "Så brukar det gå: de 216 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden.",
+   "detaljer": [
+    "Loviisa block 2: står still till 16 dec, 264 MW (oplanerat)"
+   ]
+  },
+  {
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "41%",
+   "kort": "40%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-15T18z).",
+   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T00z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -141,21 +156,6 @@
    "historik": "Så brukar det gå: de 705 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % under det normala för månaden.",
    "detaljer": [
     "Ringhals block 3: står still till 28 dec, 1 081 MW"
-   ]
-  },
-  {
-   "typ": "finland",
-   "namn": "Finland",
-   "ikon": "🇫🇮",
-   "kort": "5/5",
-   "niva": "normal",
-   "effekt": -0.027,
-   "dagar": 1230,
-   "rubrik": "Kärnkraft i Finland stoppas de närmaste dygnen",
-   "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
-   "historik": "Så brukar det gå: de 1230 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
-   "detaljer": [
-    "Loviisa block 2: stopp 16 dec–16 dec, 264 MW (oplanerat)"
    ]
   },
   {
