@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-16T18:03",
+ "skapad": "2026-12-16T21:03",
  "prognosmorgon": "2026-12-16",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "51%",
+   "kort": "45%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T06z).",
+   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T12z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -102,12 +102,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "51%",
+   "kort": "45%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T06z).",
+   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T12z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -420,7 +420,7 @@
   {
    "titel": "Ringhals 4 fasar andra turbinen 16 december lite tidigare - Vattenfall",
    "kalla": "Vattenfall",
-   "tid": "2026-12-16T16:26:46+00:00",
+   "tid": "2026-12-16T19:27:50+00:00",
    "lank": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSG51d0NlYzhaN1p2NUFEcl9iQVA3TWVZUzg3RVJvbEVaVGpVd2RtelU1VkVfY1lWNFVqRklkSS10QTBkcDg4cDdLakFTTnc3XzdwUXVkWTR0dlFDV0QwYklEZzNrSjRqSWdkY2E1eWFuclVTUUtuZXRsSmg1eVFLVklPQTh0aVl5UGE3eGd5N2F0bU95Q0V1WlEwZ2dwbGxlQkdDNFlJbUpLSGd6TlJNVGxn?oc=5"
   },
   {
