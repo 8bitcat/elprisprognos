@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-16T21:03",
+ "skapad": "2026-12-17T06:06",
  "prognosmorgon": "2026-12-16",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -36,13 +36,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "45%",
-   "niva": "viss",
-   "effekt": 0.137,
-   "dagar": 152,
+   "kort": "38%",
+   "niva": "stor",
+   "effekt": 0.443,
+   "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T12z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 38 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T18z).",
+   "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -102,13 +102,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "45%",
-   "niva": "viss",
-   "effekt": 0.137,
-   "dagar": 152,
+   "kort": "38%",
+   "niva": "stor",
+   "effekt": 0.443,
+   "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T12z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 38 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-16T18z).",
+   "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
@@ -418,6 +418,12 @@
  },
  "nyheter": [
   {
+   "titel": "TVO and Westinghouse reach agreement on fuel deliveries for Olkiluoto 3 - SightLine | U308",
+   "kalla": "SightLine | U308",
+   "tid": "2026-12-16T19:29:26+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWFHSEFSclhGd1hLUmNhUERILTBVR3lRTl9GRGxnaUQxOENaZmIxa0hqR1QwMnhBbWlJVmpWNGV3bFBtUTNiNFJ1dlM0eC1wbFhubkpBLTdmWkZ5cUlhVF9tZVB0VTloUkwzZF90TFBvQldHNjhmNUw0UWhydmk1d2F4XzdvQi1ucjIyNWdFaEFqWmcxTVJWODlFdkFYUjJ6Smx4eDNQb01uUQ?oc=5"
+  },
+  {
    "titel": "Ringhals 4 fasar andra turbinen 16 december lite tidigare - Vattenfall",
    "kalla": "Vattenfall",
    "tid": "2026-12-16T19:27:50+00:00",
@@ -434,12 +440,6 @@
    "kalla": "NucNet",
    "tid": "2026-12-16T12:24:50+00:00",
    "lank": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzU4cVAtd2tTd3JXSUc2MGRqYU9PY2F2bU9odlBLSU15MTFhTzdKZ0xZMEFjdnpYT0htU3JtNzNQX3ZIb24zakpIVGdFdDRCcmhhbk9UZE9jczl4dGQwdkcwR05rU0ZKbUJEVXhFU2RFUVVhSFlBZFhDckp3LWVhb3RpdTNZOTBzc2IwMTVDRjFYazNWXzhRY0VtOFRDa1FlRFRjZEJqWUwtcDB6WTlRUw?oc=5"
-  },
-  {
-   "titel": "Belgian nuclear power plants are most likely to shut down in 2025, according to new government agreement - oEnergetice.cz",
-   "kalla": "oEnergetice.cz",
-   "tid": "2026-12-16T12:14:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNEZHclo4cWZPOE1JTjB6RTJKTnM4NU5jT2ZRTkUyT1pBQ2ozckR1Um1sVGFRM25tYjB1RVhsOFhRa3BPQWctR2wxcjZFTzZMVUJ4UXVZZU9VclliS0pCUTBRTlMzTnZXaHhIVkJTams3Y3liWThxdTZVQlE5N0t3LXpXdGhaSGN2R0lIYnRsSXB4TG9QaUlrUWJGQzdhcXB0OVFUdkg1c094V0NHM0FCNjhTMXAwOGJaZDNJTTQ0RkVJOVBFVEtWMktmbFZmSzg0NVRXUjJn?oc=5"
   }
  ]
 }
