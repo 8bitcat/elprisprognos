@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-18T09:22",
- "prognosmorgon": "2026-12-17",
+ "skapad": "2026-12-18T13:23",
+ "prognosmorgon": "2026-12-18",
  "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,94kr",
+   "kort": "1,91kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1712,
-   "sek_kwh": 1.9404,
-   "normalt_sek_kwh": 1.7834,
-   "kurs": 11.33422,
+   "eur_kwh": 0.1691,
+   "sek_kwh": 1.9074,
+   "normalt_sek_kwh": 1.7748,
+   "kurs": 11.279519,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,94 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,33 kr/€ är från 18 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,91 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 19 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   }
  ],
@@ -114,16 +114,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,94kr",
+   "kort": "1,91kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1712,
-   "sek_kwh": 1.9404,
-   "normalt_sek_kwh": 1.7834,
-   "kurs": 11.33422,
+   "eur_kwh": 0.1691,
+   "sek_kwh": 1.9074,
+   "normalt_sek_kwh": 1.7748,
+   "kurs": 11.279519,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,94 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,33 kr/€ är från 18 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,91 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 19 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -169,9 +169,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.5781,
+  "snitt": 1.5391,
   "normalt": 1.1953,
-  "mot_normalt": 0.32
+  "mot_normalt": 0.288
  },
  "validering": {
   "fran": "2022-12-02",
