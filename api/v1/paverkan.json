@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-19T12:03",
+ "skapad": "2026-12-19T21:22",
  "prognosmorgon": "2026-12-19",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -41,7 +41,7 @@
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T00z).",
+   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T12z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,82kr",
+   "kort": "1,81kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
    "eur_kwh": 0.1611,
-   "sek_kwh": 1.8171,
-   "normalt_sek_kwh": 1.7748,
-   "kurs": 11.279519,
+   "sek_kwh": 1.8124,
+   "normalt_sek_kwh": 1.7702,
+   "kurs": 11.250248,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,16 €/kWh (1,82 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 19 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,16 €/kWh (1,81 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,25 kr/€ är från 20 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   }
  ],
@@ -107,23 +107,23 @@
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T00z).",
+   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T12z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,82kr",
+   "kort": "1,81kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
    "eur_kwh": 0.1611,
-   "sek_kwh": 1.8171,
-   "normalt_sek_kwh": 1.7748,
-   "kurs": 11.279519,
+   "sek_kwh": 1.8124,
+   "normalt_sek_kwh": 1.7702,
+   "kurs": 11.250248,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,16 €/kWh (1,82 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,28 kr/€ är från 19 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,16 €/kWh (1,81 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,25 kr/€ är från 20 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -424,6 +424,12 @@
    "lank": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzBWbTlxdTU4NDJMaERuczMtdm9yQktmb0tIbFJTZHdDLTJ4em5abjNidExwVTk4QlNwSExZODVyUzlSTXlxclFleGRpSXltbndPejF4SU10RFRBalc5dWdFaHJYYzBzTDNFSFRFOXdnZkRxU1JaVXlBQXVIT01Xa0JOaGhCVHFJZXR3ZTZUZW8yUDlmVzdqU2NieE8tZ2VVakNzR2c2b3BOc1NfZHNGUHpTdFdNTGtkM2piUFZTUE11M0U1aF9sbQ?oc=5"
   },
   {
+   "titel": "Nuclear Giants Agree on Major Advanced Fuel Deal - Tomorrow's World Today",
+   "kalla": "Tomorrow's World Today",
+   "tid": "2026-12-18T18:34:53+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWpsQVVlakVhQk44OTBNM2xDOEo0ZXE3OUJBNnhfN3I2VTM4WjRHU2Z2endZRFVISm9ZblRhcWlRRFZJMDdBMXV4NmVkZFhQMkNsUTE5eUUwMjltWlE2WjZyendvY0FYbWl1aFFuUzIwLU9LZk1odUtLcWsyTC1rZUVsaDJIeDd3eDVTVXFVbW54YUxfaVpr?oc=5"
+  },
+  {
    "titel": "France’s €84 Billion Nuclear Bet Comes With a Catch - Yahoo Finance",
    "kalla": "Yahoo Finance",
    "tid": "2026-12-17T20:00:00+00:00",
@@ -434,12 +440,6 @@
    "kalla": "Interesting Engineering",
    "tid": "2026-12-17T13:32:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hXSDl2VmtUZzc2Q19uMEsybVVSR3RhT19nU2FoMVc0YlV4Ymo4YkNsSzdJSE9OV0RCZkdhWUpwano4NTZ3WlFRRXFteVdaQ2owXy05WGp6ZGc1X0tZdWFtS2ZTMFVtRVh1TlZSLXpLVzFuY1poTlM5VVN5QTNUT2FMbDZleHJwYmkydQ?oc=5"
-  },
-  {
-   "titel": "Höga elpriser och produktionsstopp vid kärnkraftverk – vad ligger bakom? - Vattenfall",
-   "kalla": "Vattenfall",
-   "tid": "2026-12-17T13:26:22+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON3kxY1BQTmEzWVEzWmg4TmNzWHdyVWgxWlg1bXFKLWYwMXFSNkRJWmpMRW8zN0xPVWp0MWRmdGU1Z1RLajllcXNhSzUxUlZEc21ZZlRjR3VEeTlGMDZtcHRDQjhIYU1GZmo4bE1Md3psVUJJZi1sUFFlcG40MXc0cHNINXJyTUdlS3FEbW5wNF94QUFDVXlOWkRlTEVPOUNHZFQ3eGVpZi1TSTJPa2RIY1hoTEgwZm1YWm1MSWZFTFcwUkl1d2xpcXdOcmtTUQ?oc=5"
   }
  ]
 }
