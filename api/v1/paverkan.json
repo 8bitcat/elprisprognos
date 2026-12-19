@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-19T06:01",
+ "skapad": "2026-12-19T09:00",
  "prognosmorgon": "2026-12-18",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "14%",
+   "kort": "11%",
    "niva": "stor",
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 14 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-18T18z).",
+   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T00z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -102,12 +102,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "14%",
+   "kort": "11%",
    "niva": "stor",
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 14 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-18T18z).",
+   "text": "Vindkraften i Sverige väntas ge 11 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-19T00z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -418,28 +418,28 @@
  },
  "nyheter": [
   {
+   "titel": "Först var Tyskland förebilden – nu ska landet stämmas - Hallands Nyheter",
+   "kalla": "Hallands Nyheter",
+   "tid": "2026-12-19T06:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzBWbTlxdTU4NDJMaERuczMtdm9yQktmb0tIbFJTZHdDLTJ4em5abjNidExwVTk4QlNwSExZODVyUzlSTXlxclFleGRpSXltbndPejF4SU10RFRBalc5dWdFaHJYYzBzTDNFSFRFOXdnZkRxU1JaVXlBQXVIT01Xa0JOaGhCVHFJZXR3ZTZUZW8yUDlmVzdqU2NieE8tZ2VVakNzR2c2b3BOc1NfZHNGUHpTdFdNTGtkM2piUFZTUE11M0U1aF9sbQ?oc=5"
+  },
+  {
    "titel": "France’s €84 Billion Nuclear Bet Comes With a Catch - Yahoo Finance",
    "kalla": "Yahoo Finance",
    "tid": "2026-12-17T20:00:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEFPY0ZLSkxNelVvYnBFdFl5OF96SWFBWXdZZDBvSVVheFNJNGJmZ2hmUl9tUjNvdGx6bHlwYV9uN3U2SDlVZjdLeDZGdVVDWGUydWozaF9NUHdYS3dTTksxbFFTeGx1bE9wTXQ4clNsc0VHS2ltSUlhSm9xWEpVSG1FQTRJbm1uZDNCNjdBSQ?oc=5"
   },
   {
+   "titel": "Westinghouse to supply ATLAS fuel for Finland’s 1.6-GW nuclear reactor - Interesting Engineering",
+   "kalla": "Interesting Engineering",
+   "tid": "2026-12-17T13:32:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hXSDl2VmtUZzc2Q19uMEsybVVSR3RhT19nU2FoMVc0YlV4Ymo4YkNsSzdJSE9OV0RCZkdhWUpwano4NTZ3WlFRRXFteVdaQ2owXy05WGp6ZGc1X0tZdWFtS2ZTMFVtRVh1TlZSLXpLVzFuY1poTlM5VVN5QTNUT2FMbDZleHJwYmkydQ?oc=5"
+  },
+  {
    "titel": "Höga elpriser och produktionsstopp vid kärnkraftverk – vad ligger bakom? - Vattenfall",
    "kalla": "Vattenfall",
    "tid": "2026-12-17T13:26:22+00:00",
    "lank": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON3kxY1BQTmEzWVEzWmg4TmNzWHdyVWgxWlg1bXFKLWYwMXFSNkRJWmpMRW8zN0xPVWp0MWRmdGU1Z1RLajllcXNhSzUxUlZEc21ZZlRjR3VEeTlGMDZtcHRDQjhIYU1GZmo4bE1Md3psVUJJZi1sUFFlcG40MXc0cHNINXJyTUdlS3FEbW5wNF94QUFDVXlOWkRlTEVPOUNHZFQ3eGVpZi1TSTJPa2RIY1hoTEgwZm1YWm1MSWZFTFcwUkl1d2xpcXdOcmtTUQ?oc=5"
-  },
-  {
-   "titel": "TVO And Westinghouse Sign Long-Term Agreement For Olkiluoto-3 Fuel Supply - NucNet",
-   "kalla": "NucNet",
-   "tid": "2026-12-16T12:24:50+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzU4cVAtd2tTd3JXSUc2MGRqYU9PY2F2bU9odlBLSU15MTFhTzdKZ0xZMEFjdnpYT0htU3JtNzNQX3ZIb24zakpIVGdFdDRCcmhhbk9UZE9jczl4dGQwdkcwR05rU0ZKbUJEVXhFU2RFUVVhSFlBZFhDckp3LWVhb3RpdTNZOTBzc2IwMTVDRjFYazNWXzhRY0VtOFRDa1FlRFRjZEJqWUwtcDB6WTlRUw?oc=5"
-  },
-  {
-   "titel": "Framatome to invest in new forging capacity - World Nuclear News",
-   "kalla": "World Nuclear News",
-   "tid": "2026-12-16T10:46:01+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUV9USG5SdlJyM2d2VUMzS3RsSXo5R1p0Mk9nWUtUZm45WVBoRU1FR2N3YlFRWllHaWZ3c3lhQzIySTc5Y0VtZVRiY2RSLXNhcFJYcGRkazR6LXR2NmhqaHdoV21SOEg0RWtsOUE3a0p1QVRxR3VtNnAxcDIyNUtTbnJwRzlXdTY0VFcyQ0lkTEE?oc=5"
   }
  ]
 }
