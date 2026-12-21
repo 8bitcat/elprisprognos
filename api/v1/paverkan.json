@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-21T09:00",
- "prognosmorgon": "2026-12-20",
+ "skapad": "2026-12-21T10:47",
+ "prognosmorgon": "2026-12-21",
  "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
@@ -76,8 +76,8 @@
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1662,
-   "sek_kwh": 1.8698,
+   "eur_kwh": 0.1658,
+   "sek_kwh": 1.8653,
    "normalt_sek_kwh": 1.7702,
    "kurs": 11.250248,
    "rubrik": "Normalt elpris i Tyskland",
@@ -118,8 +118,8 @@
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1662,
-   "sek_kwh": 1.8698,
+   "eur_kwh": 0.1658,
+   "sek_kwh": 1.8653,
    "normalt_sek_kwh": 1.7702,
    "kurs": 11.250248,
    "rubrik": "Normalt elpris i Tyskland",
@@ -169,9 +169,9 @@
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.8888,
+  "snitt": 1.5026,
   "normalt": 1.1953,
-  "mot_normalt": 0.58
+  "mot_normalt": 0.257
  },
  "validering": {
   "fran": "2022-12-02",
@@ -418,6 +418,12 @@
  },
  "nyheter": [
   {
+   "titel": "TVO signs long-term fuel supply contract with Westinghouse for OL3 - energynews.pro",
+   "kalla": "energynews.pro",
+   "tid": "2026-12-21T04:32:12+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONS0zMmZjb1lkVURybW1EYXBrNDRaVUFnRW1XelpDaVFua3IzRy0xTWE4NjU3MHFuTEs1Y3lPMGlqcHRXOERKM2FDWndOUGNhNnozQ1hLWTBYMS1JbXpJRjFfSWJoRXl0ZWE4MU5TZlFPX2I1XzNWdVctYVJmMlpoaUVVdjFRamtmNi1tN01HMEJWVENpSTE0?oc=5"
+  },
+  {
    "titel": "Först var Tyskland förebilden – nu ska landet stämmas - Hallands Nyheter",
    "kalla": "Hallands Nyheter",
    "tid": "2026-12-19T06:00:00+00:00",
@@ -434,12 +440,6 @@
    "kalla": "Yahoo Finance",
    "tid": "2026-12-17T20:00:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEFPY0ZLSkxNelVvYnBFdFl5OF96SWFBWXdZZDBvSVVheFNJNGJmZ2hmUl9tUjNvdGx6bHlwYV9uN3U2SDlVZjdLeDZGdVVDWGUydWozaF9NUHdYS3dTTksxbFFTeGx1bE9wTXQ4clNsc0VHS2ltSUlhSm9xWEpVSG1FQTRJbm1uZDNCNjdBSQ?oc=5"
-  },
-  {
-   "titel": "Westinghouse to supply ATLAS fuel for Finland’s 1.6-GW nuclear reactor - Interesting Engineering",
-   "kalla": "Interesting Engineering",
-   "tid": "2026-12-17T13:32:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hXSDl2VmtUZzc2Q19uMEsybVVSR3RhT19nU2FoMVc0YlV4Ymo4YkNsSzdJSE9OV0RCZkdhWUpwano4NTZ3WlFRRXFteVdaQ2owXy05WGp6ZGc1X0tZdWFtS2ZTMFVtRVh1TlZSLXpLVzFuY1poTlM5VVN5QTNUT2FMbDZleHJwYmkydQ?oc=5"
   }
  ]
 }
