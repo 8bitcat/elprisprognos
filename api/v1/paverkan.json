@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-21T18:26",
+ "skapad": "2026-12-21T21:15",
  "prognosmorgon": "2026-12-21",
  "antal_upp": 3,
  "samlat": "mycket",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "33%",
+   "kort": "35%",
    "niva": "stor",
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 33 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T06z).",
+   "text": "Vindkraften i Sverige väntas ge 35 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T12z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -102,12 +102,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "33%",
+   "kort": "35%",
    "niva": "stor",
    "effekt": 0.443,
    "dagar": 385,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 33 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T06z).",
+   "text": "Vindkraften i Sverige väntas ge 35 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T12z).",
    "historik": "Så brukar det gå: de 385 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
