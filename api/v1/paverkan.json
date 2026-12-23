@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-22T06:01",
- "prognosmorgon": "2026-12-21",
+ "skapad": "2026-12-22T22:42",
+ "prognosmorgon": "2026-12-22",
  "antal_upp": 3,
  "samlat": "mycket",
  "faktorer": [
@@ -36,25 +36,25 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "49%",
+   "kort": "51%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 49 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T18z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-22T12z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "4°",
+   "kort": "3°",
    "niva": "positiv",
-   "effekt": -0.391,
-   "dagar": 243,
+   "effekt": -0.143,
+   "dagar": 523,
    "rubrik": "Mildare än normalt",
-   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 243 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 523 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
    "typ": "vatten",
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,87kr",
+   "kort": "1,89kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1658,
-   "sek_kwh": 1.8655,
-   "normalt_sek_kwh": 1.7704,
-   "kurs": 11.251236,
+   "eur_kwh": 0.1683,
+   "sek_kwh": 1.8922,
+   "normalt_sek_kwh": 1.769,
+   "kurs": 11.242755,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,87 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,25 kr/€ är från 22 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,89 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 23 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   }
  ],
@@ -102,28 +102,28 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "49%",
+   "kort": "51%",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 49 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-21T18z).",
+   "text": "Vindkraften i Sverige väntas ge 51 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-22T12z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,87kr",
+   "kort": "1,89kr",
    "niva": "viss",
    "effekt": 0.137,
    "dagar": 408,
-   "eur_kwh": 0.1658,
-   "sek_kwh": 1.8655,
-   "normalt_sek_kwh": 1.7704,
-   "kurs": 11.251236,
+   "eur_kwh": 0.1683,
+   "sek_kwh": 1.8922,
+   "normalt_sek_kwh": 1.769,
+   "kurs": 11.242755,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,17 €/kWh (1,87 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,25 kr/€ är från 22 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,17 €/kWh (1,89 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,24 kr/€ är från 23 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 408 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -158,20 +158,20 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "4°",
+   "kort": "3°",
    "niva": "positiv",
-   "effekt": -0.391,
-   "dagar": 243,
+   "effekt": -0.143,
+   "dagar": 523,
    "rubrik": "Mildare än normalt",
-   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 243 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
+   "text": "3 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 523 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 1.5026,
+  "snitt": 1.2949,
   "normalt": 1.1953,
-  "mot_normalt": 0.257
+  "mot_normalt": 0.083
  },
  "validering": {
   "fran": "2022-12-02",
@@ -418,28 +418,28 @@
  },
  "nyheter": [
   {
-   "titel": "EDF: Estimated nuclear generation in France - GlobeNewswire",
-   "kalla": "GlobeNewswire",
-   "tid": "2026-12-21T17:00:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGVkdXd6Sk01dUZSbk83T2UwaG51ZmhTS0N4bXVrZlJMMTJyMGg5Vkk2NmR3Skd3dURndUtKdjRVbUhQSkFpamRVX3RiZHh5UlhDOFJtR0llZUJaRURxaUFFd0dLckNZSFVmUk9tUXBBb290a1AxQ0JMcDJCZUYwSWNkUVpCSGFEa0xHRUZsMlNSVDVPMVlrUXBjQmtyVW1TVmc4QzdEdVVPYWhtYXRnWDZGMVc?oc=5"
+   "titel": "EDF announces its estimates of nuclear generation in France for the next three years. - SightLine | U308",
+   "kalla": "SightLine | U308",
+   "tid": "2026-12-22T19:12:05+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUlqNklUX093X2traHRWNktJaTlZWndqM0M5SEZVRFRBVGdnOEFOMWpmVEh6OUNJOFRwaU5kVEFBaGNwa0ZtdXdEWkdMMlVDYWRQdndMMFprRnpUQ0l3S29hcEpRdjFHcUhDaUdId3NvalNfYXlHYkNwbFExdGNsZ1pncWEybHRWWXNSR21kYW5EQVdDS1Y2Y0NOWGM0UUhoODlNOTRPTUpPREhtQU0tdnBzLTNBUk10WGhR?oc=5"
   },
   {
-   "titel": "TVO signs long-term fuel supply contract with Westinghouse for OL3 - energynews.pro",
+   "titel": "EDF cuts forecast for this year's nuclear power generation by 20% due to coronavirus crisis - oEnergetice.cz",
+   "kalla": "oEnergetice.cz",
+   "tid": "2026-12-22T14:48:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDVQajBpVzUwcjBVY3FLY0JHRUk3Ny04NVNrZHZTdE11VlE4UTJCNjZicFE0SXF3YlEwbzduNDFia2NuWXRTVDg4Mi1YdUl0Sk9uQzg0UWNEUFByYVgxN3lDNkRaQ09kaDI1QjUyMUNXNVk5UV9GMU1MYzd0VDNTWHRlLUR4bXUtTXV6NEtaYjc1QUZzU2NwZHpIdW01TFFHbmlUQ0NJTHZSQ0tHZjUzWWxCNmkzdjFIXzk5ZVdyS0FraEZES1h1UHdwQXUxTjZLOUlN?oc=5"
+  },
+  {
+   "titel": "EDF publishes a 2029 nuclear output range and keeps its earlier forecasts unchanged - energynews.pro",
    "kalla": "energynews.pro",
-   "tid": "2026-12-21T04:32:12+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONS0zMmZjb1lkVURybW1EYXBrNDRaVUFnRW1XelpDaVFua3IzRy0xTWE4NjU3MHFuTEs1Y3lPMGlqcHRXOERKM2FDWndOUGNhNnozQ1hLWTBYMS1JbXpJRjFfSWJoRXl0ZWE4MU5TZlFPX2I1XzNWdVctYVJmMlpoaUVVdjFRamtmNi1tN01HMEJWVENpSTE0?oc=5"
+   "tid": "2026-12-22T08:16:54+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWF9nZG9RVWNUTHctc0g3M3NFaWR6UmtFalJEcG1RS1JMXzFIVXo4eVRBMHo4NDNEWUhzUlBmMk9kZTZjOXlTWUdWZ2Rhdm5WeWw4NzZRNWRZdml2UmlFdWRqazhuWnoxM0tYUE5DZ0p0aWwwR0cxakZHLWdaSjQ1bmJaQlFIRUtFRzM3VWFpVGtJSzY2QWdpelU0dWh3UDBHZHBsaGwwOExrQQ?oc=5"
   },
   {
-   "titel": "Först var Tyskland förebilden – nu ska landet stämmas - Hallands Nyheter",
-   "kalla": "Hallands Nyheter",
-   "tid": "2026-12-19T06:00:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzBWbTlxdTU4NDJMaERuczMtdm9yQktmb0tIbFJTZHdDLTJ4em5abjNidExwVTk4QlNwSExZODVyUzlSTXlxclFleGRpSXltbndPejF4SU10RFRBalc5dWdFaHJYYzBzTDNFSFRFOXdnZkRxU1JaVXlBQXVIT01Xa0JOaGhCVHFJZXR3ZTZUZW8yUDlmVzdqU2NieE8tZ2VVakNzR2c2b3BOc1NfZHNGUHpTdFdNTGtkM2piUFZTUE11M0U1aF9sbQ?oc=5"
-  },
-  {
-   "titel": "Nuclear Giants Agree on Major Advanced Fuel Deal - Tomorrow's World Today",
-   "kalla": "Tomorrow's World Today",
-   "tid": "2026-12-18T18:34:53+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWpsQVVlakVhQk44OTBNM2xDOEo0ZXE3OUJBNnhfN3I2VTM4WjRHU2Z2endZRFVISm9ZblRhcWlRRFZJMDdBMXV4NmVkZFhQMkNsUTE5eUUwMjltWlE2WjZyendvY0FYbWl1aFFuUzIwLU9LZk1odUtLcWsyTC1rZUVsaDJIeDd3eDVTVXFVbW54YUxfaVpr?oc=5"
+   "titel": "Efter kritiken mot Ringhals – längsta reaktorstoppet på tio år - nyteknik",
+   "kalla": "nyteknik",
+   "tid": "2026-12-22T05:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2lodGtid1JsdTFBYWRFT1FPZkdzYWZJc1l0NXZwSDdndVJaNl9GaUVXdVBtY09DTVJZZjB0ZXd0TlZTVnFfWW5KckM2allwM0lrazZFOHZVUEQyd3RtVVlmQ3dncHhUeEdmb0hDbVA3ZEtuLVdaMVp2ZEV6SmtlTFlhUHBkcDlQa25Vc3lMdlhBay1vMlF0alZEdVJnclZwUm52M3VOOVhFRGRLU3JvOUtrcDR6Y2h1c0pr?oc=5"
   }
  ]
 }
