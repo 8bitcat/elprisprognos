@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-23T21:00",
+ "skapad": "2026-12-24T06:01",
  "prognosmorgon": "2026-12-24",
  "antal_upp": 1,
  "samlat": "stor",
@@ -36,24 +36,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "70%",
-   "niva": "normal",
-   "effekt": 0.059,
-   "dagar": 221,
+   "kort": "112%",
+   "niva": "positiv",
+   "effekt": -0.156,
+   "dagar": 180,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 70 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-23T12z).",
-   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 112 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-23T18z).",
+   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "4°",
+   "kort": "5°",
    "niva": "positiv",
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
@@ -130,24 +130,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "70%",
-   "niva": "normal",
-   "effekt": 0.059,
-   "dagar": 221,
+   "kort": "112%",
+   "niva": "positiv",
+   "effekt": -0.156,
+   "dagar": 180,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 70 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-23T12z).",
-   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 112 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-23T18z).",
+   "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "4°",
+   "kort": "5°",
    "niva": "positiv",
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
@@ -418,16 +418,16 @@
  },
  "nyheter": [
   {
+   "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
+   "kalla": "energynews.pro",
+   "tid": "2026-12-23T09:26:37+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlQtbFZPX0xIaWFQUXBUYnBndm55MVlTanpfd3F0Zl92VEZKT0tuN1VjbHdIclpoS3RCbkY5MTBvcFR6eXBBUlRlWG1OTHBjd2FvXy1zSG9EZFRLaGRzdmlmd20tMkl0R3RmQV9nVHpQS19uNUVPUGhQNktrdUlFODF2dURBWDlmZ2w0cHhoMA?oc=5"
+  },
+  {
    "titel": "EU approves up to $32B in state aid for Czech nuclear power plant expansion - Türkiye Today",
    "kalla": "Türkiye Today",
    "tid": "2026-12-23T04:05:18+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
-  },
-  {
-   "titel": "EDF announces its estimates of nuclear generation in France for the next three years. - SightLine | U308",
-   "kalla": "SightLine | U308",
-   "tid": "2026-12-22T19:12:05+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUlqNklUX093X2traHRWNktJaTlZWndqM0M5SEZVRFRBVGdnOEFOMWpmVEh6OUNJOFRwaU5kVEFBaGNwa0ZtdXdEWkdMMlVDYWRQdndMMFprRnpUQ0l3S29hcEpRdjFHcUhDaUdId3NvalNfYXlHYkNwbFExdGNsZ1pncWEybHRWWXNSR21kYW5EQVdDS1Y2Y0NOWGM0UUhoODlNOTRPTUpPREhtQU0tdnBzLTNBUk10WGhR?oc=5"
   },
   {
    "titel": "EDF cuts forecast for this year's nuclear power generation by 20% due to coronavirus crisis - oEnergetice.cz",
