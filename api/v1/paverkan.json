@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-25T06:00",
+ "skapad": "2026-12-25T09:00",
  "prognosmorgon": "2026-12-24",
  "antal_upp": 1,
  "samlat": "stor",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "151%",
+   "kort": "157%",
    "niva": "positiv",
    "effekt": -0.485,
    "dagar": 402,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 151 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T18z).",
+   "text": "Vindkraften i Sverige väntas ge 157 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T00z).",
    "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
@@ -53,7 +53,7 @@
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 5 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
@@ -130,12 +130,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "151%",
+   "kort": "157%",
    "niva": "positiv",
    "effekt": -0.485,
    "dagar": 402,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 151 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T18z).",
+   "text": "Vindkraften i Sverige väntas ge 157 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T00z).",
    "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
@@ -147,7 +147,7 @@
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 5 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
@@ -418,6 +418,12 @@
  },
  "nyheter": [
   {
+   "titel": "Kärnkraften stannar – då kan elbolagen tjäna miljarder - Realtid",
+   "kalla": "Realtid",
+   "tid": "2026-12-25T05:30:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
+  },
+  {
    "titel": "US envoy to Belgium defends controversial remarks, says he is 'not a typical diplomat' - US Muslims",
    "kalla": "US Muslims",
    "tid": "2026-12-24T13:20:18+00:00",
@@ -434,12 +440,6 @@
    "kalla": "Türkiye Today",
    "tid": "2026-12-23T04:05:18+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
-  },
-  {
-   "titel": "EDF announces its estimates of nuclear generation in France for the next three years. - SightLine | U308",
-   "kalla": "SightLine | U308",
-   "tid": "2026-12-22T19:12:05+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMUlqNklUX093X2traHRWNktJaTlZWndqM0M5SEZVRFRBVGdnOEFOMWpmVEh6OUNJOFRwaU5kVEFBaGNwa0ZtdXdEWkdMMlVDYWRQdndMMFprRnpUQ0l3S29hcEpRdjFHcUhDaUdId3NvalNfYXlHYkNwbFExdGNsZ1pncWEybHRWWXNSR21kYW5EQVdDS1Y2Y0NOWGM0UUhoODlNOTRPTUpPREhtQU0tdnBzLTNBUk10WGhR?oc=5"
   }
  ]
 }
