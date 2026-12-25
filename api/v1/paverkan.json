@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-24T21:03",
+ "skapad": "2026-12-25T06:00",
  "prognosmorgon": "2026-12-24",
  "antal_upp": 1,
  "samlat": "stor",
@@ -36,13 +36,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "99%",
-   "niva": "normal",
-   "effekt": 0.059,
-   "dagar": 221,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 99 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T12z).",
-   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
+   "kort": "151%",
+   "niva": "positiv",
+   "effekt": -0.485,
+   "dagar": 402,
+   "rubrik": "Mycket vind",
+   "text": "Vindkraften i Sverige väntas ge 151 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T18z).",
+   "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
    "typ": "temp",
@@ -53,7 +53,7 @@
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 5 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
@@ -130,13 +130,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "99%",
-   "niva": "normal",
-   "effekt": 0.059,
-   "dagar": 221,
-   "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 99 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T12z).",
-   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
+   "kort": "151%",
+   "niva": "positiv",
+   "effekt": -0.485,
+   "dagar": 402,
+   "rubrik": "Mycket vind",
+   "text": "Vindkraften i Sverige väntas ge 151 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-24T18z).",
+   "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
    "typ": "temp",
@@ -147,7 +147,7 @@
    "effekt": -0.396,
    "dagar": 242,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 5 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
   },
   {
