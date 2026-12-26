@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-25T21:01",
+ "skapad": "2026-12-26T06:00",
  "prognosmorgon": "2026-12-25",
  "antal_upp": 1,
  "samlat": "stor",
@@ -41,20 +41,20 @@
    "effekt": -0.485,
    "dagar": 402,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 154 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T12z).",
+   "text": "Vindkraften i Sverige väntas ge 154 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T18z).",
    "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "5°",
+   "kort": "4°",
    "niva": "positiv",
-   "effekt": -0.396,
-   "dagar": 242,
+   "effekt": -0.135,
+   "dagar": 531,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
+   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
    "typ": "vatten",
@@ -135,20 +135,20 @@
    "effekt": -0.485,
    "dagar": 402,
    "rubrik": "Mycket vind",
-   "text": "Vindkraften i Sverige väntas ge 154 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T12z).",
+   "text": "Vindkraften i Sverige väntas ge 154 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-25T18z).",
    "historik": "Så brukar det gå: de 402 dagar sedan december 2022 när det sett ut så här låg priset i snitt 48 % under det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "5°",
+   "kort": "4°",
    "niva": "positiv",
-   "effekt": -0.396,
-   "dagar": 242,
+   "effekt": -0.135,
+   "dagar": 531,
    "rubrik": "Mildare än normalt",
-   "text": "5 °C i snitt de närmaste tre dygnen där folk bor, 4 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 242 dagar sedan december 2022 när det sett ut så här låg priset i snitt 40 % under det normala för månaden."
+   "text": "4 °C i snitt de närmaste tre dygnen där folk bor, 3 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
    "typ": "tyskland",
@@ -430,16 +430,16 @@
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
   },
   {
-   "titel": "US envoy to Belgium defends controversial remarks, says he is 'not a typical diplomat' - US Muslims",
-   "kalla": "US Muslims",
-   "tid": "2026-12-24T13:20:18+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEtGclFHOFFOMlhzTDkzbG8wQkhGQlM5SG1WRU9neWRaSjhDeDctRk9vT2JpWlVhbUVnUWhqdF91SnFNeUgzZ2dXU2hEU3BvYmVicEZUc2pwd1VIdW1EMTRoZW0yR0FlNlZhdlRKSV9VOTBsb042SUdBRnRuSEZwMjZQSnhUSDFPYjE0YXdXd25IZllRVUxOUWVyQU9QeTFZeFlYMXRKRHdhbzYwdlE4WEhn0gHCAUFVX3lxTE1iTkJpSmlEeUJSVnFTNnMtN1A1Z1VSbm9HMGkzQlU0QWdpUjM0Um9SbjhFbWRTQUVobFZrUmNydTFpUFFuRjJjb1htWFVLa3JxU0xWblZBZTlvMzZLMDNXQ3hKTGxCM1NKOHVXSk5UNmthX2FnYlc4Sm1VZjB0WHBUcEp2b3I3ZnBxZG1KbzlxOF9NZ21BaWM4RDBHRy12U3ZEM1JETWxrQ1d2Z1RfLTJHdkwwM0w5T3ZGVGw5VGV1VDBB?oc=5"
-  },
-  {
    "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
    "kalla": "energynews.pro",
    "tid": "2026-12-23T09:26:37+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlQtbFZPX0xIaWFQUXBUYnBndm55MVlTanpfd3F0Zl92VEZKT0tuN1VjbHdIclpoS3RCbkY5MTBvcFR6eXBBUlRlWG1OTHBjd2FvXy1zSG9EZFRLaGRzdmlmd20tMkl0R3RmQV9nVHpQS19uNUVPUGhQNktrdUlFODF2dURBWDlmZ2w0cHhoMA?oc=5"
+  },
+  {
+   "titel": "EU approves up to $32B in state aid for Czech nuclear power plant expansion - Türkiye Today",
+   "kalla": "Türkiye Today",
+   "tid": "2026-12-23T04:05:18+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
   }
  ]
 }
