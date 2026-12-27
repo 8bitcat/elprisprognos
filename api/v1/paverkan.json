@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-27T13:49",
+ "skapad": "2026-12-27T15:00",
  "prognosmorgon": "2026-12-27",
  "antal_upp": 1,
  "samlat": "stor",
@@ -41,7 +41,7 @@
    "effekt": -0.156,
    "dagar": 180,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 116 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T00z).",
+   "text": "Vindkraften i Sverige väntas ge 116 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T06z).",
    "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
@@ -135,7 +135,7 @@
    "effekt": -0.156,
    "dagar": 180,
    "rubrik": "Normal vind",
-   "text": "Vindkraften i Sverige väntas ge 116 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T00z).",
+   "text": "Vindkraften i Sverige väntas ge 116 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T06z).",
    "historik": "Så brukar det gå: de 180 dagar sedan december 2022 när det sett ut så här låg priset i snitt 16 % under det normala för månaden."
   },
   {
@@ -418,28 +418,22 @@
  },
  "nyheter": [
   {
-   "titel": "Zaporizhzhia: IAEA reports about 20 days of emergency diesel autonomy - Energynews.pro",
-   "kalla": "Energynews.pro",
-   "tid": "2026-12-25T10:35:08+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpRZ3hmQ0VoYTFDN3FCMExsbnNQTUJEczY3Vi1lLThYUkRSbEF5cFlkdXFqc1hQYmtoV3dSY3JlRl9ia05XY3g5djVxbTQ4NTM5S3NKTmxqUk9qRkZvYXJZVDNTR1ZQZWZPVHRtTDRucm9mbW5Hb0p5dS0wMWlJTkZwVVVrWVlhWXZaTXpCdUtCY1pNdWc?oc=5"
-  },
-  {
    "titel": "Kärnkraften stannar – då kan elbolagen tjäna miljarder - Realtid",
    "kalla": "Realtid",
    "tid": "2026-12-25T05:30:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
   },
   {
-   "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
-   "kalla": "energynews.pro",
-   "tid": "2026-12-23T09:26:37+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlQtbFZPX0xIaWFQUXBUYnBndm55MVlTanpfd3F0Zl92VEZKT0tuN1VjbHdIclpoS3RCbkY5MTBvcFR6eXBBUlRlWG1OTHBjd2FvXy1zSG9EZFRLaGRzdmlmd20tMkl0R3RmQV9nVHpQS19uNUVPUGhQNktrdUlFODF2dURBWDlmZ2w0cHhoMA?oc=5"
+   "titel": "Eljättens nya kärnkraftsplan – rekordstor svensk reaktor - Nu.se",
+   "kalla": "Nu.se",
+   "tid": "2026-12-22T16:27:09+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMenR6cFhfLU5FYXlwTW1mWE1BREs0VWVJWHNVZDFlUjBjMEdmMHVIUEdWYTFUYVdxMDRUSF91ZkYtbnlmbUFNSi1OcXJ3bGIxbUY5ZXVvSzVwZjFzS0h2T3JteWNfMW1fRDBUZ05kQzhaMUkwY3pZRQ?oc=5"
   },
   {
-   "titel": "EU approves up to $32B in state aid for Czech nuclear power plant expansion - Türkiye Today",
-   "kalla": "Türkiye Today",
-   "tid": "2026-12-23T04:05:18+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
+   "titel": "Efter kritiken mot Ringhals – längsta reaktorstoppet på tio år - nyteknik",
+   "kalla": "nyteknik",
+   "tid": "2026-12-22T05:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2lodGtid1JsdTFBYWRFT1FPZkdzYWZJc1l0NXZwSDdndVJaNl9GaUVXdVBtY09DTVJZZjB0ZXd0TlZTVnFfWW5KckM2allwM0lrazZFOHZVUEQyd3RtVVlmQ3dncHhUeEdmb0hDbVA3ZEtuLVdaMVp2ZEV6SmtlTFlhUHBkcDlQa25Vc3lMdlhBay1vMlF0alZEdVJnclZwUm52M3VOOVhFRGRLU3JvOUtrcDR6Y2h1c0pr?oc=5"
   }
  ]
 }
