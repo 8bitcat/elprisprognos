@@ -1,30 +1,30 @@
 {
  "omrade": "SE2",
  "enhet": "SEK/kWh",
- "skapad": "2026-12-26T11:16",
+ "skapad": "2026-12-27T11:27",
  "forklaring": "medelfel = medelvärdet av |prognos − verkligt pris| för dygnets snittpris (SEK/kWh). Prognosen för SE2 är SE3:s huvudprognos plus en modell för prisskillnaden mot SE3.",
  "skarpt": {
   "kalla": "skarpt",
   "period": {
    "fran": "2026-12-02",
-   "till": "2026-12-25"
+   "till": "2026-12-26"
   },
   "dygn": {
    "zon_spread": [
     {
      "h": 1,
-     "medelfel": 0.4592,
-     "antal": 22
+     "medelfel": 0.4409,
+     "antal": 23
     },
     {
      "h": 2,
-     "medelfel": 0.4608,
-     "antal": 21
+     "medelfel": 0.4449,
+     "antal": 22
     },
     {
      "h": 3,
-     "medelfel": 0.5311,
-     "antal": 20
+     "medelfel": 0.522,
+     "antal": 21
     },
     {
      "h": 4,
@@ -33,33 +33,33 @@
     },
     {
      "h": 5,
-     "medelfel": 0.5931,
-     "antal": 19
+     "medelfel": 0.5855,
+     "antal": 20
     },
     {
      "h": 6,
-     "medelfel": 0.6468,
-     "antal": 18
+     "medelfel": 0.6367,
+     "antal": 19
     },
     {
      "h": 7,
-     "medelfel": 0.6927,
-     "antal": 17
+     "medelfel": 0.6911,
+     "antal": 18
     },
     {
      "h": 8,
-     "medelfel": 0.7151,
-     "antal": 16
+     "medelfel": 0.7073,
+     "antal": 17
     },
     {
      "h": 9,
-     "medelfel": 0.7523,
-     "antal": 15
+     "medelfel": 0.754,
+     "antal": 16
     },
     {
      "h": 10,
-     "medelfel": 0.7171,
-     "antal": 14
+     "medelfel": 0.7315,
+     "antal": 15
     }
    ]
   }

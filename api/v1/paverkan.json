@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-27T09:00",
- "prognosmorgon": "2026-12-26",
+ "skapad": "2026-12-27T11:24",
+ "prognosmorgon": "2026-12-27",
  "antal_upp": 1,
  "samlat": "stor",
  "faktorer": [
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,77kr",
+   "kort": "1,38kr",
    "niva": "positiv",
    "effekt": -0.185,
    "dagar": 583,
-   "eur_kwh": 0.158,
-   "sek_kwh": 1.7733,
+   "eur_kwh": 0.1228,
+   "sek_kwh": 1.3782,
    "normalt_sek_kwh": 1.774,
    "kurs": 11.223398,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,16 €/kWh (1,77 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 27 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,12 €/kWh (1,38 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 27 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 583 dagar sedan december 2022 när det sett ut så här låg priset i snitt 18 % under det normala för månaden."
   }
  ],
@@ -154,24 +154,24 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,77kr",
+   "kort": "1,38kr",
    "niva": "positiv",
    "effekt": -0.185,
    "dagar": 583,
-   "eur_kwh": 0.158,
-   "sek_kwh": 1.7733,
+   "eur_kwh": 0.1228,
+   "sek_kwh": 1.3782,
    "normalt_sek_kwh": 1.774,
    "kurs": 11.223398,
    "rubrik": "Normalt elpris i Tyskland",
-   "text": "0,16 €/kWh (1,77 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 27 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,12 €/kWh (1,38 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 27 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 583 dagar sedan december 2022 när det sett ut så här låg priset i snitt 18 % under det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 0.3601,
+  "snitt": 0.3753,
   "normalt": 1.2076,
-  "mot_normalt": -0.702
+  "mot_normalt": -0.689
  },
  "validering": {
   "fran": "2022-12-02",
@@ -418,6 +418,18 @@
  },
  "nyheter": [
   {
+   "titel": "Zaporizhzhia: IAEA reports about 20 days of emergency diesel autonomy - Energynews.pro",
+   "kalla": "Energynews.pro",
+   "tid": "2026-12-25T10:35:08+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpRZ3hmQ0VoYTFDN3FCMExsbnNQTUJEczY3Vi1lLThYUkRSbEF5cFlkdXFqc1hQYmtoV3dSY3JlRl9ia05XY3g5djVxbTQ4NTM5S3NKTmxqUk9qRkZvYXJZVDNTR1ZQZWZPVHRtTDRucm9mbW5Hb0p5dS0wMWlJTkZwVVVrWVlhWXZaTXpCdUtCY1pNdWc?oc=5"
+  },
+  {
+   "titel": "Kärnkraften stannar – då kan elbolagen tjäna miljarder - Realtid",
+   "kalla": "Realtid",
+   "tid": "2026-12-25T05:30:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
+  },
+  {
    "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
    "kalla": "energynews.pro",
    "tid": "2026-12-23T09:26:37+00:00",
@@ -428,12 +440,6 @@
    "kalla": "Türkiye Today",
    "tid": "2026-12-23T04:05:18+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
-  },
-  {
-   "titel": "Opinion: Work for reliable electricity production never ends - TVO - Etusivu",
-   "kalla": "TVO - Etusivu",
-   "tid": "2026-12-21T13:49:17+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVVCRlgtaDNyMWJ3X3dRUWFTcC1xanRMaUk4SDhwV3JKZ2QyZ3VJTm0xaUZfSG0tSXpZSGZISDMxbUdTNlJSVFFrQTl3WkVISk03WG5QQlpmRi1id1dZS2Y5OHdKVE0zekVXTm9PTjI5WkMwa0NkOVVsejQ2b1pIejh5NXJBd2NwR2cxSWNBdjdGZ1M1NkVwVVZ6WmNJOFFuRHNnNHI5T3VLZ1czZHl4T2FrVEdpYmFZdFdmdXlpUXd4SnRDZmtiZ3pn?oc=5"
   }
  ]
 }
