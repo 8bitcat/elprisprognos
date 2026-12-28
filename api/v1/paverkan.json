@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-28T12:00",
+ "skapad": "2026-12-28T13:16",
  "prognosmorgon": "2026-12-28",
  "antal_upp": 1,
  "samlat": "stor",
@@ -77,11 +77,11 @@
    "effekt": -0.387,
    "dagar": 248,
    "eur_kwh": 0.0992,
-   "sek_kwh": 1.1134,
-   "normalt_sek_kwh": 1.774,
-   "kurs": 11.223398,
+   "sek_kwh": 1.1144,
+   "normalt_sek_kwh": 1.7756,
+   "kurs": 11.233872,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 28 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
@@ -159,11 +159,11 @@
    "effekt": -0.387,
    "dagar": 248,
    "eur_kwh": 0.0992,
-   "sek_kwh": 1.1134,
-   "normalt_sek_kwh": 1.774,
-   "kurs": 11.223398,
+   "sek_kwh": 1.1144,
+   "normalt_sek_kwh": 1.7756,
+   "kurs": 11.233872,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 28 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
