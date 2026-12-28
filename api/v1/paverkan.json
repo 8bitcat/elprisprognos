@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-28T06:00",
+ "skapad": "2026-12-28T09:02",
  "prognosmorgon": "2026-12-27",
- "antal_upp": 2,
+ "antal_upp": 1,
  "samlat": "stor",
  "faktorer": [
   {
@@ -36,13 +36,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "67%",
-   "niva": "viss",
-   "effekt": 0.134,
-   "dagar": 139,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 67 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T18z).",
-   "historik": "Så brukar det gå: de 139 dagar sedan december 2022 när det sett ut så här låg priset i snitt 13 % över det normala för månaden."
+   "kort": "71%",
+   "niva": "normal",
+   "effekt": 0.059,
+   "dagar": 221,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 71 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-28T00z).",
+   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -99,18 +99,6 @@
    "historik": "Så brukar det gå: de 119 dagar sedan december 2022 när det sett ut så här låg priset i snitt 59 % över det normala för månaden."
   },
   {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "67%",
-   "niva": "viss",
-   "effekt": 0.134,
-   "dagar": 139,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 67 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-27T18z).",
-   "historik": "Så brukar det gå: de 139 dagar sedan december 2022 när det sett ut så här låg priset i snitt 13 % över det normala för månaden."
-  },
-  {
    "typ": "karnkraft",
    "namn": "Kärnkraft Sverige",
    "ikon": "⚛",
@@ -137,6 +125,18 @@
    "text": "5 av 5 reaktorer i drift (Olkiluoto 1–3, Loviisa 1–2); 0 av 4 372 MW saknas just nu. Finland köper el från SE3 när reaktorerna står still.",
    "historik": "Så brukar det gå: de 1239 dagar sedan december 2022 när det sett ut så här låg priset i snitt 3 % under det normala för månaden.",
    "detaljer": []
+  },
+  {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "71%",
+   "niva": "normal",
+   "effekt": 0.059,
+   "dagar": 221,
+   "rubrik": "Normal vind",
+   "text": "Vindkraften i Sverige väntas ge 71 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-28T00z).",
+   "historik": "Så brukar det gå: de 221 dagar sedan december 2022 när det sett ut så här låg priset i snitt 6 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -418,28 +418,22 @@
  },
  "nyheter": [
   {
-   "titel": "Zaporizhzhia: IAEA reports about 20 days of emergency diesel autonomy - Energynews.pro",
-   "kalla": "Energynews.pro",
-   "tid": "2026-12-25T10:35:08+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpRZ3hmQ0VoYTFDN3FCMExsbnNQTUJEczY3Vi1lLThYUkRSbEF5cFlkdXFqc1hQYmtoV3dSY3JlRl9ia05XY3g5djVxbTQ4NTM5S3NKTmxqUk9qRkZvYXJZVDNTR1ZQZWZPVHRtTDRucm9mbW5Hb0p5dS0wMWlJTkZwVVVrWVlhWXZaTXpCdUtCY1pNdWc?oc=5"
-  },
-  {
    "titel": "Kärnkraften stannar – då kan elbolagen tjäna miljarder - Realtid",
    "kalla": "Realtid",
    "tid": "2026-12-25T05:30:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
   },
   {
-   "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
-   "kalla": "energynews.pro",
-   "tid": "2026-12-23T09:26:37+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlQtbFZPX0xIaWFQUXBUYnBndm55MVlTanpfd3F0Zl92VEZKT0tuN1VjbHdIclpoS3RCbkY5MTBvcFR6eXBBUlRlWG1OTHBjd2FvXy1zSG9EZFRLaGRzdmlmd20tMkl0R3RmQV9nVHpQS19uNUVPUGhQNktrdUlFODF2dURBWDlmZ2w0cHhoMA?oc=5"
+   "titel": "Melonis omstridda valbudget väntas antas - EFN",
+   "kalla": "EFN",
+   "tid": "2026-12-22T08:00:23+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jS3I0V0c1a0duMnp4dlhMc0xzSWNpQ00wcThuY25BRWlCdzk0SDhhVVNtY3ZRRmVoWXFqQ0dzNktaQm5TSUYxbHlBQmx1NWxBMWVrVHhvRmhHd0M5Vm9VYnhKNDV1dw?oc=5"
   },
   {
-   "titel": "EU approves up to $32B in state aid for Czech nuclear power plant expansion - Türkiye Today",
-   "kalla": "Türkiye Today",
-   "tid": "2026-12-23T04:05:18+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUDZZeU1aLVNUSDB5WEVpWnhqWGtMV1hiQ0pvWTJERW03ZUpBOUhDUmI1N2I0TDlIRE9XdTZlTmNoTWdpUDFDdlRJd3htQnVsNnZhck8wbzZYaTFFSjNXNl9WamFIeVZNV1NISUliUmlMalZwM0xCSGNGM2hIbkg0SmR4c2xvNTZ1X2JBbmlZN3JSY0xvdlFsNHoxRktxd1p3QXVRX3g0LWVGZE9FajdnWFpSTWlELVJ0Umc?oc=5"
+   "titel": "Efter kritiken mot Ringhals – längsta reaktorstoppet på tio år - nyteknik",
+   "kalla": "nyteknik",
+   "tid": "2026-12-22T05:00:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2lodGtid1JsdTFBYWRFT1FPZkdzYWZJc1l0NXZwSDdndVJaNl9GaUVXdVBtY09DTVJZZjB0ZXd0TlZTVnFfWW5KckM2allwM0lrazZFOHZVUEQyd3RtVVlmQ3dncHhUeEdmb0hDbVA3ZEtuLVdaMVp2ZEV6SmtlTFlhUHBkcDlQa25Vc3lMdlhBay1vMlF0alZEdVJnclZwUm52M3VOOVhFRGRLU3JvOUtrcDR6Y2h1c0pr?oc=5"
   }
  ]
 }
