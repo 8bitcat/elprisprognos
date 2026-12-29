@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-29T09:00",
- "prognosmorgon": "2026-12-28",
+ "skapad": "2026-12-29T11:06",
+ "prognosmorgon": "2026-12-29",
  "antal_upp": 2,
  "samlat": "stor",
  "faktorer": [
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,11kr",
+   "kort": "0,96kr",
    "niva": "positiv",
    "effekt": -0.387,
    "dagar": 248,
-   "eur_kwh": 0.0992,
-   "sek_kwh": 1.1144,
+   "eur_kwh": 0.0855,
+   "sek_kwh": 0.9605,
    "normalt_sek_kwh": 1.7756,
    "kurs": 11.233872,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,09 €/kWh (0,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
@@ -154,24 +154,24 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "1,11kr",
+   "kort": "0,96kr",
    "niva": "positiv",
    "effekt": -0.387,
    "dagar": 248,
-   "eur_kwh": 0.0992,
-   "sek_kwh": 1.1144,
+   "eur_kwh": 0.0855,
+   "sek_kwh": 0.9605,
    "normalt_sek_kwh": 1.7756,
    "kurs": 11.233872,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,10 €/kWh (1,11 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,09 €/kWh (0,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 29 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 0.6189,
+  "snitt": 0.8118,
   "normalt": 1.2076,
-  "mot_normalt": -0.487
+  "mot_normalt": -0.328
  },
  "validering": {
   "fran": "2022-12-02",
@@ -418,6 +418,12 @@
  },
  "nyheter": [
   {
+   "titel": "Sweden, police searching for drone that flew over Forsmarke nuclear power plant - World Today News - Bota Sot",
+   "kalla": "Bota Sot",
+   "tid": "2026-12-29T03:50:46+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGVUeVFKYkE3NjI3eFdia05tOXIySkJRd2JZSlZGY3gzMlZmTkFTdzd0U1NpUjhuS1NZYjQ2U29DMWlDWDc5a1RfelZQSTlZQU5oNktYcEs5ZmFZQUEzTDl4bHZuLTRDM092aHZEN3Bhd0pBNG9JdUZ4anBDMjRhV0VRdGcteU9tYWFySVlHZTZCWWRzbWxxbWtWVzlKTjNTcVh0YTlYbTJ6OEJYeHJkU0hnS1pOcVRQaXRISnlXNktWSHBhbTFB?oc=5"
+  },
+  {
    "titel": "The Swedish Brief — Issue #26: Monday Edition, 28 December 2026 - Howl.Link",
    "kalla": "Howl.Link",
    "tid": "2026-12-28T12:59:49+00:00",
@@ -434,12 +440,6 @@
    "kalla": "Realtid",
    "tid": "2026-12-25T05:30:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
-  },
-  {
-   "titel": "Démantèlement Nucléaire : Accord Signé pour 2 Centrales en Suède - energynews.pro",
-   "kalla": "energynews.pro",
-   "tid": "2026-12-23T09:26:37+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlQtbFZPX0xIaWFQUXBUYnBndm55MVlTanpfd3F0Zl92VEZKT0tuN1VjbHdIclpoS3RCbkY5MTBvcFR6eXBBUlRlWG1OTHBjd2FvXy1zSG9EZFRLaGRzdmlmd20tMkl0R3RmQV9nVHpQS19uNUVPUGhQNktrdUlFODF2dURBWDlmZ2w0cHhoMA?oc=5"
   }
  ]
 }
