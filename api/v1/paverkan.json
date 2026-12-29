@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-29T13:17",
+ "skapad": "2026-12-29T15:00",
  "prognosmorgon": "2026-12-29",
  "antal_upp": 2,
  "samlat": "stor",
@@ -16,7 +16,7 @@
    "text": "5 av 6 reaktorer i drift; 1 081 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 714 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % under det normala för månaden.",
    "detaljer": [
-    "Ringhals block 3: står still till 30 dec, 1 081 MW"
+    "Ringhals block 3: står still till 7 jan, 1 081 MW"
    ]
   },
   {
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "45%",
+   "kort": "53%",
    "niva": "viss",
    "effekt": 0.135,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T00z).",
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T06z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -102,12 +102,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "45%",
+   "kort": "53%",
    "niva": "viss",
    "effekt": 0.135,
    "dagar": 152,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 45 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T00z).",
+   "text": "Vindkraften i Sverige väntas ge 53 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T06z).",
    "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
@@ -122,7 +122,7 @@
    "text": "5 av 6 reaktorer i drift; 1 081 av 6 887 MW saknas just nu. Källa: Nord Pools driftmeddelanden (UMM).",
    "historik": "Så brukar det gå: de 714 dagar sedan december 2022 när det sett ut så här låg priset i snitt 5 % under det normala för månaden.",
    "detaljer": [
-    "Ringhals block 3: står still till 30 dec, 1 081 MW"
+    "Ringhals block 3: står still till 7 jan, 1 081 MW"
    ]
   },
   {
@@ -418,28 +418,28 @@
  },
  "nyheter": [
   {
+   "titel": "Rapport: Kärnkraftsägare vinner när reaktorer är stängda - Omni – Alla nyheter. Alla perspektiv.",
+   "kalla": "Omni – Alla nyheter. Alla perspektiv.",
+   "tid": "2026-12-29T11:53:59+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTJhaFMwR3dRX2dBeWRrT1ZhQ0NsdjdKRUJGRUowdlpmaFpaQkowTUdaRmwtaC1ZUy04X1dNOXA4Ni1BZWt5RGFZejVtUG9TM3djbGJvLXB1LVYza2x3SjdUT2t3OG5wOHdMYWhDREV6aHFIRENnOWs0RHgzdkhRNXUwMXg0RW8?oc=5"
+  },
+  {
+   "titel": "Stoppad kärnkraft lönsamt för ägarna - HD",
+   "kalla": "HD",
+   "tid": "2026-12-29T11:25:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSTlU2MlN5NTA0bVNzVmlmLUhwa2FmNzRXMWdFT3ZaaURXOEJ5VUk5XzhPcUphWEtDZTZhLXhvRWFMajdfdU96aGdzT2RYV1dNU1F6b2w0VnZzQVdlQVQ4UVgwLW5PSTFwS3FNQjdoUGg?oc=5"
+  },
+  {
+   "titel": "Vd:n slår tillbaka mot elteorierna - Aftonbladet",
+   "kalla": "Aftonbladet",
+   "tid": "2026-12-29T11:22:23+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3BXM0tDWktYcjhWT0VCZEoyX3A5Y1JVSzFjdHZEV1NBTjkxVGJrSDk0X0lCcEw1QzE2R0U4M2w1WkVOSElFbXF5c2Rkb2tNREl4dlVsVTN1TUdZY2ZsRThLOTVUSjhZeUozTXZYSkVGUDN2dWM0TmthSFNZaFhLV3BoazZKLXdTRDFWdUcwUlhYdnpRVmVGaVVvcE5SUFlvQ2diVktR?oc=5"
+  },
+  {
    "titel": "Sweden, police searching for drone that flew over Forsmarke nuclear power plant - World Today News - Bota Sot",
    "kalla": "Bota Sot",
    "tid": "2026-12-29T03:50:46+00:00",
    "lank": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGVUeVFKYkE3NjI3eFdia05tOXIySkJRd2JZSlZGY3gzMlZmTkFTdzd0U1NpUjhuS1NZYjQ2U29DMWlDWDc5a1RfelZQSTlZQU5oNktYcEs5ZmFZQUEzTDl4bHZuLTRDM092aHZEN3Bhd0pBNG9JdUZ4anBDMjRhV0VRdGcteU9tYWFySVlHZTZCWWRzbWxxbWtWVzlKTjNTcVh0YTlYbTJ6OEJYeHJkU0hnS1pOcVRQaXRISnlXNktWSHBhbTFB?oc=5"
-  },
-  {
-   "titel": "The Swedish Brief — Issue #26: Monday Edition, 28 December 2026 - Howl.Link",
-   "kalla": "Howl.Link",
-   "tid": "2026-12-28T12:59:49+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02b0tlS1pjekVTT1N1cW1heENtNDlBNW14elM2RExNYjJQd0xqUE8wa2xtSVdwQjFlZ3Nj?oc=5"
-  },
-  {
-   "titel": "EDF Expects Up to 375 TWh of Nuclear Power in France in 2029 - ESG News",
-   "kalla": "ESG News",
-   "tid": "2026-12-28T08:10:36+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zamtyakZVUzFhbzZrZDBHc1pfS1U3VzFXQXJaWWJBVzFpSWFGRlRmRkxtUEpoQXhjdjc4X19tLVpPc1hZekpqNUdXUFdDVXN1VHlpREJHQ2llcmpabTZzVk8tWQ?oc=5"
-  },
-  {
-   "titel": "Kärnkraften stannar – då kan elbolagen tjäna miljarder - Realtid",
-   "kalla": "Realtid",
-   "tid": "2026-12-25T05:30:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHM1enVzQVQyODBLNlJ1WmZKTEVyLUF2T2VtcHZLU0RzWnBfSk5lZWZUMXQ2YnlVdVQ4aEgzSTVPZEFIV1lFNFVhd3l0SkxOSUkzX1B6aDNjSlNkbEZDWW5jMGdCUmFOMGs2VmROTF9BNzFGRVFfQWxXSkxUc0RXUXRaWUNOMmJqeC02SQ?oc=5"
   }
  ]
 }
