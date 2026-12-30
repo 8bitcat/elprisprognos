@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-30T11:56",
+ "skapad": "2026-12-30T12:02",
  "prognosmorgon": "2026-12-30",
  "antal_upp": 2,
  "samlat": "stor",
@@ -418,12 +418,6 @@
  },
  "nyheter": [
   {
-   "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
-   "kalla": "Sveriges Radio",
-   "tid": "2026-12-30T09:32:59+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
-  },
-  {
    "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
    "kalla": "Nu.se",
    "tid": "2026-12-30T08:19:47+00:00",
@@ -434,6 +428,12 @@
    "kalla": "Börskollen",
    "tid": "2026-12-30T08:04:00+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVVGa25KTmNkSUJpTHBjUW5NZURndkd1ZTlISURUVUotNEx5UHpHdXBJSi04Nkl5YVpuejBkRmc2eVAxZFNhZnY2UE9pbDNLaFBaLVljYnJQTlhPZlQ5clNxZGMtNmtVQTdJR0VOOWZjc0t1UE1nbnVWa2NyMFBfYW1XZG9NZHBFakRRVVB3MkZOUVFTNzh3V3RmbU9DWTNuWlE?oc=5"
+  },
+  {
+   "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
+   "kalla": "Sveriges Radio",
+   "tid": "2026-12-30T07:22:07+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
   },
   {
    "titel": "Ägarna gynnas av stoppad kärnkraft - EFN",
