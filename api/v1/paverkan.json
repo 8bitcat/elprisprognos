@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-30T06:01",
+ "skapad": "2026-12-30T09:00",
  "prognosmorgon": "2026-12-29",
  "antal_upp": 2,
  "samlat": "stor",
@@ -36,13 +36,13 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "40%",
-   "niva": "viss",
-   "effekt": 0.135,
-   "dagar": 152,
+   "kort": "30%",
+   "niva": "stor",
+   "effekt": 0.44,
+   "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T18z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 30 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T00z).",
+   "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
@@ -87,6 +87,18 @@
  ],
  "handelser": [
   {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "30%",
+   "niva": "stor",
+   "effekt": 0.44,
+   "dagar": 389,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 30 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T00z).",
+   "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
+  },
+  {
    "typ": "vatten",
    "namn": "Vatten",
    "ikon": "💧",
@@ -97,18 +109,6 @@
    "rubrik": "Lite vatten i Norges magasin",
    "text": "Norges vattenmagasin är fyllda till 58 %, 12 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
    "historik": "Så brukar det gå: de 119 dagar sedan december 2022 när det sett ut så här låg priset i snitt 59 % över det normala för månaden."
-  },
-  {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "40%",
-   "niva": "viss",
-   "effekt": 0.135,
-   "dagar": 152,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 40 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-29T18z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
    "typ": "karnkraft",
@@ -420,8 +420,14 @@
   {
    "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
    "kalla": "Sveriges Radio",
-   "tid": "2026-12-30T02:52:07+00:00",
+   "tid": "2026-12-30T07:22:07+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
+  },
+  {
+   "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
+   "kalla": "Nu.se",
+   "tid": "2026-12-30T05:33:15+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pTVNyd2YtdExqSnlQX2haMy04YW45RFRxbUxMN2c4QkVKM2V4X2JOZnZvckpqV1RGOFY2eFk1djFoX2lRRmtzS09RT192Z0FKeGNvUXUzbUNvYUV5V29GTk5xZlhTc2oydlJkVVFRa1JHNFJRNHd2Vw?oc=5"
   },
   {
    "titel": "Ägarna gynnas av stoppad kärnkraft - EFN",
@@ -434,12 +440,6 @@
    "kalla": "Branschaktuellt",
    "tid": "2026-12-29T17:03:36+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2QzR21Mak9BVFhSclpyUmV1TTdndEFvMEFSdklQN2cxYl9qYkRVNkt1MVN4ckNVWnFkM2FTWWlwOFgzWVYtZVhJc0xud0VMTTlZNjI3RlkwWUIxLVNVUS1taG56UG1lZEJ0bEp2ZkU4c3FEamRhNFlhSlRueWlSY1ZiVmQxejNXdGtsWW9kSEJ3dw?oc=5"
-  },
-  {
-   "titel": "Rapport: O3-stopp kostade storägaren 175 miljoner per år - Oskarshamns-Nytt",
-   "kalla": "Oskarshamns-Nytt",
-   "tid": "2026-12-29T15:09:26+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0IwOU4wVk5oUjFPUHpUcE1yZktCemtHcExiSEdHMENaR210S1ctbG56YV93ZmUzdzM4c1dMZFZSTTVFdGpXWjRwWXlPS2lDMWEyQ3NfUGhoeEVBbHMyMWRobGhXaEM5a3A2ZzVWdVc3TEVNaHIzZ1pyVjFYbUpTa2N5OGFlMExGRXltcVNuZUtFUQ?oc=5"
   }
  ]
 }
