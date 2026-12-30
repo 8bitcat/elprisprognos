@@ -1,6 +1,6 @@
 {
- "skapad": "2026-12-30T09:00",
- "prognosmorgon": "2026-12-29",
+ "skapad": "2026-12-30T11:56",
+ "prognosmorgon": "2026-12-30",
  "antal_upp": 2,
  "samlat": "stor",
  "faktorer": [
@@ -72,16 +72,16 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "0,96kr",
+   "kort": "0,82kr",
    "niva": "positiv",
    "effekt": -0.387,
    "dagar": 248,
-   "eur_kwh": 0.0855,
-   "sek_kwh": 0.9602,
+   "eur_kwh": 0.0733,
+   "sek_kwh": 0.8232,
    "normalt_sek_kwh": 1.7752,
    "kurs": 11.230947,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,09 €/kWh (0,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 30 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,07 €/kWh (0,82 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 30 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
@@ -154,24 +154,24 @@
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
-   "kort": "0,96kr",
+   "kort": "0,82kr",
    "niva": "positiv",
    "effekt": -0.387,
    "dagar": 248,
-   "eur_kwh": 0.0855,
-   "sek_kwh": 0.9602,
+   "eur_kwh": 0.0733,
+   "sek_kwh": 0.8232,
    "normalt_sek_kwh": 1.7752,
    "kurs": 11.230947,
    "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,09 €/kWh (0,96 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 30 dec. Tysklands pris drar med sig priset i södra Sverige.",
+   "text": "0,07 €/kWh (0,82 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,78 kr/kWh). Spotpris utan moms; kursen 11,23 kr/€ är från 30 dec. Tysklands pris drar med sig priset i södra Sverige.",
    "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
-  "snitt": 0.8118,
+  "snitt": 1.0009,
   "normalt": 1.2076,
-  "mot_normalt": -0.328
+  "mot_normalt": -0.171
  },
  "validering": {
   "fran": "2022-12-02",
@@ -420,26 +420,26 @@
   {
    "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
    "kalla": "Sveriges Radio",
-   "tid": "2026-12-30T07:22:07+00:00",
+   "tid": "2026-12-30T09:32:59+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
   },
   {
    "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
    "kalla": "Nu.se",
-   "tid": "2026-12-30T05:33:15+00:00",
+   "tid": "2026-12-30T08:19:47+00:00",
    "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pTVNyd2YtdExqSnlQX2haMy04YW45RFRxbUxMN2c4QkVKM2V4X2JOZnZvckpqV1RGOFY2eFk1djFoX2lRRmtzS09RT192Z0FKeGNvUXUzbUNvYUV5V29GTk5xZlhTc2oydlJkVVFRa1JHNFJRNHd2Vw?oc=5"
+  },
+  {
+   "titel": "Kärnkraftsstoppen gav ägarna miljarder – hushållen fick dyrare el - Börskollen",
+   "kalla": "Börskollen",
+   "tid": "2026-12-30T08:04:00+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVVGa25KTmNkSUJpTHBjUW5NZURndkd1ZTlISURUVUotNEx5UHpHdXBJSi04Nkl5YVpuejBkRmc2eVAxZFNhZnY2UE9pbDNLaFBaLVljYnJQTlhPZlQ5clNxZGMtNmtVQTdJR0VOOWZjc0t1UE1nbnVWa2NyMFBfYW1XZG9NZHBFakRRVVB3MkZOUVFTNzh3V3RmbU9DWTNuWlE?oc=5"
   },
   {
    "titel": "Ägarna gynnas av stoppad kärnkraft - EFN",
    "kalla": "EFN",
    "tid": "2026-12-29T23:05:10+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLM1hSdlhydHlzNWNfdlN6bFYyWVR2aHEwbTVCUEUzNW5TSkV3U05wdDlrSEVzSmV5TENSV2RjcnA5Z19ZV1NhOHQ1SEVNV09JNGxHb19BZlFHNENKS2c?oc=5"
-  },
-  {
-   "titel": "Reaktorn försenad igen – 168 dagar efter schemat - Branschaktuellt",
-   "kalla": "Branschaktuellt",
-   "tid": "2026-12-29T17:03:36+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2QzR21Mak9BVFhSclpyUmV1TTdndEFvMEFSdklQN2cxYl9qYkRVNkt1MVN4ckNVWnFkM2FTWWlwOFgzWVYtZVhJc0xud0VMTTlZNjI3RlkwWUIxLVNVUS1taG56UG1lZEJ0bEp2ZkU4c3FEamRhNFlhSlRueWlSY1ZiVmQxejNXdGtsWW9kSEJ3dw?oc=5"
   }
  ]
 }
