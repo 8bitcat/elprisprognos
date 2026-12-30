@@ -1,5 +1,5 @@
 {
- "skapad": "2026-12-30T18:19",
+ "skapad": "2026-12-30T21:02",
  "prognosmorgon": "2026-12-30",
  "antal_upp": 2,
  "samlat": "stor",
@@ -36,24 +36,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "41%",
-   "niva": "viss",
-   "effekt": 0.135,
-   "dagar": 152,
+   "kort": "25%",
+   "niva": "stor",
+   "effekt": 0.44,
+   "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T06z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
+   "text": "Vindkraften i Sverige väntas ge 25 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T12z).",
+   "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "2°",
+   "kort": "1°",
    "niva": "positiv",
    "effekt": -0.135,
    "dagar": 531,
    "rubrik": "Normal temperatur",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
@@ -87,6 +87,18 @@
  ],
  "handelser": [
   {
+   "typ": "vind",
+   "namn": "Vind",
+   "ikon": "💨",
+   "kort": "25%",
+   "niva": "stor",
+   "effekt": 0.44,
+   "dagar": 389,
+   "rubrik": "Svag vind",
+   "text": "Vindkraften i Sverige väntas ge 25 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T12z).",
+   "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
+  },
+  {
    "typ": "vatten",
    "namn": "Vatten",
    "ikon": "💧",
@@ -97,18 +109,6 @@
    "rubrik": "Lite vatten i Norges magasin",
    "text": "Norges vattenmagasin är fyllda till 58 %, 12 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
    "historik": "Så brukar det gå: de 119 dagar sedan december 2022 när det sett ut så här låg priset i snitt 59 % över det normala för månaden."
-  },
-  {
-   "typ": "vind",
-   "namn": "Vind",
-   "ikon": "💨",
-   "kort": "41%",
-   "niva": "viss",
-   "effekt": 0.135,
-   "dagar": 152,
-   "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 41 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-30T06z).",
-   "historik": "Så brukar det gå: de 152 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % över det normala för månaden."
   },
   {
    "typ": "karnkraft",
@@ -142,12 +142,12 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "2°",
+   "kort": "1°",
    "niva": "positiv",
    "effekt": -0.135,
    "dagar": 531,
    "rubrik": "Normal temperatur",
-   "text": "2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
+   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för december. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
@@ -418,12 +418,6 @@
  },
  "nyheter": [
   {
-   "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
-   "kalla": "Sveriges Radio",
-   "tid": "2026-12-30T16:22:07+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
-  },
-  {
    "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
    "kalla": "Nu.se",
    "tid": "2026-12-30T10:09:49+00:00",
@@ -440,6 +434,12 @@
    "kalla": "EFN",
    "tid": "2026-12-29T23:05:10+00:00",
    "lank": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLM1hSdlhydHlzNWNfdlN6bFYyWVR2aHEwbTVCUEUzNW5TSkV3U05wdDlrSEVzSmV5TENSV2RjcnA5Z19ZV1NhOHQ1SEVNV09JNGxHb19BZlFHNENKS2c?oc=5"
+  },
+  {
+   "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
+   "kalla": "Sveriges Radio",
+   "tid": "2026-12-29T17:52:55+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
   }
  ]
 }
