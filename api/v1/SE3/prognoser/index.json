@@ -248,6 +248,10 @@
   {
    "kanda_priser_tom": "2026-12-30",
    "url": "prognoser/2026-12-30.json"
+  },
+  {
+   "kanda_priser_tom": "2026-12-31",
+   "url": "prognoser/2026-12-31.json"
   }
  ]
 }
