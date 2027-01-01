@@ -1,5 +1,5 @@
 {
- "skapad": "2027-01-01T18:01",
+ "skapad": "2027-01-01T21:02",
  "prognosmorgon": "2026-12-31",
  "antal_upp": 2,
  "samlat": "stor",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "20%",
+   "kort": "21%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 391,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 20 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T06z).",
+   "text": "Vindkraften i Sverige väntas ge 21 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T12z).",
    "historik": "Så brukar det gå: de 391 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -90,12 +90,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "20%",
+   "kort": "21%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 391,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 20 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T06z).",
+   "text": "Vindkraften i Sverige väntas ge 21 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T12z).",
    "historik": "Så brukar det gå: de 391 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -418,6 +418,12 @@
  },
  "nyheter": [
   {
+   "titel": "Ringhals anklagas för att driva upp elpriset – nu svarar vd:n - News55",
+   "kalla": "News55",
+   "tid": "2026-12-30T22:45:59+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdBdDFhV1Fnak8xOWFpVG42TmZkUDJzeTNGcXRhTEp1eEhlS2VhZnZBTzJsQ3VScmxqcXVtamhvbjc1U2w2TG5qN2pMMEVxc2x5V0p5SzcyX2JCcFNCUFg4VGh0ZUFEaTJDSjltZWxIYkVsUzNYZzFOczN2SC1HanUxeE9YX0RtT2xZRmlydVZ3YmdRSU5qalg5WQ?oc=5"
+  },
+  {
    "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
    "kalla": "Nu.se",
    "tid": "2026-12-30T10:09:49+00:00",
@@ -434,12 +440,6 @@
    "kalla": "Sveriges Radio",
    "tid": "2026-12-29T17:52:55+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
-  },
-  {
-   "titel": "Rapport: O3-stopp kostade storägaren 175 miljoner per år - Oskarshamns-Nytt",
-   "kalla": "Oskarshamns-Nytt",
-   "tid": "2026-12-29T15:09:26+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0IwOU4wVk5oUjFPUHpUcE1yZktCemtHcExiSEdHMENaR210S1ctbG56YV93ZmUzdzM4c1dMZFZSTTVFdGpXWjRwWXlPS2lDMWEyQ3NfUGhoeEVBbHMyMWRobGhXaEM5a3A2ZzVWdVc3TEVNaHIzZ1pyVjFYbUpTa2N5OGFlMExGRXltcVNuZUtFUQ?oc=5"
   }
  ]
 }
