@@ -1,5 +1,5 @@
 {
- "skapad": "2027-01-01T06:25",
+ "skapad": "2027-01-01T09:01",
  "prognosmorgon": "2026-12-31",
  "antal_upp": 2,
  "samlat": "stor",
@@ -36,24 +36,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "16%",
+   "kort": "17%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 16 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2026-12-31T18z).",
+   "text": "Vindkraften i Sverige väntas ge 17 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T00z).",
    "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-0°",
+   "kort": "-1°",
    "niva": "positiv",
    "effekt": -0.135,
    "dagar": 531,
    "rubrik": "Normal temperatur",
-   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
@@ -90,12 +90,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "16%",
+   "kort": "17%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 16 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2026-12-31T18z).",
+   "text": "Vindkraften i Sverige väntas ge 17 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T00z).",
    "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -142,12 +142,12 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-0°",
+   "kort": "-1°",
    "niva": "positiv",
    "effekt": -0.135,
    "dagar": 531,
    "rubrik": "Normal temperatur",
-   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
@@ -420,8 +420,14 @@
   {
    "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
    "kalla": "Nu.se",
-   "tid": "2026-12-30T17:26:15+00:00",
+   "tid": "2026-12-30T10:09:49+00:00",
    "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pTVNyd2YtdExqSnlQX2haMy04YW45RFRxbUxMN2c4QkVKM2V4X2JOZnZvckpqV1RGOFY2eFk1djFoX2lRRmtzS09RT192Z0FKeGNvUXUzbUNvYUV5V29GTk5xZlhTc2oydlJkVVFRa1JHNFJRNHd2Vw?oc=5"
+  },
+  {
+   "titel": "Ägarna gynnas av stoppad kärnkraft - EFN",
+   "kalla": "EFN",
+   "tid": "2026-12-29T23:05:10+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLM1hSdlhydHlzNWNfdlN6bFYyWVR2aHEwbTVCUEUzNW5TSkV3U05wdDlrSEVzSmV5TENSV2RjcnA5Z19ZV1NhOHQ1SEVNV09JNGxHb19BZlFHNENKS2c?oc=5"
   },
   {
    "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
@@ -434,12 +440,6 @@
    "kalla": "SVT Nyheter",
    "tid": "2026-12-29T14:29:22+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGZaNFdfVERudUJyQldsTkEyV3NhQkpWb0QyQmd3VHZIZG5zUktyZTZtYXVhQXNQVjk3Y05JQ3ltT2t4ZUhLblZOdmR6Ql85VWl2V21Pa1NBQTRvbWpYZTNnR293V2gxZDkycS1KSEgyd1BIcFhlMWMxcEV3LWxhQ3lnMHJiT1Q5Y2RBM0hLaGU?oc=5"
-  },
-  {
-   "titel": "Återstarten av Ringhals 3 flyttas fram till den 6 januari - Vattenfall",
-   "kalla": "Vattenfall",
-   "tid": "2026-12-29T14:18:15+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVpVUy10OHlXYzVZbFNkN1FQVDdCVHNVNmV4ZUo1bDNVa2UxSWVkT1pIRFVLR2dINkRWUDBINEJPN1k1WThoN3JYcDRldFBRR1RzWERoUnd6UjFEa0dKUTBhMjljeV9nb3RsVEl1NlpVTFNfZU9OV0JPTjZzMjJvRm1hN2pCYmM4UDkwaDBuaFNDM2Jqd0RwTDVXZ3FvbWtNaWhJdUJjdVBmZTFFNXVfeFNzZTdRdS05eE9KMg?oc=5"
   }
  ]
 }
