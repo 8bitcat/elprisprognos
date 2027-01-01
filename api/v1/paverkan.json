@@ -1,7 +1,7 @@
 {
- "skapad": "2026-12-31T21:05",
+ "skapad": "2027-01-01T06:25",
  "prognosmorgon": "2026-12-31",
- "antal_upp": 3,
+ "antal_upp": 2,
  "samlat": "stor",
  "faktorer": [
   {
@@ -36,25 +36,25 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "29%",
+   "kort": "16%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 29 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-31T12z).",
+   "text": "Vindkraften i Sverige väntas ge 16 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2026-12-31T18z).",
    "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "1°",
-   "niva": "viss",
-   "effekt": 0.122,
-   "dagar": 471,
+   "kort": "-0°",
+   "niva": "positiv",
+   "effekt": -0.135,
+   "dagar": 531,
    "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 471 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
+   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
   },
   {
    "typ": "vatten",
@@ -74,15 +74,15 @@
    "ikon": "🇩🇪",
    "kort": "0,80kr",
    "niva": "positiv",
-   "effekt": -0.387,
-   "dagar": 248,
+   "effekt": -0.185,
+   "dagar": 583,
    "eur_kwh": 0.0711,
    "sek_kwh": 0.7975,
-   "normalt_sek_kwh": 1.7729,
+   "normalt_sek_kwh": 1.1004,
    "kurs": 11.216576,
-   "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,07 €/kWh (0,80 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 1 jan. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
+   "rubrik": "Normalt elpris i Tyskland",
+   "text": "0,07 €/kWh (0,80 kr/kWh) i snitt senaste veckan, normalt i januari 0,10 €/kWh (1,10 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 1 jan. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 583 dagar sedan december 2022 när det sett ut så här låg priset i snitt 18 % under det normala för månaden."
   }
  ],
  "handelser": [
@@ -90,12 +90,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "29%",
+   "kort": "16%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 389,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 29 % av det normala för december de närmaste tre dygnen (ECMWF, körningen 2026-12-31T12z).",
+   "text": "Vindkraften i Sverige väntas ge 16 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2026-12-31T18z).",
    "historik": "Så brukar det gå: de 389 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -109,18 +109,6 @@
    "rubrik": "Lite vatten i Norges magasin",
    "text": "Norges vattenmagasin är fyllda till 57 %, 11 procentenheter under det normala för veckan (NVE). Lite vatten gör vattenkraften dyrare.",
    "historik": "Så brukar det gå: de 119 dagar sedan december 2022 när det sett ut så här låg priset i snitt 59 % över det normala för månaden."
-  },
-  {
-   "typ": "temp",
-   "namn": "Temperatur",
-   "ikon": "🌡",
-   "kort": "1°",
-   "niva": "viss",
-   "effekt": 0.122,
-   "dagar": 471,
-   "rubrik": "Normal temperatur",
-   "text": "1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för december. Kyla betyder mer el till uppvärmning.",
-   "historik": "Så brukar det gå: de 471 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
    "typ": "karnkraft",
@@ -151,27 +139,39 @@
    "detaljer": []
   },
   {
+   "typ": "temp",
+   "namn": "Temperatur",
+   "ikon": "🌡",
+   "kort": "-0°",
+   "niva": "positiv",
+   "effekt": -0.135,
+   "dagar": 531,
+   "rubrik": "Normal temperatur",
+   "text": "-0 °C i snitt de närmaste tre dygnen där folk bor, 1 grader över det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "historik": "Så brukar det gå: de 531 dagar sedan december 2022 när det sett ut så här låg priset i snitt 14 % under det normala för månaden."
+  },
+  {
    "typ": "tyskland",
    "namn": "Tyskland",
    "ikon": "🇩🇪",
    "kort": "0,80kr",
    "niva": "positiv",
-   "effekt": -0.387,
-   "dagar": 248,
+   "effekt": -0.185,
+   "dagar": 583,
    "eur_kwh": 0.0711,
    "sek_kwh": 0.7975,
-   "normalt_sek_kwh": 1.7729,
+   "normalt_sek_kwh": 1.1004,
    "kurs": 11.216576,
-   "rubrik": "Lågt elpris i Tyskland",
-   "text": "0,07 €/kWh (0,80 kr/kWh) i snitt senaste veckan, normalt i december 0,16 €/kWh (1,77 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 1 jan. Tysklands pris drar med sig priset i södra Sverige.",
-   "historik": "Så brukar det gå: de 248 dagar sedan december 2022 när det sett ut så här låg priset i snitt 39 % under det normala för månaden."
+   "rubrik": "Normalt elpris i Tyskland",
+   "text": "0,07 €/kWh (0,80 kr/kWh) i snitt senaste veckan, normalt i januari 0,10 €/kWh (1,10 kr/kWh). Spotpris utan moms; kursen 11,22 kr/€ är från 1 jan. Tysklands pris drar med sig priset i södra Sverige.",
+   "historik": "Så brukar det gå: de 583 dagar sedan december 2022 när det sett ut så här låg priset i snitt 18 % under det normala för månaden."
   }
  ],
  "prognos": {
   "dygn": 3,
   "snitt": 0.9796,
-  "normalt": 1.2076,
-  "mot_normalt": -0.189
+  "normalt": 0.8618,
+  "mot_normalt": 0.137
  },
  "validering": {
   "fran": "2022-12-02",
@@ -424,22 +424,22 @@
    "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pTVNyd2YtdExqSnlQX2haMy04YW45RFRxbUxMN2c4QkVKM2V4X2JOZnZvckpqV1RGOFY2eFk1djFoX2lRRmtzS09RT192Z0FKeGNvUXUzbUNvYUV5V29GTk5xZlhTc2oydlJkVVFRa1JHNFJRNHd2Vw?oc=5"
   },
   {
-   "titel": "Kärnkraftsstoppen gav ägarna miljarder – hushållen fick dyrare el - Börskollen",
-   "kalla": "Börskollen",
-   "tid": "2026-12-30T08:04:00+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVVGa25KTmNkSUJpTHBjUW5NZURndkd1ZTlISURUVUotNEx5UHpHdXBJSi04Nkl5YVpuejBkRmc2eVAxZFNhZnY2UE9pbDNLaFBaLVljYnJQTlhPZlQ5clNxZGMtNmtVQTdJR0VOOWZjc0t1UE1nbnVWa2NyMFBfYW1XZG9NZHBFakRRVVB3MkZOUVFTNzh3V3RmbU9DWTNuWlE?oc=5"
-  },
-  {
    "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
    "kalla": "Sveriges Radio",
    "tid": "2026-12-29T17:52:55+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
   },
   {
-   "titel": "Reaktorn försenad igen – 168 dagar efter schemat - Branschaktuellt",
-   "kalla": "Branschaktuellt",
-   "tid": "2026-12-29T17:03:36+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2QzR21Mak9BVFhSclpyUmV1TTdndEFvMEFSdklQN2cxYl9qYkRVNkt1MVN4ckNVWnFkM2FTWWlwOFgzWVYtZVhJc0xud0VMTTlZNjI3RlkwWUIxLVNVUS1taG56UG1lZEJ0bEp2ZkU4c3FEamRhNFlhSlRueWlSY1ZiVmQxejNXdGtsWW9kSEJ3dw?oc=5"
+   "titel": "Återstart av Ringhals 3 försenas ännu en gång - SVT Nyheter",
+   "kalla": "SVT Nyheter",
+   "tid": "2026-12-29T14:29:22+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGZaNFdfVERudUJyQldsTkEyV3NhQkpWb0QyQmd3VHZIZG5zUktyZTZtYXVhQXNQVjk3Y05JQ3ltT2t4ZUhLblZOdmR6Ql85VWl2V21Pa1NBQTRvbWpYZTNnR293V2gxZDkycS1KSEgyd1BIcFhlMWMxcEV3LWxhQ3lnMHJiT1Q5Y2RBM0hLaGU?oc=5"
+  },
+  {
+   "titel": "Återstarten av Ringhals 3 flyttas fram till den 6 januari - Vattenfall",
+   "kalla": "Vattenfall",
+   "tid": "2026-12-29T14:18:15+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVVpVUy10OHlXYzVZbFNkN1FQVDdCVHNVNmV4ZUo1bDNVa2UxSWVkT1pIRFVLR2dINkRWUDBINEJPN1k1WThoN3JYcDRldFBRR1RzWERoUnd6UjFEa0dKUTBhMjljeV9nb3RsVEl1NlpVTFNfZU9OV0JPTjZzMjJvRm1hN2pCYmM4UDkwaDBuaFNDM2Jqd0RwTDVXZ3FvbWtNaWhJdUJjdVBmZTFFNXVfeFNzZTdRdS05eE9KMg?oc=5"
   }
  ]
 }
