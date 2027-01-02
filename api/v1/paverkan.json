@@ -1,5 +1,5 @@
 {
- "skapad": "2027-01-02T06:04",
+ "skapad": "2027-01-02T09:02",
  "prognosmorgon": "2026-12-31",
  "antal_upp": 3,
  "samlat": "stor",
@@ -36,24 +36,24 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "12%",
+   "kort": "31%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 391,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 12 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T18z).",
+   "text": "Vindkraften i Sverige väntas ge 31 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T00z).",
    "historik": "Så brukar det gå: de 391 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-1°",
+   "kort": "-2°",
    "niva": "viss",
    "effekt": 0.124,
    "dagar": 473,
    "rubrik": "Normal temperatur",
-   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 473 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -90,12 +90,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "12%",
+   "kort": "31%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 391,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 12 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-01T18z).",
+   "text": "Vindkraften i Sverige väntas ge 31 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T00z).",
    "historik": "Så brukar det gå: de 391 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -114,12 +114,12 @@
    "typ": "temp",
    "namn": "Temperatur",
    "ikon": "🌡",
-   "kort": "-1°",
+   "kort": "-2°",
    "niva": "viss",
    "effekt": 0.124,
    "dagar": 473,
    "rubrik": "Normal temperatur",
-   "text": "-1 °C i snitt de närmaste tre dygnen där folk bor, 0 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
+   "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 473 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
   {
@@ -420,7 +420,7 @@
   {
    "titel": "Ringhals anklagas för att driva upp elpriset – nu svarar vd:n - News55",
    "kalla": "News55",
-   "tid": "2027-01-02T02:57:37+00:00",
+   "tid": "2027-01-02T06:02:01+00:00",
    "lank": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVdBdDFhV1Fnak8xOWFpVG42TmZkUDJzeTNGcXRhTEp1eEhlS2VhZnZBTzJsQ3VScmxqcXVtamhvbjc1U2w2TG5qN2pMMEVxc2x5V0p5SzcyX2JCcFNCUFg4VGh0ZUFEaTJDSjltZWxIYkVsUzNYZzFOczN2SC1HanUxeE9YX0RtT2xZRmlydVZ3YmdRSU5qalg5WQ?oc=5"
   },
   {
