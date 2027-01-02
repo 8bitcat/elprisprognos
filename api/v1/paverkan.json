@@ -1,5 +1,5 @@
 {
- "skapad": "2027-01-02T18:15",
+ "skapad": "2027-01-02T21:02",
  "prognosmorgon": "2027-01-02",
  "antal_upp": 3,
  "samlat": "stor",
@@ -36,12 +36,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "32%",
+   "kort": "25%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 392,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 32 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T06z).",
+   "text": "Vindkraften i Sverige väntas ge 25 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T12z).",
    "historik": "Så brukar det gå: de 392 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -52,7 +52,7 @@
    "niva": "viss",
    "effekt": 0.124,
    "dagar": 473,
-   "rubrik": "Normal temperatur",
+   "rubrik": "Kallare än normalt",
    "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 473 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
@@ -90,12 +90,12 @@
    "typ": "vind",
    "namn": "Vind",
    "ikon": "💨",
-   "kort": "32%",
+   "kort": "25%",
    "niva": "stor",
    "effekt": 0.44,
    "dagar": 392,
    "rubrik": "Svag vind",
-   "text": "Vindkraften i Sverige väntas ge 32 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T06z).",
+   "text": "Vindkraften i Sverige väntas ge 25 % av det normala för januari de närmaste tre dygnen (ECMWF, körningen 2027-01-02T12z).",
    "historik": "Så brukar det gå: de 392 dagar sedan december 2022 när det sett ut så här låg priset i snitt 44 % över det normala för månaden."
   },
   {
@@ -118,7 +118,7 @@
    "niva": "viss",
    "effekt": 0.124,
    "dagar": 473,
-   "rubrik": "Normal temperatur",
+   "rubrik": "Kallare än normalt",
    "text": "-2 °C i snitt de närmaste tre dygnen där folk bor, 1 grader under det normala för januari. Kyla betyder mer el till uppvärmning.",
    "historik": "Så brukar det gå: de 473 dagar sedan december 2022 när det sett ut så här låg priset i snitt 12 % över det normala för månaden."
   },
@@ -430,16 +430,16 @@
    "lank": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4a0diZ255ZlFPdTc5dVE4OE9KZTVYS3pmbnhxajA0eEhZRlVuWFFkbFhQNzFEUEZSU3FTTlBIbDBTNklmTmdvbXByVW5UQk16VzR1X3dFX1pFaG9YdUNJdGJ3?oc=5"
   },
   {
-   "titel": "Nytt bakslag för kärnkraft – tjänar miljarder på stoppen - Nu.se",
-   "kalla": "Nu.se",
-   "tid": "2026-12-30T10:09:49+00:00",
-   "lank": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pTVNyd2YtdExqSnlQX2haMy04YW45RFRxbUxMN2c4QkVKM2V4X2JOZnZvckpqV1RGOFY2eFk1djFoX2lRRmtzS09RT192Z0FKeGNvUXUzbUNvYUV5V29GTk5xZlhTc2oydlJkVVFRa1JHNFJRNHd2Vw?oc=5"
-  },
-  {
    "titel": "Ringhals 3: Återstarten försenas till den 7 januari - Sveriges Radio",
    "kalla": "Sveriges Radio",
    "tid": "2026-12-29T17:52:55+00:00",
    "lank": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFhINThzZTdBS2dldkE5YWhMSW9EUDlaV3QyN0dYek9rV284VHgwMEV3NWZGaWIzejc1aTcybTZqVFVoM1ljbTEtY1MwRVVHVWsxSUZsMVQ2ajhMUDNyeVR5TmJrQUxPaEhZaGxhdDhFWXFEdFQ2X1RMNUlFdnhNQmwyQ09kekVlTmt5d1kzNDE?oc=5"
+  },
+  {
+   "titel": "Reaktorn försenad igen – 168 dagar efter schemat - Branschaktuellt",
+   "kalla": "Branschaktuellt",
+   "tid": "2026-12-29T17:03:36+00:00",
+   "lank": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2QzR21Mak9BVFhSclpyUmV1TTdndEFvMEFSdklQN2cxYl9qYkRVNkt1MVN4ckNVWnFkM2FTWWlwOFgzWVYtZVhJc0xud0VMTTlZNjI3RlkwWUIxLVNVUS1taG56UG1lZEJ0bEp2ZkU4c3FEamRhNFlhSlRueWlSY1ZiVmQxejNXdGtsWW9kSEJ3dw?oc=5"
   }
  ]
 }
